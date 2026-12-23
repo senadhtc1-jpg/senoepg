@@ -88449,226 +88449,6 @@
     <icon src="https://images-web.ug-be.cdn.united.cloud/2022/10/20/14/30/10/light_480x270.png" />
     <url>http://www.epg.sbb.rs</url>
   </channel>
-  <programme start="20261222003000 +0000" stop="20261222011500 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Akvarijumi</title>
-    <desc lang="sl">Ekipa ATM užurbano radi da dovrši akvarijum za zabavni park u Las Vegasu, Mini Gran Pri. Oni dizajniraju akvarijum dugačak 6 metara, sa motivom izgubljenog grada Atlantide.</desc>
-    <date>2017</date>
-    <category lang="sl">Profesija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/057cd72f-c730-440f-8e41-578564dd59ac_xl.jpg" />
-    <rating system="SI">
-      <value>1+</value>
-    </rating>
-  </programme>
-  <programme start="20261222011500 +0000" stop="20261222020000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Policija za životinje Hjuston</title>
-    <desc lang="sl">Istražitelji za okrutnost prema životinjama iz SPCA su pozvani u bogato predgrađe Hjustona da bi spasili konje sa jednog imanja. Ali za neke životinje pomoć je stigla suviše kasno.</desc>
-    <date>2014</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/28/549e9553-3a05-4f72-8a22-0efc44f9b6d7_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222020000 +0000" stop="20261222024500 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Policija za životinje Hjuston</title>
-    <desc lang="sl">Stariji istražitelj za okrutnost prema životinjama se javlja na uznemirujući poziv iz šerifove kancelarije. Jedan poni je odvučen niz put i ostavljen osakaćen u bolovima.</desc>
-    <date>2017</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/08/13/de463058-0943-4391-841f-815ea5cbaa2e_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222024500 +0000" stop="20261222033000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Ekspedicija Bigfut</title>
-    <desc lang="sl">Mirejina najgora noćna mora se ostvaruje. U međuvremenu, Rasel istražuje mogući Bigfutov podvodni prolaz.</desc>
-    <date>2020</date>
-    <category lang="sl">Avantura</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/02/25/9249acf7-e97b-45a1-99ae-0a58f3a852ed_stb_xl.jpg" />
-    <rating system="SI">
-      <value>1+</value>
-    </rating>
-  </programme>
-  <programme start="20261222033000 +0000" stop="20261222041500 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Život u divljini Aljaske</title>
-    <desc lang="sl">Krećemo u divljinu Aljaske s Braunovima, porodicom sa sedmoro dece koja živi van civilizacije i čiji članovi zavise jedni od drugih kako bi opstali u divljini.</desc>
-    <date>2016</date>
-    <category lang="sl">Porodični zivot</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/b6098417-49fb-4958-b5af-c170529fbff6_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222041500 +0000" stop="20261222050000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Paklene mačke</title>
-    <desc lang="sl">Jedan stari prijatelj angažuje Džeksona da pomogne u regrutovanju nove generacije volontera u nastojanju da spasu opštinske mačke u Filadelfiji. [AL.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/6bf018dd-8845-494b-a1a8-64912f34fff0_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222050000 +0000" stop="20261222055000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Pa to su Irvinovi!</title>
-    <desc lang="sl">Porodica Irvin - Teri, Bindi i Robert - svojim radom u velikom australijskom zoološkom vrtu nastavlja tradiciju Stiva Irvina u cilju zaštite životinja.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/16/fa97e3d5-86ab-4c72-9da3-4f1f4f20e1a4_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222055000 +0000" stop="20261222064000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Zoološki vrt</title>
-    <desc lang="sl">Osoblje odlazi na Menhetn da spasi valabija koji živi u stanu. Veliki ljuljak uči da raširi svoja krila, a nekoliko aligatora seli se u svoj letnji dom.</desc>
-    <date>2020</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2021/05/18/d5f3557a-24c3-4acf-9319-eeb0fd8700af_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222064000 +0000" stop="20261222073000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Spasavanje imanja</title>
-    <desc lang="sl">Dejgovi su se preselili u divljinu Mičigena, ali nemaju struju, predatori su im ubili piliće, a vodu moraju ručno da vade iz bunara.</desc>
-    <date>2019</date>
-    <category lang="sl">Životni stil</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/16/3ec140e6-ae63-4749-8b02-6a66c43956f5_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222073000 +0000" stop="20261222082500 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
-    <desc lang="sl">Zbog hiljada životinja u nevolji i skupe veterinske nege, dr. Džef i njegov tim odlaze u Meksiko da pokrenu mobilnu kliniku i pomognu što većem broju ljudi i kućnih ljubimaca.</desc>
-    <date>2016</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
-  </programme>
-  <programme start="20261222082500 +0000" stop="20261222092000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Akvarijumi</title>
-    <desc lang="sl">Superstar američkog fudbala, Antonio Braun, smatra da će ga akvarijum dovesti do ovogodišnjeg Super Boula. ATM mora da impresionira ogromnim akvarijumom i plesom u zoni gola.</desc>
-    <date>2017</date>
-    <category lang="sl">Profesija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/057cd72f-c730-440f-8e41-578564dd59ac_xl.jpg" />
-    <rating system="SI">
-      <value>1+</value>
-    </rating>
-  </programme>
-  <programme start="20261222092000 +0000" stop="20261222101500 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Policija za životinje Hjuston</title>
-    <desc lang="sl">"Policija za životinje Hjuston" je američka, dokumentarna, rijaliti serija koja prati osmočlani tim koji je ujedinjen u borbi protiv okrutnosti nad životinjama. Oni spasavaju sve, od zanemarenih kućnih ljubimaca, preko goveda i konja, do divljih životinja. Svaka epizoda nam donosi dve, tri priče o spasavanju. To su priče o zanemarenim ili zlostavljanim životinjama, o životinjama koje su slučajno zarobljene, o divljim životinjama koje su ranjene ili su siročići i mnogim drugim kojima je pomoć ovog tima bila potrebna.</desc>
-    <date>2015</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/28/549e9553-3a05-4f72-8a22-0efc44f9b6d7_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222101500 +0000" stop="20261222111000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Policija za životinje Hjuston</title>
-    <desc lang="sl">"Policija za životinje Hjuston" je američka, dokumentarna, rijaliti serija koja prati osmočlani tim koji je ujedinjen u borbi protiv okrutnosti nad životinjama. Oni spasavaju sve, od zanemarenih kućnih ljubimaca, preko goveda i konja, do divljih životinja. Svaka epizoda nam donosi dve, tri priče o spasavanju. To su priče o zanemarenim ili zlostavljanim životinjama, o životinjama koje su slučajno zarobljene, o divljim životinjama koje su ranjene ili su siročići i mnogim drugim kojima je pomoć ovog tima bila potrebna.</desc>
-    <date>2015</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/28/549e9553-3a05-4f72-8a22-0efc44f9b6d7_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222111000 +0000" stop="20261222120500 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Teksaški lovočuvari</title>
-    <desc lang="sl">Čuvari divljih životinja ispituju prestupnika za koga se smatra da je išao u krivolov vatrenim oružjem. Kontrola brodova ukazuje na ilegalno pecanje.</desc>
-    <date>2021</date>
-    <category lang="sl">Priroda</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/21/6ef581b0-046a-4f3e-bfbb-d0ec05610e82_xl.jpg" />
-  </programme>
-  <programme start="20261222120500 +0000" stop="20261222123300 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Mali džinovi</title>
-    <desc lang="sl">Bredli i Bili su u pustinji Mohave u Kaliforniji kako bi pronašli bubu bombardera. Kada je napadnuta ili uznemirena, ona ispušta vruć i otrovan hemijski mlaz.</desc>
-    <date>2021</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/04/12/198fb66f-902c-4973-9d4c-f4aadbad95d1_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222123300 +0000" stop="20261222130000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Mali džinovi</title>
-    <desc lang="sl">U prašumi na Madagaskaru ekipa traži gotoro nevidljivo stvorenje: panter kameleona. Prilikom testiranja, ovaj gmizavac naizgled prkosi zakonima fizike.</desc>
-    <date>2021</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/04/12/198fb66f-902c-4973-9d4c-f4aadbad95d1_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Dom po meri ljubimaca</title>
-    <desc lang="sl">Porodica deli svoju prepunu kuću sa spasenim životinjama, uključujući dva minijaturna konja koji spavaju u glavnoj spavaćoj sobi! Antonio im gradi savršenu konjušnicu.</desc>
-    <date>2019</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/08/20/ef80b020-be6f-4c17-b103-a7a3de1426d3_stb_xl.jpg" />
-    <rating system="SI">
-      <value>1+</value>
-    </rating>
-  </programme>
-  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
-    <desc lang="sl">Lizi i Marsel se udružuju da uhvate zalutalog pit bula na ulicama u blizini centra. Tijini memoari su završeni i ona je spremna da predstavi prvi primerak svojoj porodici.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/12/08/6435ea5b-c128-400c-b88c-94347c2493f5_stb_xl.jpg" />
-    <rating system="SI">
-      <value>16+</value>
-    </rating>
-  </programme>
-  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Paklene mačke</title>
-    <desc lang="sl">Mačka Frenki vrši nuždu svuda po kući iz snova svojih vlasnika Danijela i Deziri vrednoj milione dolara. Takođe, mačka Šugar se krije od skoro udomljene mačke Dine.</desc>
-    <date>2014</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/30/83fa34b6-7f2a-4fde-b11a-c5de1bba626c_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Pa to su Irvinovi!</title>
-    <desc lang="sl">Porodica Irvin - Teri, Bindi i Robert - svojim radom u velikom australijskom zoološkom vrtu nastavlja tradiciju Stiva Irvina u cilju zaštite životinja.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/16/fa97e3d5-86ab-4c72-9da3-4f1f4f20e1a4_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
-    <desc lang="sl">Dr. Džef žuri da spase noge štenetu koje je udario auto. Novozaposleni veterinar za egzotične kućne ljubimce, dr. Bajer leči burmanskog pitona koji gubi na težini.</desc>
-    <date>2016</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
-  </programme>
-  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Izvanredni bazeni - Smeli projekti</title>
-    <desc lang="sl">Lukas gradi bazen iz snova za jedan par vojnih penzionera. On dizajnira najveću pećinu pridruženu spa centru i najširi vodopad u svojoj karijeri.</desc>
-    <date>2016</date>
-    <category lang="sl">Zabava</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/07/18/a0615d9e-392b-4895-9623-697ba9ad48b8_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Lov na velike ribe</title>
-    <desc lang="sl">Jakub Vagner putuje u prostranu divljinu u Mongoliji u lov na veličanstvenu borbenu ribu koju je tek nekolicina ljudi uspela da vidi, a kamoli ulovi - džinovskog tajmena.</desc>
-    <date>2015</date>
-    <category lang="sl">Pecanje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/07/02/3ff6d4c6-ec40-439d-9b2a-f15f06f12cc1_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Život u divljini Aljaske</title>
-    <desc lang="sl">Krećemo u divljinu Aljaske s Braunovima, porodicom sa sedmoro dece koja živi van civilizacije i čiji članovi zavise jedni od drugih kako bi opstali u divljini.</desc>
-    <date>2016</date>
-    <category lang="sl">Porodični zivot</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/b6098417-49fb-4958-b5af-c170529fbff6_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Teksaški lovočuvari</title>
-    <desc lang="sl">Teksaski lovočuvari se bore protiv kriminala i štite prirodne resurse države. U graničnom području izvlače nelegalno postavljene mreže iz reke u potrazi za krijumčarima droge.</desc>
-    <date>2016</date>
-    <category lang="sl">Priroda</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/21/6ef581b0-046a-4f3e-bfbb-d0ec05610e82_xl.jpg" />
-  </programme>
-  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Neobični kućni ljubimci</title>
-    <desc lang="sl">U ovoj dokumentarnoj seriji pratimo priče ekscentričnih pojedinaca koji su razvili posebnu vezu sa neobičnim i egzotičnim životinjama, od divovskih aligatora i polarnih medveda do otrovnih škorpiona i divljih kapibara. Pridružite nam se na putovanju širom sveta kako bismo upoznali ove izvanredne ljubimce i njihove vlasnike.</desc>
-    <date>2014</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/01/09/19b6f0a3_c5dc_4b91_9df9_51301cbd46af_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222230000 +0000" stop="20261222234500 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Istrebljeni ili ne</title>
-    <desc lang="sl">Forest se udružuje sa stručnjakom u Njufaundlendu, u potrazi za belim vukom, koji je proglašen izumrlim 1930. godine. Oni upoznaju lovca koji je ubeđen da je jednog upucao.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/2d91f641-5242-4315-a4a7-81b966c7b3dd_stb_xl.jpg" />
-    <rating system="SI">
-      <value>16+</value>
-    </rating>
-  </programme>
-  <programme start="20261222234500 +0000" stop="20261223003000 +0000" channel="Animal.Planet.HD.(RS).rs">
-    <title lang="sl">Postao sam plen</title>
-    <desc lang="sl">Randžer Endi Piterson je bio na planinarenju kada su mu se putevi ukrstili s pumom. U Vankuveru, Kari Toft je šetala svog psa kada ju je napao nemilosrdni rakun.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/29/82ab20ec-2751-41dd-acdb-4523fc0fd4c2_stb_xl.jpg" />
-  </programme>
   <programme start="20261223003000 +0000" stop="20261223011500 +0000" channel="Animal.Planet.HD.(RS).rs">
     <title lang="sl">Akvarijumi</title>
     <desc lang="sl">Vejd i Bret dizajniraju akvarijum za hokejaški tim San Hoze Šarks. Sa replikama hokejaške opreme, logotipom tima San Hoze Šarks i naravno ajkulama.</desc>
@@ -89220,295 +89000,212 @@
       <value>1+</value>
     </rating>
   </programme>
-  <programme start="20261222003000 +0000" stop="20261222011500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
-    <desc lang="sl">Dokazi nastavljaju da se gomilaju i pojavljuju se obrasci, dok grupa bivših američkih insajdera traži istinu iza NLO-a. Šokantni novi susret odvodi ih u drugi deo SAD-a, gde još dva vojna očevica rizikuju svoju karijeru.</desc>
+  <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
+    <desc lang="sl">Žena koja voli da usvaja starije pse je spremna za još jednog. Osim toga, Maraja i Kanani traže kutiju punu štenaca ostavljenih da se brinu sami za sebe.</desc>
     <date>2019</date>
-    <category lang="sl">Vanzemaljci</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/27/e181f638-958c-4611-ad0d-c1f9f5ccde48_stb_xl.jpg" />
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/30/2857dacd-6eb2-4478-a9d3-5534caa5cfd7_stb_xl.jpg" />
     <rating system="SI">
-      <value>6+</value>
+      <value>1+</value>
     </rating>
   </programme>
-  <programme start="20261222011500 +0000" stop="20261222020000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Drevni vanzemaljci</title>
-    <desc lang="sl">Šta ako Mesec nije prirodno nebesko telo kako verujemo? Neidentifikovani lunarni objekti na fotografijama NASA možda su strukture koje su vanzemaljci podigli na Mesecu, i eventualni dokaz onoga što leži ispod površine.</desc>
-    <date>2016</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222020000 +0000" stop="20261222022000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Od opsesije svilom do pada Konstantinopolja, od otkrića Amerike do početka industrijske revolucije, želja za luksuzom je oblikovala našu istoriju i evoluciju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222022000 +0000" stop="20261222024500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Pre nekih 10 000 godina, ljudi su otkrili zemljoradnju. Ali kada su im žetve propale, rane zemljoradničke zajednice su se suočile sa novom pretnjom: ratom. Tada je stvorena trka u naoružanju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222024500 +0000" stop="20261222033000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Ros Kemp: Lovac na blaga potopljenih brodova</title>
-    <desc lang="sl">Ros završava specijalizovanu "SCUBA" obuku ronjenja kod profesionalnog supervizora ronjenja Nila Broka; inspirisan pričama njegovih rođaka koji su preživeli brodolom, odlazi u istorijsku pomorsku bazu Kraljevske mornarice na udaljenim ostrvima Orkni.</desc>
-    <date>2022</date>
-    <category lang="sl">Putovanje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/05/9da4187c-2314-40db-a1bc-0f15637e91fa_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222033000 +0000" stop="20261222041500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Ratnici</title>
-    <desc lang="sl">Pridružite se Teriju Šapertu dok otkriva tajne kulture havajskog ratnika i proučava taktiku kralja Kamehameha Velikog.</desc>
-    <date>2009</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/12/04/9875ade9_6108_4796_8bf4_97ad8af18a6b_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222041500 +0000" stop="20261222050000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Svemir</title>
-    <desc lang="sl">Naš svemir čini energija, od snažnih mlazova iz crnih rupa do sirovih nuklearnih eksplozija na našem Suncu. A ipak ukupna količina energije u svemiru ostaje u savršenoj ravnoteži, bez imalo viška ili manjka.</desc>
-    <date>2009</date>
-    <category lang="sl">Astronomija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
-  </programme>
-  <programme start="20261222050000 +0000" stop="20261222054500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
-    <desc lang="sl">Udar asteroida pre 65 miliona godina doveo je do nestanka dinosaurusa. Šta bi se dogodilo da slična stena iz svemira ponovo udari u isto mesto? Kako bi se savremeni čovek izborio sa nizom prirodnih katastrofa.</desc>
-    <date>2016</date>
-    <category lang="sl">Nauka</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222054500 +0000" stop="20261222063000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Arhiva NLO</title>
-    <desc lang="sl">Počevši od 1960-ih, hiljade sletanja, preletanja i sudara NLO-a ostavili su naučne dokaze za proučavanje. Ovi događaji su postali poznati u oblasti NLOlogije kao "slučajevi tragova".</desc>
-    <date>2004</date>
-    <category lang="sl">Naučna fantastika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/8c100e7c-913c-4f6a-b9a8-f722db69a7d3_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222063000 +0000" stop="20261222071500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
-    <desc lang="sl">Dokazi nastavljaju da se gomilaju i pojavljuju se obrasci, dok grupa bivših američkih insajdera traži istinu iza NLO-a. Šokantni novi susret odvodi ih u drugi deo SAD-a, gde još dva vojna očevica rizikuju svoju karijeru.</desc>
-    <date>2019</date>
-    <category lang="sl">Vanzemaljci</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/27/e181f638-958c-4611-ad0d-c1f9f5ccde48_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222071500 +0000" stop="20261222080000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Drevni vanzemaljci</title>
-    <desc lang="sl">Šta ako Mesec nije prirodno nebesko telo kako verujemo? Neidentifikovani lunarni objekti na fotografijama NASA možda su strukture koje su vanzemaljci podigli na Mesecu, i eventualni dokaz onoga što leži ispod površine.</desc>
-    <date>2016</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222080000 +0000" stop="20261222082000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Od opsesije svilom do pada Konstantinopolja, od otkrića Amerike do početka industrijske revolucije, želja za luksuzom je oblikovala našu istoriju i evoluciju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222082000 +0000" stop="20261222084500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Pre nekih 10 000 godina, ljudi su otkrili zemljoradnju. Ali kada su im žetve propale, rane zemljoradničke zajednice su se suočile sa novom pretnjom: ratom. Tada je stvorena trka u naoružanju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222084500 +0000" stop="20261222093000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Ros Kemp: Lovac na blaga potopljenih brodova</title>
-    <desc lang="sl">Ros završava specijalizovanu "SCUBA" obuku ronjenja kod profesionalnog supervizora ronjenja Nila Broka; inspirisan pričama njegovih rođaka koji su preživeli brodolom, odlazi u istorijsku pomorsku bazu Kraljevske mornarice na udaljenim ostrvima Orkni.</desc>
-    <date>2022</date>
-    <category lang="sl">Putovanje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/05/9da4187c-2314-40db-a1bc-0f15637e91fa_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222093000 +0000" stop="20261222101500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Ratnici</title>
-    <desc lang="sl">Pridružite se Teriju Šapertu dok otkriva tajne kulture havajskog ratnika i proučava taktiku kralja Kamehameha Velikog.</desc>
-    <date>2009</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/12/04/9875ade9_6108_4796_8bf4_97ad8af18a6b_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222101500 +0000" stop="20261222110000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Svemir</title>
-    <desc lang="sl">Naš svemir čini energija, od snažnih mlazova iz crnih rupa do sirovih nuklearnih eksplozija na našem Suncu. A ipak ukupna količina energije u svemiru ostaje u savršenoj ravnoteži, bez imalo viška ili manjka.</desc>
-    <date>2009</date>
-    <category lang="sl">Astronomija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
-  </programme>
-  <programme start="20261222110000 +0000" stop="20261222114500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
-    <desc lang="sl">Udar asteroida pre 65 miliona godina doveo je do nestanka dinosaurusa. Šta bi se dogodilo da slična stena iz svemira ponovo udari u isto mesto? Kako bi se savremeni čovek izborio sa nizom prirodnih katastrofa.</desc>
-    <date>2016</date>
-    <category lang="sl">Nauka</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222114500 +0000" stop="20261222123000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Arhiva NLO</title>
-    <desc lang="sl">Počevši od 1960-ih, hiljade sletanja, preletanja i sudara NLO-a ostavili su naučne dokaze za proučavanje. Ovi događaji su postali poznati u oblasti NLOlogije kao "slučajevi tragova".</desc>
-    <date>2004</date>
-    <category lang="sl">Naučna fantastika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/8c100e7c-913c-4f6a-b9a8-f722db69a7d3_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222123000 +0000" stop="20261222131500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
-    <desc lang="sl">Dokazi nastavljaju da se gomilaju i pojavljuju se obrasci, dok grupa bivših američkih insajdera traži istinu iza NLO-a. Šokantni novi susret odvodi ih u drugi deo SAD-a, gde još dva vojna očevica rizikuju svoju karijeru.</desc>
-    <date>2019</date>
-    <category lang="sl">Vanzemaljci</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/27/e181f638-958c-4611-ad0d-c1f9f5ccde48_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222131500 +0000" stop="20261222140000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Drevni vanzemaljci</title>
-    <desc lang="sl">Šta ako Mesec nije prirodno nebesko telo kako verujemo? Neidentifikovani lunarni objekti na fotografijama NASA možda su strukture koje su vanzemaljci podigli na Mesecu, i eventualni dokaz onoga što leži ispod površine.</desc>
-    <date>2016</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222140000 +0000" stop="20261222142000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Od opsesije svilom do pada Konstantinopolja, od otkrića Amerike do početka industrijske revolucije, želja za luksuzom je oblikovala našu istoriju i evoluciju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222142000 +0000" stop="20261222144500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Pre nekih 10 000 godina, ljudi su otkrili zemljoradnju. Ali kada su im žetve propale, rane zemljoradničke zajednice su se suočile sa novom pretnjom: ratom. Tada je stvorena trka u naoružanju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222144500 +0000" stop="20261222153000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Ros Kemp: Lovac na blaga potopljenih brodova</title>
-    <desc lang="sl">Ros završava specijalizovanu "SCUBA" obuku ronjenja kod profesionalnog supervizora ronjenja Nila Broka; inspirisan pričama njegovih rođaka koji su preživeli brodolom, odlazi u istorijsku pomorsku bazu Kraljevske mornarice na udaljenim ostrvima Orkni.</desc>
-    <date>2022</date>
-    <category lang="sl">Putovanje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/05/9da4187c-2314-40db-a1bc-0f15637e91fa_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222153000 +0000" stop="20261222161500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Ratnici</title>
-    <desc lang="sl">Pridružite se Teriju Šapertu dok otkriva tajne kulture havajskog ratnika i proučava taktiku kralja Kamehameha Velikog.</desc>
-    <date>2009</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/12/04/9875ade9_6108_4796_8bf4_97ad8af18a6b_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222161500 +0000" stop="20261222170000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Svemir</title>
-    <desc lang="sl">Planete sa prstenovima oduzimaju dah, pogubne su i ne prestaju da iznenađuju. Fantastični prstenovi Saturna vekovima opčinjavaju naučnike.</desc>
-    <date>2009</date>
-    <category lang="sl">Astronomija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
-  </programme>
-  <programme start="20261222170000 +0000" stop="20261222174500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Inženjering koji je izgradio svet</title>
-    <desc lang="sl">Dvojica majstora izgradnje puteva su proveli decenije trudeći se da stvore sistem autoputeva koji će povezati svaki grad i velegrad u Americi. To će biti najveći javni radni projekat u istoriji.</desc>
-    <date>2021</date>
-    <category lang="sl">Tehnologija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222174500 +0000" stop="20261222183000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Arhiva NLO</title>
-    <desc lang="sl">Udubite se u posledice incidenta u Rozvelu 1947. godine, kada mnogi veruju da se svemirski brod vanzemaljaca srušio u Novom Meksiku.</desc>
-    <date>2005</date>
-    <category lang="sl">Naučna fantastika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/8c100e7c-913c-4f6a-b9a8-f722db69a7d3_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222183000 +0000" stop="20261222191500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
-    <desc lang="sl">Susret u srcu Amerike ukazuje na uznemirujući preokret u NLO fenomenu. Tim prati trag eksplozivnih dokaza koji povezuju NLO sa najrazornijim oružjem u istoriji čovečanstva.</desc>
-    <date>2019</date>
-    <category lang="sl">Vanzemaljci</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/27/e181f638-958c-4611-ad0d-c1f9f5ccde48_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222191500 +0000" stop="20261222200000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Drevni vanzemaljci</title>
-    <desc lang="sl">U Rusiji postoji "kosmizam", verovanje da je naša civilizacija nastala u svemiru i da je predodređeno da se u svemir i vrati. Ali mnogi veruju da je u komunizmu podignut zid koji skriva kontakte sa vanzemaljcima u Rusiji.</desc>
-    <date>2016</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222200000 +0000" stop="20261222204500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Izgubljena istorija Breda Melcera</title>
-    <desc lang="sl">Tim se pridružuje potrazi za izgubljenim snimcima tajne misije u Normandiji. Mogu li da pronađu i najpoznatiju gitaru Džordža Harisona, jednog od Bitlsa.</desc>
+  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Paklene mačke</title>
+    <desc lang="sl">Stenli i Šelbi su nasilni kada su zajedno - pa kako onda njihovi vlasnici da pozovu nekoga u goste? Pored toga, Fin ima naviku da uskače u dečji krevetac.</desc>
     <date>2014</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/12/8b06885d_81dc_4628_a121_962630e4ee81_stb_xl.jpg" />
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/30/83fa34b6-7f2a-4fde-b11a-c5de1bba626c_stb_xl.jpg" />
   </programme>
-  <programme start="20261222204500 +0000" stop="20261222213000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Gradovi podzemnog sveta</title>
-    <desc lang="sl">Savremeni gradovi širom sveta leže na starim gradovima nepoznate istorije. Ova serija istražuje cisterne, grobnice i tajna skrovišta drevnih gradova, pa i brodske olupine koje su vekovima bile izgubljene pod zemljom.</desc>
-    <date>2008</date>
-    <category lang="sl">Grad</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/4c0e47ca-21e0-4b5a-9c78-5d06ae603916_stb_xl.jpg" />
+  <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Pa to su Irvinovi!</title>
+    <desc lang="sl">Porodica Irvin - Teri, Bindi i Robert - svojim radom u velikom australijskom zoološkom vrtu nastavlja tradiciju Stiva Irvina u cilju zaštite životinja.</desc>
+    <date>2018</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/16/fa97e3d5-86ab-4c72-9da3-4f1f4f20e1a4_stb_xl.jpg" />
   </programme>
-  <programme start="20261222213000 +0000" stop="20261222221500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Izgubljena istorija Breda Melcera</title>
-    <desc lang="sl">U specijalnoj epizodi finala serije, Bred Melcer pruža najnovije vesti kako saveti gledalaca pomažu u pretrazi za izgubljenim i ukradenim istorijskim predmetima.</desc>
-    <date>2014</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/12/8b06885d_81dc_4628_a121_962630e4ee81_stb_xl.jpg" />
+  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
+    <desc lang="sl">U veterinarskoj ambulanti Planned Pethood Plus ne postoji pojam "uobičajen dan". Za brojne klijente i njihove ljubimce, neobični veterinar dr Džef Jang predstavlja poslednju nadu.</desc>
+    <date>2016</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
   </programme>
-  <programme start="20261222221500 +0000" stop="20261222230000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Svemir</title>
-    <desc lang="sl">Planete sa prstenovima oduzimaju dah, pogubne su i ne prestaju da iznenađuju. Fantastični prstenovi Saturna vekovima opčinjavaju naučnike.</desc>
-    <date>2009</date>
-    <category lang="sl">Astronomija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Izvanredni bazeni - Smeli projekti</title>
+    <desc lang="sl">Lukas preuzima gotovo nemoguć izazov transformacije malog prigradskog dvorišta u prostor s bazenom dostojan luksuznog odmarališta s pet zvezdica.</desc>
+    <date>2016</date>
+    <category lang="sl">Zabava</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/07/18/a0615d9e-392b-4895-9623-697ba9ad48b8_stb_xl.jpg" />
   </programme>
-  <programme start="20261222230000 +0000" stop="20261222234500 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Inženjering koji je izgradio svet</title>
-    <desc lang="sl">Dvojica majstora izgradnje puteva su proveli decenije trudeći se da stvore sistem autoputeva koji će povezati svaki grad i velegrad u Americi. To će biti najveći javni radni projekat u istoriji.</desc>
-    <date>2021</date>
-    <category lang="sl">Tehnologija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
+  <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Poslednji stanovnici Aljaske</title>
+    <desc lang="sl">Bliži se kraj zime i stanovnici planiraju buduće aktivnosti. Bob obučava Rugera da bude lovački pas, a Rej se priprema za život bez kćerki.</desc>
+    <date>2015</date>
+    <category lang="sl">Životni stil</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/46499dc1-09d0-43cc-9c82-c68de0fe63ca_stb_xl.jpg" />
     <rating system="SI">
-      <value>6+</value>
+      <value>1+</value>
     </rating>
   </programme>
-  <programme start="20261222234500 +0000" stop="20261223003000 +0000" channel="History.2.HD.rs">
-    <title lang="sl">Arhiva NLO</title>
-    <desc lang="sl">Udubite se u posledice incidenta u Rozvelu 1947. godine, kada mnogi veruju da se svemirski brod vanzemaljaca srušio u Novom Meksiku.</desc>
-    <date>2005</date>
-    <category lang="sl">Naučna fantastika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/8c100e7c-913c-4f6a-b9a8-f722db69a7d3_stb_xl.jpg" />
+  <programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Život u divljini Aljaske</title>
+    <desc lang="sl">Braunovi pokušavaju da zaštite najnovijeg člana porodice od medveda koji sada traže hranu na ostrvu Čičagova. Met se bori za svoj život dok pokušava da se vrati kući.</desc>
+    <date>2017</date>
+    <category lang="sl">Porodični zivot</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/08/18/043e7740-f005-4e94-bc3e-f10740d37c86_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Teksaški lovočuvari</title>
+    <desc lang="sl">Specijalni tim teksaških lovočuvara provodi nedelju dana u plutajućoj kućici kako bi zaustavio akcije krijumčarenja droge preko granice.</desc>
+    <date>2016</date>
+    <category lang="sl">Priroda</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/21/6ef581b0-046a-4f3e-bfbb-d0ec05610e82_xl.jpg" />
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Preživeo sam</title>
+    <desc lang="sl">Pogledajte dirljive priče ljudi koji su prkosili smrti i koji su, uprkos preprekama i posledicama bili odlučni da prežive napade životinja.</desc>
+    <date>2011</date>
+    <category lang="sl">Preživljavanje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/12/06/1188647f_875a_4eb4_8b9f_5a41cd6a9ba5_xl.jpg" />
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261225234500 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Smrtonosna ostrva</title>
+    <desc lang="sl">Dejv Salmoni, biolog i stručnjak za životinje grabljivce, odlazi na planinsko ostrvo u severoistočnom Pacifiku koje je dom velikom broju grizli medveda.</desc>
+    <date>2014</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/03/31/801646c3_763a_4c0a_9b01_95d2c025a174_xl.jpg" />
+  </programme>
+  <programme start="20261225234500 +0000" stop="20261226003000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Policija za životinje Majami</title>
+    <desc lang="sl">Kada CCTV kamera snimi čoveka kako prebija mačku, istražitelji moraju da ga uhvate. Nehat dovodi dva psa do ivice smrti, a sove su spasene sa gradilišta.</desc>
+    <date>2010</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/28/e4433e80-b1a7-4fef-b2c1-04128e216671_xl.jpg" />
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226011500 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Akvarijumi</title>
+    <desc lang="sl">Adrijan Piterson, jedan od najcenjenijih igrača američkog fudbala, traži elegantan akvarijum koji treba da bude dragoceniji od njegove police prepune trofeja i nagrada.</desc>
+    <date>2017</date>
+    <category lang="sl">Profesija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/057cd72f-c730-440f-8e41-578564dd59ac_xl.jpg" />
+    <rating system="SI">
+      <value>1+</value>
+    </rating>
+  </programme>
+  <programme start="20261226011500 +0000" stop="20261226020000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Policija za životinje Feniks</title>
+    <desc lang="sl">Istražiteljka MekHju pronalazi psa sa povređenom nogom. Šta se desilo sa njim? A istražitelj Ej Džej je užasnut zbog šteneta koje umire od infekcije krpeljima.</desc>
+    <date>2009</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/17/bcf592af-2e76-4c03-9072-dbe471c46a3f_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226024500 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Policija za životinje Feniks</title>
+    <desc lang="sl">Istražitelji Mekhju i DeBolt otkrivaju strašan slučaj zapostavljanja, dok pronalaze 50 zaraženih i deformisanih životinja u kući bivšeg uzgajivača pasa.</desc>
+    <date>2009</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/17/bcf592af-2e76-4c03-9072-dbe471c46a3f_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226024500 +0000" stop="20261226033000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Poslednji stanovnici Aljaske</title>
+    <desc lang="sl">Bliži se kraj zime i stanovnici planiraju buduće aktivnosti. Bob obučava Rugera da bude lovački pas, a Rej se priprema za život bez kćerki.</desc>
+    <date>2015</date>
+    <category lang="sl">Životni stil</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/46499dc1-09d0-43cc-9c82-c68de0fe63ca_stb_xl.jpg" />
+    <rating system="SI">
+      <value>1+</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226041500 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Život u divljini Aljaske</title>
+    <desc lang="sl">Bilijev san o samoodrživosti je na ispitu dok Braunovi počinju svoj najveći projekat do sada, a Met i Bam pomažu proširenje Brauntauna svojim ličnim poduhvatima.</desc>
+    <date>2017</date>
+    <category lang="sl">Porodični zivot</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/08/18/043e7740-f005-4e94-bc3e-f10740d37c86_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261226041500 +0000" stop="20261226050000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Paklene mačke</title>
+    <desc lang="sl">Jedan par koji ne može da počne zajednički život zbog nasilne mačke i ratni veteran čija mačka nasilno reaguje na malog psa njegove devojke traže Džeksonov savet.</desc>
+    <date>2012</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/08/29/2268ffa9-15de-44b1-90d8-37532b34c4e0_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226055000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
+    <desc lang="sl">Nova sezona donosi nove izazove dok se centar za spasavanje Viljalobos širi izvan Nju Orleansa, otvaranjem pridruženog utočišta u susednoj parohiji.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/12/21/145340bc-a4fd-4ec0-810f-5f5292e08782_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226055000 +0000" stop="20261226064000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
+    <desc lang="sl">Tija je pred izazovom dok spasava psa vezanog u praznoj kući, a Tanja pokušava da udomi neobičnog stanovnika, i hoće li zdravstveni problem predstavljati rizik za usvajanje.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/12/21/145340bc-a4fd-4ec0-810f-5f5292e08782_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226064000 +0000" stop="20261226073000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
+    <desc lang="sl">Šansa za pronalaženje doma za jednog psa je ugrožena kada mu pronađu tumor. U međuvremenu, Tija se suočava sa teškom odlukom kada agresivni pas postane opasan po njeno osoblje.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/12/21/145340bc-a4fd-4ec0-810f-5f5292e08782_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226073000 +0000" stop="20261226082500 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Život veterinara</title>
+    <desc lang="sl">Dr Ros i veterinarski tehničar Kira užurbano spasavaju život mačke koju su povredila vatrogasna kola. Dr Blu leči svinju od 300 kg, koja pati od artritisa.</desc>
+    <date>2017</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/09/61dce1a1-d9a4-4a62-a20c-0134487bc850_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226082500 +0000" stop="20261226092000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Život veterinara</title>
+    <desc lang="sl">Dr Ros zbrinjava par petlića učesnika u tuči u seoskom dvorištu i pridružuje se Dr Lavinu zbog konsultacija o hijeni. Dr Blu leči paralizovanog jorkširskog terijera.</desc>
+    <date>2017</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/09/61dce1a1-d9a4-4a62-a20c-0134487bc850_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226092000 +0000" stop="20261226101500 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
+    <desc lang="sl">Pretresen lastnik na kliniko pripelje zlatega prinašalca z zlomljeno taco. Kasneje pa dr. Jeff in ekipa poskrbijo za beagla, ki je utrpel napad drugega psa.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
+  </programme>
+  <programme start="20261226101500 +0000" stop="20261226111000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
+    <desc lang="sl">Čudotvorni Dr. Džef Jang i njegov tim leče i spašavaju živote bezbroj ljubimaca na jednoj od najzauzetijih klinika u Americi.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
+  </programme>
+  <programme start="20261226111000 +0000" stop="20261226120500 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Pa to su Irvinovi!</title>
+    <desc lang="sl">Robert zabrinuto gleda kako Inda Komodo zmaj upoznaje potencijalnog partnera za parenje. Osim toga, Teri se bavi pitonom sa neobičnom izraslinom.</desc>
+    <date>2021</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/07/25/7df8818d-9df2-456d-a23c-3f53e9e04ba5_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226120500 +0000" stop="20261226130000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Pa to su Irvinovi!</title>
+    <desc lang="sl">Veliki je dan u zoološkom vrtu jer dočekuju četiri sumatranska slona. Robert spašava krokodila iz predgrađa, a Bindi i Čendler imaju iznenađenje.</desc>
+    <date>2021</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/07/25/7df8818d-9df2-456d-a23c-3f53e9e04ba5_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226140000 +0000" channel="Animal.Planet.HD.(RS).rs">
+    <title lang="sl">Džeremi Vejd: Mračne vode</title>
+    <desc lang="sl">Ribolovac Džeremi Vejd odlazi u Australiju da istraži ogromnog slatkovodnog predatora za koga su mnogi verovali da je izumro. Šta će otkriti.</desc>
+    <date>2019</date>
+    <category lang="sl">Pecanje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/18/878c4597-f33b-4b37-a085-72bba5078d9a_stb_xl.jpg" />
   </programme>
   <programme start="20261223003000 +0000" stop="20261223011500 +0000" channel="History.2.HD.rs">
     <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
@@ -90156,203 +89853,274 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20261222003500 +0000" stop="20261222012000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261225140000 +0000" stop="20261225144500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Gradovi podzemnog sveta</title>
+    <desc lang="sl">Priča o tajnim savezničkim tunelima u Belgiji u Drugom svetskom ratu.</desc>
+    <date>2008</date>
+    <category lang="sl">Grad</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/4c0e47ca-21e0-4b5a-9c78-5d06ae603916_stb_xl.jpg" />
   </programme>
-  <programme start="20261222012000 +0000" stop="20261222020500 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261225144500 +0000" stop="20261225153000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Kopanje za istinom</title>
+    <desc lang="sl">Kakve tajne krije 5000 godina staro telo ledenog čoveka sa Alpa.</desc>
+    <date>2005</date>
+    <category lang="sl">Arheologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/06/03/239c0030-d148-487f-a059-66ac0615c506_stb_xl.jpg" />
   </programme>
-  <programme start="20261222020500 +0000" stop="20261222025000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261225153000 +0000" stop="20261225161500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Dešifrovano</title>
+    <desc lang="sl">Pokušavamo da saznamo zašto američka vlada ne dozvoljava da telo istraživača bude sahranjeno u skladu sa željama njegove porodice.</desc>
+    <date>2010</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/28/0569d0b9-c877-4083-89fb-2ed71aa7601c_stb_xl.jpg" />
   </programme>
-  <programme start="20261222025000 +0000" stop="20261222033500 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261225161500 +0000" stop="20261225170000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Svemir</title>
+    <desc lang="sl">Pulsari su majušni, njihov prečnik iznosi tek nekoliko kilometara, ali rotiraju brzo kao kuhinjski blender i jure nebom uz mlazove zračenja zbog čega se čini da se pale i gase. Kvazari su na drugom kraju spektra.</desc>
+    <date>2009</date>
+    <category lang="sl">Astronomija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
   </programme>
-  <programme start="20261222033500 +0000" stop="20261222041500 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261225170000 +0000" stop="20261225174500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Inženjering koji je izgradio svet</title>
+    <desc lang="sl">Dve moćne nacije, Francuska i Amerika, takmiče se da naprave vodeni put kojim će spojiti Atlantik i Pacifik.</desc>
+    <date>2021</date>
+    <category lang="sl">Tehnologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222041500 +0000" stop="20261222050000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261225174500 +0000" stop="20261225183000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Lovci na NLO</title>
+    <desc lang="sl">Istraga ogromne pulsirajuće svetlosti viđene na nebu blizu Ohaja 1994. godine. Radista opisuje šta je video i objašnjava da "nikad nije video nešto što se tako brzo kreće".</desc>
+    <date>2008</date>
+    <category lang="sl">Paranormalni</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/55fe2d1e-f89a-469a-9ac4-9eb62db74ce5_xl.jpg" />
   </programme>
-  <programme start="20261222050000 +0000" stop="20261222055000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Zaspanka za vojnike</title>
-    <desc lang="sl">Stevan i drugovi pripremaju se za pokret. Između vojnika postepeno se rađa prijateljstvo, saznajemo i njihove sudbine i ono što su ostavili kod kuće a pokušaj dezerterstva jednog vojnika i surova kazna nad njim, vojnike još više zbližava. Nakon toliko godina, komdant se pred Stevanom iskreno kaje zbog svega što je morao da uradi da održi disciplinu u vojsci. Stevan, dvadeset godina kasnije, na sve to sad gleda drugim očima..</desc>
-    <date>2019</date>
-    <category lang="sl">Drama</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/10/64b42711-9cba-4aaa-bf63-467809e464e7_stb_xl.jpg" />
+  <programme start="20261225183000 +0000" stop="20261225191500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Neidentifikovani: Tajne američkih istraga o NLO-ima</title>
+    <desc lang="sl">Na izuzetno aktivnoj inernacionalnoj lokaciji uočavanja NLO-a, Lu Elizondo otkriva ekskluzivni snimak sjajne kugle koju je nedavno snimio civilni pilot na 10.000 metara i istražuje moguću povezanost sa tajnim tehnologijama Sovjetskog Saveza.</desc>
+    <date>2020</date>
+    <category lang="sl">Vanzemaljci</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/09/08/524a1b29-0927-4bca-995a-49dba331135b_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222055000 +0000" stop="20261222064000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261225191500 +0000" stop="20261225200000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Drevni vanzemaljci</title>
+    <desc lang="sl">Od svih hinduističkih bogova, najvažnija je Šiva uništiteljka. Teoretičari kažu da je ovo biće koje poseduje neverovatna oružja možda bio vanzemaljac koji je doneo na Zemlju naprednu tehnologiju.</desc>
+    <date>2016</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
   </programme>
-  <programme start="20261222064000 +0000" stop="20261222073000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261225200000 +0000" stop="20261225204500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
+    <desc lang="sl">Ljudsku civilizaciju napada katastrofalna ali nevidljiva pretnja iz svemira. Dok se ogromna crna rupa približava našoj planeti, njena gravitacija izaziva zemljotrese, erupcije vulkana i cunamije nezapamćene snage.</desc>
+    <date>2016</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222073000 +0000" stop="20261222082000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261225204500 +0000" stop="20261225213000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Građevinske katastrofe</title>
+    <desc lang="sl">Istražujemo klizište koje je progutalo čitavo susedstvo i potpuno zbunilo naučnike. Dalje, da li su konstruktori krivi za smrt više od 200.000 ljudi na Haitiju.</desc>
+    <date>2015</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/724d9b02-f90e-424e-bd5e-8b6bf3dbb96d_stb_xl.jpg" />
   </programme>
-  <programme start="20261222082000 +0000" stop="20261222091000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Zaspanka za vojnike</title>
-    <desc lang="sl">Stevan i drugovi pripremaju se za pokret. Između vojnika postepeno se rađa prijateljstvo, saznajemo i njihove sudbine i ono što su ostavili kod kuće a pokušaj dezerterstva jednog vojnika i surova kazna nad njim, vojnike još više zbližava. Nakon toliko godina, komdant se pred Stevanom iskreno kaje zbog svega što je morao da uradi da održi disciplinu u vojsci. Stevan, dvadeset godina kasnije, na sve to sad gleda drugim očima..</desc>
-    <date>2019</date>
-    <category lang="sl">Drama</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/10/64b42711-9cba-4aaa-bf63-467809e464e7_stb_xl.jpg" />
+  <programme start="20261225213000 +0000" stop="20261225221500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Planeta Zemlja serijski ubica</title>
+    <desc lang="sl">U ovoj epizodi plameni tornado muči grupu vatrogasaca; havajski vulkan briše ostrvski raj sa karte; lavina stenja i krša zbrisala je selo u Hondurasu.</desc>
+    <date>2012</date>
+    <category lang="sl">Prirodna katastrofa</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/01/08/5d055cb5_4efb_48af_9178_969c469aa4bb_stb_xl.jpg" />
   </programme>
-  <programme start="20261222091000 +0000" stop="20261222100000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261225221500 +0000" stop="20261225230000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Svemir</title>
+    <desc lang="sl">Pulsari su majušni, njihov prečnik iznosi tek nekoliko kilometara, ali rotiraju brzo kao kuhinjski blender i jure nebom uz mlazove zračenja zbog čega se čini da se pale i gase. Kvazari su na drugom kraju spektra.</desc>
+    <date>2009</date>
+    <category lang="sl">Astronomija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
   </programme>
-  <programme start="20261222100000 +0000" stop="20261222105000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261225230000 +0000" stop="20261225234500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Inženjering koji je izgradio svet</title>
+    <desc lang="sl">Dve moćne nacije, Francuska i Amerika, takmiče se da naprave vodeni put kojim će spojiti Atlantik i Pacifik.</desc>
+    <date>2021</date>
+    <category lang="sl">Tehnologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222105000 +0000" stop="20261222114000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261225234500 +0000" stop="20261226003000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Lovci na NLO</title>
+    <desc lang="sl">Istraga ogromne pulsirajuće svetlosti viđene na nebu blizu Ohaja 1994. godine. Radista opisuje šta je video i objašnjava da "nikad nije video nešto što se tako brzo kreće".</desc>
+    <date>2008</date>
+    <category lang="sl">Paranormalni</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/55fe2d1e-f89a-469a-9ac4-9eb62db74ce5_xl.jpg" />
   </programme>
-  <programme start="20261222114000 +0000" stop="20261222123000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261226003000 +0000" stop="20261226011500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Neidentifikovani: Tajne američkih istraga o NLO-ima</title>
+    <desc lang="sl">Na izuzetno aktivnoj inernacionalnoj lokaciji uočavanja NLO-a, Lu Elizondo otkriva ekskluzivni snimak sjajne kugle koju je nedavno snimio civilni pilot na 10.000 metara i istražuje moguću povezanost sa tajnim tehnologijama Sovjetskog Saveza.</desc>
+    <date>2020</date>
+    <category lang="sl">Vanzemaljci</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/09/08/524a1b29-0927-4bca-995a-49dba331135b_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222123000 +0000" stop="20261222132000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Zaspanka za vojnike</title>
-    <desc lang="sl">Stevan i drugovi pripremaju se za pokret. Između vojnika postepeno se rađa prijateljstvo, saznajemo i njihove sudbine i ono što su ostavili kod kuće a pokušaj dezerterstva jednog vojnika i surova kazna nad njim, vojnike još više zbližava. Nakon toliko godina, komdant se pred Stevanom iskreno kaje zbog svega što je morao da uradi da održi disciplinu u vojsci. Stevan, dvadeset godina kasnije, na sve to sad gleda drugim očima..</desc>
-    <date>2019</date>
-    <category lang="sl">Drama</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/10/64b42711-9cba-4aaa-bf63-467809e464e7_stb_xl.jpg" />
+  <programme start="20261226011500 +0000" stop="20261226020000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Drevni vanzemaljci</title>
+    <desc lang="sl">Od svih hinduističkih bogova, najvažnija je Šiva uništiteljka. Teoretičari kažu da je ovo biće koje poseduje neverovatna oružja možda bio vanzemaljac koji je doneo na Zemlju naprednu tehnologiju.</desc>
+    <date>2016</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
   </programme>
-  <programme start="20261222132000 +0000" stop="20261222141000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261226020000 +0000" stop="20261226024500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
+    <desc lang="sl">Ljudsku civilizaciju napada katastrofalna ali nevidljiva pretnja iz svemira. Dok se ogromna crna rupa približava našoj planeti, njena gravitacija izaziva zemljotrese, erupcije vulkana i cunamije nezapamćene snage.</desc>
+    <date>2016</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222141000 +0000" stop="20261222150000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261226024500 +0000" stop="20261226033000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Građevinske katastrofe</title>
+    <desc lang="sl">Istražujemo klizište koje je progutalo čitavo susedstvo i potpuno zbunilo naučnike. Dalje, da li su konstruktori krivi za smrt više od 200.000 ljudi na Haitiju.</desc>
+    <date>2015</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/724d9b02-f90e-424e-bd5e-8b6bf3dbb96d_stb_xl.jpg" />
   </programme>
-  <programme start="20261222150000 +0000" stop="20261222155000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Zaspanka za vojnike</title>
-    <desc lang="sl">Stevan i drugovi pripremaju se za pokret. Između vojnika postepeno se rađa prijateljstvo, saznajemo i njihove sudbine i ono što su ostavili kod kuće a pokušaj dezerterstva jednog vojnika i surova kazna nad njim, vojnike još više zbližava. Nakon toliko godina, komdant se pred Stevanom iskreno kaje zbog svega što je morao da uradi da održi disciplinu u vojsci. Stevan, dvadeset godina kasnije, na sve to sad gleda drugim očima..</desc>
-    <date>2019</date>
-    <category lang="sl">Drama</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/10/64b42711-9cba-4aaa-bf63-467809e464e7_stb_xl.jpg" />
+  <programme start="20261226033000 +0000" stop="20261226041500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Planeta Zemlja serijski ubica</title>
+    <desc lang="sl">U ovoj epizodi plameni tornado muči grupu vatrogasaca; havajski vulkan briše ostrvski raj sa karte; lavina stenja i krša zbrisala je selo u Hondurasu.</desc>
+    <date>2012</date>
+    <category lang="sl">Prirodna katastrofa</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/01/08/5d055cb5_4efb_48af_9178_969c469aa4bb_stb_xl.jpg" />
   </programme>
-  <programme start="20261222155000 +0000" stop="20261222164000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261226041500 +0000" stop="20261226050000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Svemir</title>
+    <desc lang="sl">Pulsari su majušni, njihov prečnik iznosi tek nekoliko kilometara, ali rotiraju brzo kao kuhinjski blender i jure nebom uz mlazove zračenja zbog čega se čini da se pale i gase. Kvazari su na drugom kraju spektra.</desc>
+    <date>2009</date>
+    <category lang="sl">Astronomija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
   </programme>
-  <programme start="20261222164000 +0000" stop="20261222173000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261226050000 +0000" stop="20261226054500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Inženjering koji je izgradio svet</title>
+    <desc lang="sl">Dve moćne nacije, Francuska i Amerika, takmiče se da naprave vodeni put kojim će spojiti Atlantik i Pacifik.</desc>
+    <date>2021</date>
+    <category lang="sl">Tehnologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222173000 +0000" stop="20261222181500 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261226054500 +0000" stop="20261226063000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Lovci na NLO</title>
+    <desc lang="sl">Istraga ogromne pulsirajuće svetlosti viđene na nebu blizu Ohaja 1994. godine. Radista opisuje šta je video i objašnjava da "nikad nije video nešto što se tako brzo kreće".</desc>
+    <date>2008</date>
+    <category lang="sl">Paranormalni</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/55fe2d1e-f89a-469a-9ac4-9eb62db74ce5_xl.jpg" />
   </programme>
-  <programme start="20261222181500 +0000" stop="20261222190000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261226063000 +0000" stop="20261226071500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Neidentifikovani: Tajne američkih istraga o NLO-ima</title>
+    <desc lang="sl">Na izuzetno aktivnoj inernacionalnoj lokaciji uočavanja NLO-a, Lu Elizondo otkriva ekskluzivni snimak sjajne kugle koju je nedavno snimio civilni pilot na 10.000 metara i istražuje moguću povezanost sa tajnim tehnologijama Sovjetskog Saveza.</desc>
+    <date>2020</date>
+    <category lang="sl">Vanzemaljci</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/09/08/524a1b29-0927-4bca-995a-49dba331135b_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222190000 +0000" stop="20261222195000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Zaspanka za vojnike</title>
-    <desc lang="sl">Pred vojskom je velika bitka koja će imati i teške posledice i smrt jednog od glavnih junaka. U neizvesnim časovima, Stevan sve to zapisuje. Vojnici postaju svesni koliko je smrt blizu ali nikoga nije strah za sopstveni život jer je otadžbina najvažnija.. Stevan i poručnik Aleksandar postaju sve bliži prijatelji, Stevan je duboko zadivljen njegovom hrabrošću i spremnošću da čak i pred komadantom brani svoje vojnike.</desc>
-    <date>2019</date>
-    <category lang="sl">Drama</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/10/64b42711-9cba-4aaa-bf63-467809e464e7_stb_xl.jpg" />
+  <programme start="20261226071500 +0000" stop="20261226080000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Drevni vanzemaljci</title>
+    <desc lang="sl">Od svih hinduističkih bogova, najvažnija je Šiva uništiteljka. Teoretičari kažu da je ovo biće koje poseduje neverovatna oružja možda bio vanzemaljac koji je doneo na Zemlju naprednu tehnologiju.</desc>
+    <date>2016</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
   </programme>
-  <programme start="20261222195000 +0000" stop="20261222204000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261226080000 +0000" stop="20261226084500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
+    <desc lang="sl">Ljudsku civilizaciju napada katastrofalna ali nevidljiva pretnja iz svemira. Dok se ogromna crna rupa približava našoj planeti, njena gravitacija izaziva zemljotrese, erupcije vulkana i cunamije nezapamćene snage.</desc>
+    <date>2016</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222204000 +0000" stop="20261222212500 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261226084500 +0000" stop="20261226093000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Građevinske katastrofe</title>
+    <desc lang="sl">Istražujemo klizište koje je progutalo čitavo susedstvo i potpuno zbunilo naučnike. Dalje, da li su konstruktori krivi za smrt više od 200.000 ljudi na Haitiju.</desc>
+    <date>2015</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/724d9b02-f90e-424e-bd5e-8b6bf3dbb96d_stb_xl.jpg" />
   </programme>
-  <programme start="20261222212500 +0000" stop="20261222221500 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261226093000 +0000" stop="20261226101500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Planeta Zemlja serijski ubica</title>
+    <desc lang="sl">U ovoj epizodi plameni tornado muči grupu vatrogasaca; havajski vulkan briše ostrvski raj sa karte; lavina stenja i krša zbrisala je selo u Hondurasu.</desc>
+    <date>2012</date>
+    <category lang="sl">Prirodna katastrofa</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/01/08/5d055cb5_4efb_48af_9178_969c469aa4bb_stb_xl.jpg" />
   </programme>
-  <programme start="20261222221500 +0000" stop="20261222230000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Kud puklo da puklo</title>
-    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
-    <date>2014</date>
-    <category lang="sl">Romantika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  <programme start="20261226101500 +0000" stop="20261226110000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Svemir</title>
+    <desc lang="sl">Pulsari su majušni, njihov prečnik iznosi tek nekoliko kilometara, ali rotiraju brzo kao kuhinjski blender i jure nebom uz mlazove zračenja zbog čega se čini da se pale i gase. Kvazari su na drugom kraju spektra.</desc>
+    <date>2009</date>
+    <category lang="sl">Astronomija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
   </programme>
-  <programme start="20261222230000 +0000" stop="20261222235000 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Zaspanka za vojnike</title>
-    <desc lang="sl">Pred vojskom je velika bitka koja će imati i teške posledice i smrt jednog od glavnih junaka. U neizvesnim časovima, Stevan sve to zapisuje. Vojnici postaju svesni koliko je smrt blizu ali nikoga nije strah za sopstveni život jer je otadžbina najvažnija.. Stevan i poručnik Aleksandar postaju sve bliži prijatelji, Stevan je duboko zadivljen njegovom hrabrošću i spremnošću da čak i pred komadantom brani svoje vojnike.</desc>
-    <date>2019</date>
-    <category lang="sl">Drama</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/10/64b42711-9cba-4aaa-bf63-467809e464e7_stb_xl.jpg" />
+  <programme start="20261226110000 +0000" stop="20261226114500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Inženjering koji je izgradio svet</title>
+    <desc lang="sl">Dve moćne nacije, Francuska i Amerika, takmiče se da naprave vodeni put kojim će spojiti Atlantik i Pacifik.</desc>
+    <date>2021</date>
+    <category lang="sl">Tehnologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
   </programme>
-  <programme start="20261222235000 +0000" stop="20261223003500 +0000" channel="Nova.Series.rs">
-    <title lang="sl">Dar Mar</title>
-    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
-    <category lang="sl">Komedija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  <programme start="20261226114500 +0000" stop="20261226123000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Lovci na NLO</title>
+    <desc lang="sl">Istraga ogromne pulsirajuće svetlosti viđene na nebu blizu Ohaja 1994. godine. Radista opisuje šta je video i objašnjava da "nikad nije video nešto što se tako brzo kreće".</desc>
+    <date>2008</date>
+    <category lang="sl">Paranormalni</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/55fe2d1e-f89a-469a-9ac4-9eb62db74ce5_xl.jpg" />
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226131500 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Neidentifikovani: Tajne američkih istraga o NLO-ima</title>
+    <desc lang="sl">Na izuzetno aktivnoj inernacionalnoj lokaciji uočavanja NLO-a, Lu Elizondo otkriva ekskluzivni snimak sjajne kugle koju je nedavno snimio civilni pilot na 10.000 metara i istražuje moguću povezanost sa tajnim tehnologijama Sovjetskog Saveza.</desc>
+    <date>2020</date>
+    <category lang="sl">Vanzemaljci</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/09/08/524a1b29-0927-4bca-995a-49dba331135b_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261226131500 +0000" stop="20261226140000 +0000" channel="History.2.HD.rs">
+    <title lang="sl">Drevni vanzemaljci</title>
+    <desc lang="sl">Od svih hinduističkih bogova, najvažnija je Šiva uništiteljka. Teoretičari kažu da je ovo biće koje poseduje neverovatna oružja možda bio vanzemaljac koji je doneo na Zemlju naprednu tehnologiju.</desc>
+    <date>2016</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
   </programme>
   <programme start="20261223003500 +0000" stop="20261223012000 +0000" channel="Nova.Series.rs">
     <title lang="sl">Dar Mar</title>
@@ -90875,6 +90643,227 @@
     </rating>
   </programme>
   <programme start="20261225132000 +0000" stop="20261225141000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225141000 +0000" stop="20261225150000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225150000 +0000" stop="20261225155000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kljun</title>
+    <desc lang="sl">Detektivka Sonja Kljun poslata je po kazni iz Beograda u Suboticu da istraži sumnjivo samoubistvo sina lokalnog moćnika. Uprkos toplom dočeku novih kolega, Sonja je motivisana da što pre završi zadatak i vrati se svojoj porodici koja prolazi kroz krizni period, kao i važnom policijskom slučaju koji je morala da napusti. Međutim, istančana intuicija i neobični snovi koji joj se javljaju ukazuju na to da smrt mladića možda ipak nije bila samoubistvo.</desc>
+    <date>2021</date>
+    <category lang="sl">Misterija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/01/18/6107c54d-c1e0-46d7-8933-058c10e34879_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261225155000 +0000" stop="20261225164000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <date>2020</date>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/9b46ccc1-654f-4f08-bd98-30ad351f5d84_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225164000 +0000" stop="20261225173000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <date>2020</date>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/9b46ccc1-654f-4f08-bd98-30ad351f5d84_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225173000 +0000" stop="20261225181500 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225181500 +0000" stop="20261225190000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225195000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kljun</title>
+    <desc lang="sl">Lokalni moćnik, Sveta Surla, koristi različita sredstva da bi vršio pritisak na Sonjinu policijsku istragu, koja je dodatno otežana njenom komplikovanom porodičnom situacijom. Pijani susret Sonje sa novinarom Julijanom dovodi do curenja informacija i smrti nevinog doušnika, što stvara dodatnu napetost sa kolegama. Sonjina intuicija je napokon dovodi do osumnjičenog, nažalost prekasno.</desc>
+    <date>2021</date>
+    <category lang="sl">Misterija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/01/18/6107c54d-c1e0-46d7-8933-058c10e34879_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261225195000 +0000" stop="20261225204000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225204000 +0000" stop="20261225212500 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225212500 +0000" stop="20261225221500 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225221500 +0000" stop="20261225230000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261225235000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kljun</title>
+    <desc lang="sl">Lokalni moćnik, Sveta Surla, koristi različita sredstva da bi vršio pritisak na Sonjinu policijsku istragu, koja je dodatno otežana njenom komplikovanom porodičnom situacijom. Pijani susret Sonje sa novinarom Julijanom dovodi do curenja informacija i smrti nevinog doušnika, što stvara dodatnu napetost sa kolegama. Sonjina intuicija je napokon dovodi do osumnjičenog, nažalost prekasno.</desc>
+    <date>2021</date>
+    <category lang="sl">Misterija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/01/18/6107c54d-c1e0-46d7-8933-058c10e34879_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261225235000 +0000" stop="20261226003500 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226003500 +0000" stop="20261226012000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226012000 +0000" stop="20261226020500 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226020500 +0000" stop="20261226025000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226025000 +0000" stop="20261226033500 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226033500 +0000" stop="20261226041500 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <date>2020</date>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/9b46ccc1-654f-4f08-bd98-30ad351f5d84_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226041500 +0000" stop="20261226050000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226055000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kljun</title>
+    <desc lang="sl">Lokalni moćnik, Sveta Surla, koristi različita sredstva da bi vršio pritisak na Sonjinu policijsku istragu, koja je dodatno otežana njenom komplikovanom porodičnom situacijom. Pijani susret Sonje sa novinarom Julijanom dovodi do curenja informacija i smrti nevinog doušnika, što stvara dodatnu napetost sa kolegama. Sonjina intuicija je napokon dovodi do osumnjičenog, nažalost prekasno.</desc>
+    <date>2021</date>
+    <category lang="sl">Misterija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/01/18/6107c54d-c1e0-46d7-8933-058c10e34879_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261226055000 +0000" stop="20261226064000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226064000 +0000" stop="20261226073000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <date>2020</date>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/9b46ccc1-654f-4f08-bd98-30ad351f5d84_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226073000 +0000" stop="20261226082000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <date>2020</date>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/9b46ccc1-654f-4f08-bd98-30ad351f5d84_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226082000 +0000" stop="20261226091000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kljun</title>
+    <desc lang="sl">Lokalni moćnik, Sveta Surla, koristi različita sredstva da bi vršio pritisak na Sonjinu policijsku istragu, koja je dodatno otežana njenom komplikovanom porodičnom situacijom. Pijani susret Sonje sa novinarom Julijanom dovodi do curenja informacija i smrti nevinog doušnika, što stvara dodatnu napetost sa kolegama. Sonjina intuicija je napokon dovodi do osumnjičenog, nažalost prekasno.</desc>
+    <date>2021</date>
+    <category lang="sl">Misterija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/01/18/6107c54d-c1e0-46d7-8933-058c10e34879_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261226091000 +0000" stop="20261226100000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226105000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kud puklo da puklo</title>
+    <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
+    <date>2014</date>
+    <category lang="sl">Romantika</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/21/f70d21ed-67bd-4c44-9bcd-a163aad2bb45_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226105000 +0000" stop="20261226114000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226114000 +0000" stop="20261226123000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Dar Mar</title>
+    <desc lang="sl">Usled praktično nepostojeće stope kriminala, policijskoj stanici u malom mestu preti zatvaranje, te se odluče na neuobičajen potez.</desc>
+    <category lang="sl">Komedija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/07/10/f6a322c9-d9cb-4e4c-9846-a0c4d9b9637b_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226132000 +0000" channel="Nova.Series.rs">
+    <title lang="sl">Kljun</title>
+    <desc lang="sl">Lokalni moćnik, Sveta Surla, koristi različita sredstva da bi vršio pritisak na Sonjinu policijsku istragu, koja je dodatno otežana njenom komplikovanom porodičnom situacijom. Pijani susret Sonje sa novinarom Julijanom dovodi do curenja informacija i smrti nevinog doušnika, što stvara dodatnu napetost sa kolegama. Sonjina intuicija je napokon dovodi do osumnjičenog, nažalost prekasno.</desc>
+    <date>2021</date>
+    <category lang="sl">Misterija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/01/18/6107c54d-c1e0-46d7-8933-058c10e34879_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261226132000 +0000" stop="20261226141000 +0000" channel="Nova.Series.rs">
     <title lang="sl">Kud puklo da puklo</title>
     <desc lang="sl">Radnja serije smeštena je u selo Oštrovac, koje se nalazi na obodu nacionalnog parka. Damir je rendžer koji radi u nacionalnom parku. On se zaljubljuje u doktorku Katarinu koja je došla u selo na godinu dana. Njen deda, Đuro, ostavio je milino evra svojim unucima - Katarini, Tomislavu i Kreši, ako godinu dana provedu u njegovoj trošnoj kući u selu. Ako im to ne pođe za rukom, novac će pripasti selu.</desc>
     <date>2014</date>
@@ -121447,226 +121436,6 @@
     <icon src="https://images-web.ug-be.cdn.united.cloud/2020/05/28/12/25/18/animalplanethd_logo_16_9_light_300x168_ed56718c_6caa_4aa7_8275_19b4ebee5aa3.png" />
     <url>http://www.epg.sbb.rs</url>
   </channel>
-  <programme start="20261222003000 +0000" stop="20261222011500 +0000" channel="discovery-animal">
-    <title lang="sl">Akvarijumi</title>
-    <desc lang="sl">Ekipa ATM užurbano radi da dovrši akvarijum za zabavni park u Las Vegasu, Mini Gran Pri. Oni dizajniraju akvarijum dugačak 6 metara, sa motivom izgubljenog grada Atlantide.</desc>
-    <date>2017</date>
-    <category lang="sl">Profesija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/057cd72f-c730-440f-8e41-578564dd59ac_xl.jpg" />
-    <rating system="SI">
-      <value>1+</value>
-    </rating>
-  </programme>
-  <programme start="20261222011500 +0000" stop="20261222020000 +0000" channel="discovery-animal">
-    <title lang="sl">Policija za životinje Hjuston</title>
-    <desc lang="sl">Istražitelji za okrutnost prema životinjama iz SPCA su pozvani u bogato predgrađe Hjustona da bi spasili konje sa jednog imanja. Ali za neke životinje pomoć je stigla suviše kasno.</desc>
-    <date>2014</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/28/549e9553-3a05-4f72-8a22-0efc44f9b6d7_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222020000 +0000" stop="20261222024500 +0000" channel="discovery-animal">
-    <title lang="sl">Policija za životinje Hjuston</title>
-    <desc lang="sl">Stariji istražitelj za okrutnost prema životinjama se javlja na uznemirujući poziv iz šerifove kancelarije. Jedan poni je odvučen niz put i ostavljen osakaćen u bolovima.</desc>
-    <date>2017</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/08/13/de463058-0943-4391-841f-815ea5cbaa2e_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222024500 +0000" stop="20261222033000 +0000" channel="discovery-animal">
-    <title lang="sl">Ekspedicija Bigfut</title>
-    <desc lang="sl">Mirejina najgora noćna mora se ostvaruje. U međuvremenu, Rasel istražuje mogući Bigfutov podvodni prolaz.</desc>
-    <date>2020</date>
-    <category lang="sl">Avantura</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/02/25/9249acf7-e97b-45a1-99ae-0a58f3a852ed_stb_xl.jpg" />
-    <rating system="SI">
-      <value>1+</value>
-    </rating>
-  </programme>
-  <programme start="20261222033000 +0000" stop="20261222041500 +0000" channel="discovery-animal">
-    <title lang="sl">Život u divljini Aljaske</title>
-    <desc lang="sl">Krećemo u divljinu Aljaske s Braunovima, porodicom sa sedmoro dece koja živi van civilizacije i čiji članovi zavise jedni od drugih kako bi opstali u divljini.</desc>
-    <date>2016</date>
-    <category lang="sl">Porodični zivot</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/b6098417-49fb-4958-b5af-c170529fbff6_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222041500 +0000" stop="20261222050000 +0000" channel="discovery-animal">
-    <title lang="sl">Paklene mačke</title>
-    <desc lang="sl">Jedan stari prijatelj angažuje Džeksona da pomogne u regrutovanju nove generacije volontera u nastojanju da spasu opštinske mačke u Filadelfiji. [AL.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/6bf018dd-8845-494b-a1a8-64912f34fff0_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222050000 +0000" stop="20261222055000 +0000" channel="discovery-animal">
-    <title lang="sl">Pa to su Irvinovi!</title>
-    <desc lang="sl">Porodica Irvin - Teri, Bindi i Robert - svojim radom u velikom australijskom zoološkom vrtu nastavlja tradiciju Stiva Irvina u cilju zaštite životinja.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/16/fa97e3d5-86ab-4c72-9da3-4f1f4f20e1a4_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222055000 +0000" stop="20261222064000 +0000" channel="discovery-animal">
-    <title lang="sl">Zoološki vrt</title>
-    <desc lang="sl">Osoblje odlazi na Menhetn da spasi valabija koji živi u stanu. Veliki ljuljak uči da raširi svoja krila, a nekoliko aligatora seli se u svoj letnji dom.</desc>
-    <date>2020</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2021/05/18/d5f3557a-24c3-4acf-9319-eeb0fd8700af_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222064000 +0000" stop="20261222073000 +0000" channel="discovery-animal">
-    <title lang="sl">Spasavanje imanja</title>
-    <desc lang="sl">Dejgovi su se preselili u divljinu Mičigena, ali nemaju struju, predatori su im ubili piliće, a vodu moraju ručno da vade iz bunara.</desc>
-    <date>2019</date>
-    <category lang="sl">Životni stil</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/16/3ec140e6-ae63-4749-8b02-6a66c43956f5_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222073000 +0000" stop="20261222082500 +0000" channel="discovery-animal">
-    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
-    <desc lang="sl">Zbog hiljada životinja u nevolji i skupe veterinske nege, dr. Džef i njegov tim odlaze u Meksiko da pokrenu mobilnu kliniku i pomognu što većem broju ljudi i kućnih ljubimaca.</desc>
-    <date>2016</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
-  </programme>
-  <programme start="20261222082500 +0000" stop="20261222092000 +0000" channel="discovery-animal">
-    <title lang="sl">Akvarijumi</title>
-    <desc lang="sl">Superstar američkog fudbala, Antonio Braun, smatra da će ga akvarijum dovesti do ovogodišnjeg Super Boula. ATM mora da impresionira ogromnim akvarijumom i plesom u zoni gola.</desc>
-    <date>2017</date>
-    <category lang="sl">Profesija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/057cd72f-c730-440f-8e41-578564dd59ac_xl.jpg" />
-    <rating system="SI">
-      <value>1+</value>
-    </rating>
-  </programme>
-  <programme start="20261222092000 +0000" stop="20261222101500 +0000" channel="discovery-animal">
-    <title lang="sl">Policija za životinje Hjuston</title>
-    <desc lang="sl">"Policija za životinje Hjuston" je američka, dokumentarna, rijaliti serija koja prati osmočlani tim koji je ujedinjen u borbi protiv okrutnosti nad životinjama. Oni spasavaju sve, od zanemarenih kućnih ljubimaca, preko goveda i konja, do divljih životinja. Svaka epizoda nam donosi dve, tri priče o spasavanju. To su priče o zanemarenim ili zlostavljanim životinjama, o životinjama koje su slučajno zarobljene, o divljim životinjama koje su ranjene ili su siročići i mnogim drugim kojima je pomoć ovog tima bila potrebna.</desc>
-    <date>2015</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/28/549e9553-3a05-4f72-8a22-0efc44f9b6d7_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222101500 +0000" stop="20261222111000 +0000" channel="discovery-animal">
-    <title lang="sl">Policija za životinje Hjuston</title>
-    <desc lang="sl">"Policija za životinje Hjuston" je američka, dokumentarna, rijaliti serija koja prati osmočlani tim koji je ujedinjen u borbi protiv okrutnosti nad životinjama. Oni spasavaju sve, od zanemarenih kućnih ljubimaca, preko goveda i konja, do divljih životinja. Svaka epizoda nam donosi dve, tri priče o spasavanju. To su priče o zanemarenim ili zlostavljanim životinjama, o životinjama koje su slučajno zarobljene, o divljim životinjama koje su ranjene ili su siročići i mnogim drugim kojima je pomoć ovog tima bila potrebna.</desc>
-    <date>2015</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/28/549e9553-3a05-4f72-8a22-0efc44f9b6d7_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222111000 +0000" stop="20261222120500 +0000" channel="discovery-animal">
-    <title lang="sl">Teksaški lovočuvari</title>
-    <desc lang="sl">Čuvari divljih životinja ispituju prestupnika za koga se smatra da je išao u krivolov vatrenim oružjem. Kontrola brodova ukazuje na ilegalno pecanje.</desc>
-    <date>2021</date>
-    <category lang="sl">Priroda</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/21/6ef581b0-046a-4f3e-bfbb-d0ec05610e82_xl.jpg" />
-  </programme>
-  <programme start="20261222120500 +0000" stop="20261222123300 +0000" channel="discovery-animal">
-    <title lang="sl">Mali džinovi</title>
-    <desc lang="sl">Bredli i Bili su u pustinji Mohave u Kaliforniji kako bi pronašli bubu bombardera. Kada je napadnuta ili uznemirena, ona ispušta vruć i otrovan hemijski mlaz.</desc>
-    <date>2021</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/04/12/198fb66f-902c-4973-9d4c-f4aadbad95d1_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222123300 +0000" stop="20261222130000 +0000" channel="discovery-animal">
-    <title lang="sl">Mali džinovi</title>
-    <desc lang="sl">U prašumi na Madagaskaru ekipa traži gotoro nevidljivo stvorenje: panter kameleona. Prilikom testiranja, ovaj gmizavac naizgled prkosi zakonima fizike.</desc>
-    <date>2021</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/04/12/198fb66f-902c-4973-9d4c-f4aadbad95d1_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="discovery-animal">
-    <title lang="sl">Dom po meri ljubimaca</title>
-    <desc lang="sl">Porodica deli svoju prepunu kuću sa spasenim životinjama, uključujući dva minijaturna konja koji spavaju u glavnoj spavaćoj sobi! Antonio im gradi savršenu konjušnicu.</desc>
-    <date>2019</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/08/20/ef80b020-be6f-4c17-b103-a7a3de1426d3_stb_xl.jpg" />
-    <rating system="SI">
-      <value>1+</value>
-    </rating>
-  </programme>
-  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="discovery-animal">
-    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
-    <desc lang="sl">Lizi i Marsel se udružuju da uhvate zalutalog pit bula na ulicama u blizini centra. Tijini memoari su završeni i ona je spremna da predstavi prvi primerak svojoj porodici.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/12/08/6435ea5b-c128-400c-b88c-94347c2493f5_stb_xl.jpg" />
-    <rating system="SI">
-      <value>16+</value>
-    </rating>
-  </programme>
-  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="discovery-animal">
-    <title lang="sl">Paklene mačke</title>
-    <desc lang="sl">Mačka Frenki vrši nuždu svuda po kući iz snova svojih vlasnika Danijela i Deziri vrednoj milione dolara. Takođe, mačka Šugar se krije od skoro udomljene mačke Dine.</desc>
-    <date>2014</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/30/83fa34b6-7f2a-4fde-b11a-c5de1bba626c_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="discovery-animal">
-    <title lang="sl">Pa to su Irvinovi!</title>
-    <desc lang="sl">Porodica Irvin - Teri, Bindi i Robert - svojim radom u velikom australijskom zoološkom vrtu nastavlja tradiciju Stiva Irvina u cilju zaštite životinja.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/16/fa97e3d5-86ab-4c72-9da3-4f1f4f20e1a4_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="discovery-animal">
-    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
-    <desc lang="sl">Dr. Džef žuri da spase noge štenetu koje je udario auto. Novozaposleni veterinar za egzotične kućne ljubimce, dr. Bajer leči burmanskog pitona koji gubi na težini.</desc>
-    <date>2016</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
-  </programme>
-  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="discovery-animal">
-    <title lang="sl">Izvanredni bazeni - Smeli projekti</title>
-    <desc lang="sl">Lukas gradi bazen iz snova za jedan par vojnih penzionera. On dizajnira najveću pećinu pridruženu spa centru i najširi vodopad u svojoj karijeri.</desc>
-    <date>2016</date>
-    <category lang="sl">Zabava</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/07/18/a0615d9e-392b-4895-9623-697ba9ad48b8_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="discovery-animal">
-    <title lang="sl">Lov na velike ribe</title>
-    <desc lang="sl">Jakub Vagner putuje u prostranu divljinu u Mongoliji u lov na veličanstvenu borbenu ribu koju je tek nekolicina ljudi uspela da vidi, a kamoli ulovi - džinovskog tajmena.</desc>
-    <date>2015</date>
-    <category lang="sl">Pecanje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/07/02/3ff6d4c6-ec40-439d-9b2a-f15f06f12cc1_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="discovery-animal">
-    <title lang="sl">Život u divljini Aljaske</title>
-    <desc lang="sl">Krećemo u divljinu Aljaske s Braunovima, porodicom sa sedmoro dece koja živi van civilizacije i čiji članovi zavise jedni od drugih kako bi opstali u divljini.</desc>
-    <date>2016</date>
-    <category lang="sl">Porodični zivot</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/b6098417-49fb-4958-b5af-c170529fbff6_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="discovery-animal">
-    <title lang="sl">Teksaški lovočuvari</title>
-    <desc lang="sl">Teksaski lovočuvari se bore protiv kriminala i štite prirodne resurse države. U graničnom području izvlače nelegalno postavljene mreže iz reke u potrazi za krijumčarima droge.</desc>
-    <date>2016</date>
-    <category lang="sl">Priroda</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/21/6ef581b0-046a-4f3e-bfbb-d0ec05610e82_xl.jpg" />
-  </programme>
-  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="discovery-animal">
-    <title lang="sl">Neobični kućni ljubimci</title>
-    <desc lang="sl">U ovoj dokumentarnoj seriji pratimo priče ekscentričnih pojedinaca koji su razvili posebnu vezu sa neobičnim i egzotičnim životinjama, od divovskih aligatora i polarnih medveda do otrovnih škorpiona i divljih kapibara. Pridružite nam se na putovanju širom sveta kako bismo upoznali ove izvanredne ljubimce i njihove vlasnike.</desc>
-    <date>2014</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/01/09/19b6f0a3_c5dc_4b91_9df9_51301cbd46af_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222230000 +0000" stop="20261222234500 +0000" channel="discovery-animal">
-    <title lang="sl">Istrebljeni ili ne</title>
-    <desc lang="sl">Forest se udružuje sa stručnjakom u Njufaundlendu, u potrazi za belim vukom, koji je proglašen izumrlim 1930. godine. Oni upoznaju lovca koji je ubeđen da je jednog upucao.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/2d91f641-5242-4315-a4a7-81b966c7b3dd_stb_xl.jpg" />
-    <rating system="SI">
-      <value>16+</value>
-    </rating>
-  </programme>
-  <programme start="20261222234500 +0000" stop="20261223003000 +0000" channel="discovery-animal">
-    <title lang="sl">Postao sam plen</title>
-    <desc lang="sl">Randžer Endi Piterson je bio na planinarenju kada su mu se putevi ukrstili s pumom. U Vankuveru, Kari Toft je šetala svog psa kada ju je napao nemilosrdni rakun.</desc>
-    <date>2018</date>
-    <category lang="sl">Životinje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/29/82ab20ec-2751-41dd-acdb-4523fc0fd4c2_stb_xl.jpg" />
-  </programme>
   <programme start="20261223003000 +0000" stop="20261223011500 +0000" channel="discovery-animal">
     <title lang="sl">Akvarijumi</title>
     <desc lang="sl">Vejd i Bret dizajniraju akvarijum za hokejaški tim San Hoze Šarks. Sa replikama hokejaške opreme, logotipom tima San Hoze Šarks i naravno ajkulama.</desc>
@@ -122218,6 +121987,213 @@
       <value>1+</value>
     </rating>
   </programme>
+  <programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="discovery-animal">
+    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
+    <desc lang="sl">Žena koja voli da usvaja starije pse je spremna za još jednog. Osim toga, Maraja i Kanani traže kutiju punu štenaca ostavljenih da se brinu sami za sebe.</desc>
+    <date>2019</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/30/2857dacd-6eb2-4478-a9d3-5534caa5cfd7_stb_xl.jpg" />
+    <rating system="SI">
+      <value>1+</value>
+    </rating>
+  </programme>
+  <programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="discovery-animal">
+    <title lang="sl">Paklene mačke</title>
+    <desc lang="sl">Stenli i Šelbi su nasilni kada su zajedno - pa kako onda njihovi vlasnici da pozovu nekoga u goste? Pored toga, Fin ima naviku da uskače u dečji krevetac.</desc>
+    <date>2014</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/30/83fa34b6-7f2a-4fde-b11a-c5de1bba626c_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="discovery-animal">
+    <title lang="sl">Pa to su Irvinovi!</title>
+    <desc lang="sl">Porodica Irvin - Teri, Bindi i Robert - svojim radom u velikom australijskom zoološkom vrtu nastavlja tradiciju Stiva Irvina u cilju zaštite životinja.</desc>
+    <date>2018</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/16/fa97e3d5-86ab-4c72-9da3-4f1f4f20e1a4_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="discovery-animal">
+    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
+    <desc lang="sl">U veterinarskoj ambulanti Planned Pethood Plus ne postoji pojam "uobičajen dan". Za brojne klijente i njihove ljubimce, neobični veterinar dr Džef Jang predstavlja poslednju nadu.</desc>
+    <date>2016</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="discovery-animal">
+    <title lang="sl">Izvanredni bazeni - Smeli projekti</title>
+    <desc lang="sl">Lukas preuzima gotovo nemoguć izazov transformacije malog prigradskog dvorišta u prostor s bazenom dostojan luksuznog odmarališta s pet zvezdica.</desc>
+    <date>2016</date>
+    <category lang="sl">Zabava</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/07/18/a0615d9e-392b-4895-9623-697ba9ad48b8_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="discovery-animal">
+    <title lang="sl">Poslednji stanovnici Aljaske</title>
+    <desc lang="sl">Bliži se kraj zime i stanovnici planiraju buduće aktivnosti. Bob obučava Rugera da bude lovački pas, a Rej se priprema za život bez kćerki.</desc>
+    <date>2015</date>
+    <category lang="sl">Životni stil</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/46499dc1-09d0-43cc-9c82-c68de0fe63ca_stb_xl.jpg" />
+    <rating system="SI">
+      <value>1+</value>
+    </rating>
+  </programme>
+  <programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="discovery-animal">
+    <title lang="sl">Život u divljini Aljaske</title>
+    <desc lang="sl">Braunovi pokušavaju da zaštite najnovijeg člana porodice od medveda koji sada traže hranu na ostrvu Čičagova. Met se bori za svoj život dok pokušava da se vrati kući.</desc>
+    <date>2017</date>
+    <category lang="sl">Porodični zivot</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/08/18/043e7740-f005-4e94-bc3e-f10740d37c86_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="discovery-animal">
+    <title lang="sl">Teksaški lovočuvari</title>
+    <desc lang="sl">Specijalni tim teksaških lovočuvara provodi nedelju dana u plutajućoj kućici kako bi zaustavio akcije krijumčarenja droge preko granice.</desc>
+    <date>2016</date>
+    <category lang="sl">Priroda</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/21/6ef581b0-046a-4f3e-bfbb-d0ec05610e82_xl.jpg" />
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="discovery-animal">
+    <title lang="sl">Preživeo sam</title>
+    <desc lang="sl">Pogledajte dirljive priče ljudi koji su prkosili smrti i koji su, uprkos preprekama i posledicama bili odlučni da prežive napade životinja.</desc>
+    <date>2011</date>
+    <category lang="sl">Preživljavanje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/12/06/1188647f_875a_4eb4_8b9f_5a41cd6a9ba5_xl.jpg" />
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261225234500 +0000" channel="discovery-animal">
+    <title lang="sl">Smrtonosna ostrva</title>
+    <desc lang="sl">Dejv Salmoni, biolog i stručnjak za životinje grabljivce, odlazi na planinsko ostrvo u severoistočnom Pacifiku koje je dom velikom broju grizli medveda.</desc>
+    <date>2014</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/03/31/801646c3_763a_4c0a_9b01_95d2c025a174_xl.jpg" />
+  </programme>
+  <programme start="20261225234500 +0000" stop="20261226003000 +0000" channel="discovery-animal">
+    <title lang="sl">Policija za životinje Majami</title>
+    <desc lang="sl">Kada CCTV kamera snimi čoveka kako prebija mačku, istražitelji moraju da ga uhvate. Nehat dovodi dva psa do ivice smrti, a sove su spasene sa gradilišta.</desc>
+    <date>2010</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/28/e4433e80-b1a7-4fef-b2c1-04128e216671_xl.jpg" />
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226011500 +0000" channel="discovery-animal">
+    <title lang="sl">Akvarijumi</title>
+    <desc lang="sl">Adrijan Piterson, jedan od najcenjenijih igrača američkog fudbala, traži elegantan akvarijum koji treba da bude dragoceniji od njegove police prepune trofeja i nagrada.</desc>
+    <date>2017</date>
+    <category lang="sl">Profesija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/057cd72f-c730-440f-8e41-578564dd59ac_xl.jpg" />
+    <rating system="SI">
+      <value>1+</value>
+    </rating>
+  </programme>
+  <programme start="20261226011500 +0000" stop="20261226020000 +0000" channel="discovery-animal">
+    <title lang="sl">Policija za životinje Feniks</title>
+    <desc lang="sl">Istražiteljka MekHju pronalazi psa sa povređenom nogom. Šta se desilo sa njim? A istražitelj Ej Džej je užasnut zbog šteneta koje umire od infekcije krpeljima.</desc>
+    <date>2009</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/17/bcf592af-2e76-4c03-9072-dbe471c46a3f_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226024500 +0000" channel="discovery-animal">
+    <title lang="sl">Policija za životinje Feniks</title>
+    <desc lang="sl">Istražitelji Mekhju i DeBolt otkrivaju strašan slučaj zapostavljanja, dok pronalaze 50 zaraženih i deformisanih životinja u kući bivšeg uzgajivača pasa.</desc>
+    <date>2009</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/17/bcf592af-2e76-4c03-9072-dbe471c46a3f_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226024500 +0000" stop="20261226033000 +0000" channel="discovery-animal">
+    <title lang="sl">Poslednji stanovnici Aljaske</title>
+    <desc lang="sl">Bliži se kraj zime i stanovnici planiraju buduće aktivnosti. Bob obučava Rugera da bude lovački pas, a Rej se priprema za život bez kćerki.</desc>
+    <date>2015</date>
+    <category lang="sl">Životni stil</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/46499dc1-09d0-43cc-9c82-c68de0fe63ca_stb_xl.jpg" />
+    <rating system="SI">
+      <value>1+</value>
+    </rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226041500 +0000" channel="discovery-animal">
+    <title lang="sl">Život u divljini Aljaske</title>
+    <desc lang="sl">Bilijev san o samoodrživosti je na ispitu dok Braunovi počinju svoj najveći projekat do sada, a Met i Bam pomažu proširenje Brauntauna svojim ličnim poduhvatima.</desc>
+    <date>2017</date>
+    <category lang="sl">Porodični zivot</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/08/18/043e7740-f005-4e94-bc3e-f10740d37c86_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261226041500 +0000" stop="20261226050000 +0000" channel="discovery-animal">
+    <title lang="sl">Paklene mačke</title>
+    <desc lang="sl">Jedan par koji ne može da počne zajednički život zbog nasilne mačke i ratni veteran čija mačka nasilno reaguje na malog psa njegove devojke traže Džeksonov savet.</desc>
+    <date>2012</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/08/29/2268ffa9-15de-44b1-90d8-37532b34c4e0_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226055000 +0000" channel="discovery-animal">
+    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
+    <desc lang="sl">Nova sezona donosi nove izazove dok se centar za spasavanje Viljalobos širi izvan Nju Orleansa, otvaranjem pridruženog utočišta u susednoj parohiji.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/12/21/145340bc-a4fd-4ec0-810f-5f5292e08782_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226055000 +0000" stop="20261226064000 +0000" channel="discovery-animal">
+    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
+    <desc lang="sl">Tija je pred izazovom dok spasava psa vezanog u praznoj kući, a Tanja pokušava da udomi neobičnog stanovnika, i hoće li zdravstveni problem predstavljati rizik za usvajanje.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/12/21/145340bc-a4fd-4ec0-810f-5f5292e08782_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226064000 +0000" stop="20261226073000 +0000" channel="discovery-animal">
+    <title lang="sl">Pitbul terijeri i bivši zatvorenici</title>
+    <desc lang="sl">Šansa za pronalaženje doma za jednog psa je ugrožena kada mu pronađu tumor. U međuvremenu, Tija se suočava sa teškom odlukom kada agresivni pas postane opasan po njeno osoblje.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/12/21/145340bc-a4fd-4ec0-810f-5f5292e08782_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226073000 +0000" stop="20261226082500 +0000" channel="discovery-animal">
+    <title lang="sl">Život veterinara</title>
+    <desc lang="sl">Dr Ros i veterinarski tehničar Kira užurbano spasavaju život mačke koju su povredila vatrogasna kola. Dr Blu leči svinju od 300 kg, koja pati od artritisa.</desc>
+    <date>2017</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/09/61dce1a1-d9a4-4a62-a20c-0134487bc850_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226082500 +0000" stop="20261226092000 +0000" channel="discovery-animal">
+    <title lang="sl">Život veterinara</title>
+    <desc lang="sl">Dr Ros zbrinjava par petlića učesnika u tuči u seoskom dvorištu i pridružuje se Dr Lavinu zbog konsultacija o hijeni. Dr Blu leči paralizovanog jorkširskog terijera.</desc>
+    <date>2017</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/09/61dce1a1-d9a4-4a62-a20c-0134487bc850_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226092000 +0000" stop="20261226101500 +0000" channel="discovery-animal">
+    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
+    <desc lang="sl">Pretresen lastnik na kliniko pripelje zlatega prinašalca z zlomljeno taco. Kasneje pa dr. Jeff in ekipa poskrbijo za beagla, ki je utrpel napad drugega psa.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
+  </programme>
+  <programme start="20261226101500 +0000" stop="20261226111000 +0000" channel="discovery-animal">
+    <title lang="sl">Dr Džef: Veterinar sa Stenovitih planina</title>
+    <desc lang="sl">Čudotvorni Dr. Džef Jang i njegov tim leče i spašavaju živote bezbroj ljubimaca na jednoj od najzauzetijih klinika u Americi.</desc>
+    <date>2015</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/58d1f6ba-19cb-4b32-8d98-acd3f058c334_xl.jpg" />
+  </programme>
+  <programme start="20261226111000 +0000" stop="20261226120500 +0000" channel="discovery-animal">
+    <title lang="sl">Pa to su Irvinovi!</title>
+    <desc lang="sl">Robert zabrinuto gleda kako Inda Komodo zmaj upoznaje potencijalnog partnera za parenje. Osim toga, Teri se bavi pitonom sa neobičnom izraslinom.</desc>
+    <date>2021</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/07/25/7df8818d-9df2-456d-a23c-3f53e9e04ba5_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226120500 +0000" stop="20261226130000 +0000" channel="discovery-animal">
+    <title lang="sl">Pa to su Irvinovi!</title>
+    <desc lang="sl">Veliki je dan u zoološkom vrtu jer dočekuju četiri sumatranska slona. Robert spašava krokodila iz predgrađa, a Bindi i Čendler imaju iznenađenje.</desc>
+    <date>2021</date>
+    <category lang="sl">Životinje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/07/25/7df8818d-9df2-456d-a23c-3f53e9e04ba5_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226140000 +0000" channel="discovery-animal">
+    <title lang="sl">Džeremi Vejd: Mračne vode</title>
+    <desc lang="sl">Ribolovac Džeremi Vejd odlazi u Australiju da istraži ogromnog slatkovodnog predatora za koga su mnogi verovali da je izumro. Šta će otkriti.</desc>
+    <date>2019</date>
+    <category lang="sl">Pecanje</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/18/878c4597-f33b-4b37-a085-72bba5078d9a_stb_xl.jpg" />
+  </programme>
   <channel id="History 2 Channel">
     <display-name lang="sl">History 2 HD</display-name>
     <icon src="https://images-web.ug-be.cdn.united.cloud/2023/06/01/11/20/11/light_480x270.png" />
@@ -122226,296 +122202,6 @@
     <icon src="https://mediasb2c.mts.rs/medias/3D-H2-PRIMARY-light-BG-TM-RGB-200x200.png?context=bWFzdGVyfGNoYW5uZWxzfDE3NjMyfGltYWdlL3BuZ3xhR1ZpTDJoalppOHhORFF5TmpVek9UZ3hPVEF6T0M4elJGOUlNbDlRVWtsTlFWSlpYMnhwWjJoMFgwSkhYMVJOWDFKSFFsOHlNREI0TWpBd0xuQnVad3w1NjlhNjRhZTlkYWNiYTZiMTA2NGUzMTBmNjFjMzY3MTYwYzNlMWQ4Y2I5MDdhOTZjZGFhZTYxMmI4ZTlkZGI2" />
     <url>http://www.epg.sbb.rs</url>
   </channel>
-  <programme start="20261222003000 +0000" stop="20261222011500 +0000" channel="History 2 Channel">
-    <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
-    <desc lang="sl">Dokazi nastavljaju da se gomilaju i pojavljuju se obrasci, dok grupa bivših američkih insajdera traži istinu iza NLO-a. Šokantni novi susret odvodi ih u drugi deo SAD-a, gde još dva vojna očevica rizikuju svoju karijeru.</desc>
-    <date>2019</date>
-    <category lang="sl">Vanzemaljci</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/27/e181f638-958c-4611-ad0d-c1f9f5ccde48_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222011500 +0000" stop="20261222020000 +0000" channel="History 2 Channel">
-    <title lang="sl">Drevni vanzemaljci</title>
-    <desc lang="sl">Šta ako Mesec nije prirodno nebesko telo kako verujemo? Neidentifikovani lunarni objekti na fotografijama NASA možda su strukture koje su vanzemaljci podigli na Mesecu, i eventualni dokaz onoga što leži ispod površine.</desc>
-    <date>2016</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222020000 +0000" stop="20261222022000 +0000" channel="History 2 Channel">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Od opsesije svilom do pada Konstantinopolja, od otkrića Amerike do početka industrijske revolucije, želja za luksuzom je oblikovala našu istoriju i evoluciju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222022000 +0000" stop="20261222024500 +0000" channel="History 2 Channel">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Pre nekih 10 000 godina, ljudi su otkrili zemljoradnju. Ali kada su im žetve propale, rane zemljoradničke zajednice su se suočile sa novom pretnjom: ratom. Tada je stvorena trka u naoružanju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222024500 +0000" stop="20261222033000 +0000" channel="History 2 Channel">
-    <title lang="sl">Ros Kemp: Lovac na blaga potopljenih brodova</title>
-    <desc lang="sl">Ros završava specijalizovanu "SCUBA" obuku ronjenja kod profesionalnog supervizora ronjenja Nila Broka; inspirisan pričama njegovih rođaka koji su preživeli brodolom, odlazi u istorijsku pomorsku bazu Kraljevske mornarice na udaljenim ostrvima Orkni.</desc>
-    <date>2022</date>
-    <category lang="sl">Putovanje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/05/9da4187c-2314-40db-a1bc-0f15637e91fa_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222033000 +0000" stop="20261222041500 +0000" channel="History 2 Channel">
-    <title lang="sl">Ratnici</title>
-    <desc lang="sl">Pridružite se Teriju Šapertu dok otkriva tajne kulture havajskog ratnika i proučava taktiku kralja Kamehameha Velikog.</desc>
-    <date>2009</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/12/04/9875ade9_6108_4796_8bf4_97ad8af18a6b_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222041500 +0000" stop="20261222050000 +0000" channel="History 2 Channel">
-    <title lang="sl">Svemir</title>
-    <desc lang="sl">Naš svemir čini energija, od snažnih mlazova iz crnih rupa do sirovih nuklearnih eksplozija na našem Suncu. A ipak ukupna količina energije u svemiru ostaje u savršenoj ravnoteži, bez imalo viška ili manjka.</desc>
-    <date>2009</date>
-    <category lang="sl">Astronomija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
-  </programme>
-  <programme start="20261222050000 +0000" stop="20261222054500 +0000" channel="History 2 Channel">
-    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
-    <desc lang="sl">Udar asteroida pre 65 miliona godina doveo je do nestanka dinosaurusa. Šta bi se dogodilo da slična stena iz svemira ponovo udari u isto mesto? Kako bi se savremeni čovek izborio sa nizom prirodnih katastrofa.</desc>
-    <date>2016</date>
-    <category lang="sl">Nauka</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222054500 +0000" stop="20261222063000 +0000" channel="History 2 Channel">
-    <title lang="sl">Arhiva NLO</title>
-    <desc lang="sl">Počevši od 1960-ih, hiljade sletanja, preletanja i sudara NLO-a ostavili su naučne dokaze za proučavanje. Ovi događaji su postali poznati u oblasti NLOlogije kao "slučajevi tragova".</desc>
-    <date>2004</date>
-    <category lang="sl">Naučna fantastika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/8c100e7c-913c-4f6a-b9a8-f722db69a7d3_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222063000 +0000" stop="20261222071500 +0000" channel="History 2 Channel">
-    <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
-    <desc lang="sl">Dokazi nastavljaju da se gomilaju i pojavljuju se obrasci, dok grupa bivših američkih insajdera traži istinu iza NLO-a. Šokantni novi susret odvodi ih u drugi deo SAD-a, gde još dva vojna očevica rizikuju svoju karijeru.</desc>
-    <date>2019</date>
-    <category lang="sl">Vanzemaljci</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/27/e181f638-958c-4611-ad0d-c1f9f5ccde48_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222071500 +0000" stop="20261222080000 +0000" channel="History 2 Channel">
-    <title lang="sl">Drevni vanzemaljci</title>
-    <desc lang="sl">Šta ako Mesec nije prirodno nebesko telo kako verujemo? Neidentifikovani lunarni objekti na fotografijama NASA možda su strukture koje su vanzemaljci podigli na Mesecu, i eventualni dokaz onoga što leži ispod površine.</desc>
-    <date>2016</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222080000 +0000" stop="20261222082000 +0000" channel="History 2 Channel">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Od opsesije svilom do pada Konstantinopolja, od otkrića Amerike do početka industrijske revolucije, želja za luksuzom je oblikovala našu istoriju i evoluciju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222082000 +0000" stop="20261222084500 +0000" channel="History 2 Channel">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Pre nekih 10 000 godina, ljudi su otkrili zemljoradnju. Ali kada su im žetve propale, rane zemljoradničke zajednice su se suočile sa novom pretnjom: ratom. Tada je stvorena trka u naoružanju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222084500 +0000" stop="20261222093000 +0000" channel="History 2 Channel">
-    <title lang="sl">Ros Kemp: Lovac na blaga potopljenih brodova</title>
-    <desc lang="sl">Ros završava specijalizovanu "SCUBA" obuku ronjenja kod profesionalnog supervizora ronjenja Nila Broka; inspirisan pričama njegovih rođaka koji su preživeli brodolom, odlazi u istorijsku pomorsku bazu Kraljevske mornarice na udaljenim ostrvima Orkni.</desc>
-    <date>2022</date>
-    <category lang="sl">Putovanje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/05/9da4187c-2314-40db-a1bc-0f15637e91fa_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222093000 +0000" stop="20261222101500 +0000" channel="History 2 Channel">
-    <title lang="sl">Ratnici</title>
-    <desc lang="sl">Pridružite se Teriju Šapertu dok otkriva tajne kulture havajskog ratnika i proučava taktiku kralja Kamehameha Velikog.</desc>
-    <date>2009</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/12/04/9875ade9_6108_4796_8bf4_97ad8af18a6b_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222101500 +0000" stop="20261222110000 +0000" channel="History 2 Channel">
-    <title lang="sl">Svemir</title>
-    <desc lang="sl">Naš svemir čini energija, od snažnih mlazova iz crnih rupa do sirovih nuklearnih eksplozija na našem Suncu. A ipak ukupna količina energije u svemiru ostaje u savršenoj ravnoteži, bez imalo viška ili manjka.</desc>
-    <date>2009</date>
-    <category lang="sl">Astronomija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
-  </programme>
-  <programme start="20261222110000 +0000" stop="20261222114500 +0000" channel="History 2 Channel">
-    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
-    <desc lang="sl">Udar asteroida pre 65 miliona godina doveo je do nestanka dinosaurusa. Šta bi se dogodilo da slična stena iz svemira ponovo udari u isto mesto? Kako bi se savremeni čovek izborio sa nizom prirodnih katastrofa.</desc>
-    <date>2016</date>
-    <category lang="sl">Nauka</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222114500 +0000" stop="20261222123000 +0000" channel="History 2 Channel">
-    <title lang="sl">Arhiva NLO</title>
-    <desc lang="sl">Počevši od 1960-ih, hiljade sletanja, preletanja i sudara NLO-a ostavili su naučne dokaze za proučavanje. Ovi događaji su postali poznati u oblasti NLOlogije kao "slučajevi tragova".</desc>
-    <date>2004</date>
-    <category lang="sl">Naučna fantastika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/8c100e7c-913c-4f6a-b9a8-f722db69a7d3_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222123000 +0000" stop="20261222131500 +0000" channel="History 2 Channel">
-    <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
-    <desc lang="sl">Dokazi nastavljaju da se gomilaju i pojavljuju se obrasci, dok grupa bivših američkih insajdera traži istinu iza NLO-a. Šokantni novi susret odvodi ih u drugi deo SAD-a, gde još dva vojna očevica rizikuju svoju karijeru.</desc>
-    <date>2019</date>
-    <category lang="sl">Vanzemaljci</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/27/e181f638-958c-4611-ad0d-c1f9f5ccde48_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222131500 +0000" stop="20261222140000 +0000" channel="History 2 Channel">
-    <title lang="sl">Drevni vanzemaljci</title>
-    <desc lang="sl">Šta ako Mesec nije prirodno nebesko telo kako verujemo? Neidentifikovani lunarni objekti na fotografijama NASA možda su strukture koje su vanzemaljci podigli na Mesecu, i eventualni dokaz onoga što leži ispod površine.</desc>
-    <date>2016</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222140000 +0000" stop="20261222142000 +0000" channel="History 2 Channel">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Od opsesije svilom do pada Konstantinopolja, od otkrića Amerike do početka industrijske revolucije, želja za luksuzom je oblikovala našu istoriju i evoluciju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222142000 +0000" stop="20261222144500 +0000" channel="History 2 Channel">
-    <title lang="sl">Tajna istorija ljudi</title>
-    <desc lang="sl">Pre nekih 10 000 godina, ljudi su otkrili zemljoradnju. Ali kada su im žetve propale, rane zemljoradničke zajednice su se suočile sa novom pretnjom: ratom. Tada je stvorena trka u naoružanju.</desc>
-    <date>2013</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/20/312f1c18-0b4c-4af1-b617-12a7c7ff431f_xl.jpg" />
-  </programme>
-  <programme start="20261222144500 +0000" stop="20261222153000 +0000" channel="History 2 Channel">
-    <title lang="sl">Ros Kemp: Lovac na blaga potopljenih brodova</title>
-    <desc lang="sl">Ros završava specijalizovanu "SCUBA" obuku ronjenja kod profesionalnog supervizora ronjenja Nila Broka; inspirisan pričama njegovih rođaka koji su preživeli brodolom, odlazi u istorijsku pomorsku bazu Kraljevske mornarice na udaljenim ostrvima Orkni.</desc>
-    <date>2022</date>
-    <category lang="sl">Putovanje</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/05/05/9da4187c-2314-40db-a1bc-0f15637e91fa_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222153000 +0000" stop="20261222161500 +0000" channel="History 2 Channel">
-    <title lang="sl">Ratnici</title>
-    <desc lang="sl">Pridružite se Teriju Šapertu dok otkriva tajne kulture havajskog ratnika i proučava taktiku kralja Kamehameha Velikog.</desc>
-    <date>2009</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/12/04/9875ade9_6108_4796_8bf4_97ad8af18a6b_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222161500 +0000" stop="20261222170000 +0000" channel="History 2 Channel">
-    <title lang="sl">Svemir</title>
-    <desc lang="sl">Planete sa prstenovima oduzimaju dah, pogubne su i ne prestaju da iznenađuju. Fantastični prstenovi Saturna vekovima opčinjavaju naučnike.</desc>
-    <date>2009</date>
-    <category lang="sl">Astronomija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
-  </programme>
-  <programme start="20261222170000 +0000" stop="20261222174500 +0000" channel="History 2 Channel">
-    <title lang="sl">Inženjering koji je izgradio svet</title>
-    <desc lang="sl">Dvojica majstora izgradnje puteva su proveli decenije trudeći se da stvore sistem autoputeva koji će povezati svaki grad i velegrad u Americi. To će biti najveći javni radni projekat u istoriji.</desc>
-    <date>2021</date>
-    <category lang="sl">Tehnologija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222174500 +0000" stop="20261222183000 +0000" channel="History 2 Channel">
-    <title lang="sl">Arhiva NLO</title>
-    <desc lang="sl">Udubite se u posledice incidenta u Rozvelu 1947. godine, kada mnogi veruju da se svemirski brod vanzemaljaca srušio u Novom Meksiku.</desc>
-    <date>2005</date>
-    <category lang="sl">Naučna fantastika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/8c100e7c-913c-4f6a-b9a8-f722db69a7d3_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222183000 +0000" stop="20261222191500 +0000" channel="History 2 Channel">
-    <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
-    <desc lang="sl">Susret u srcu Amerike ukazuje na uznemirujući preokret u NLO fenomenu. Tim prati trag eksplozivnih dokaza koji povezuju NLO sa najrazornijim oružjem u istoriji čovečanstva.</desc>
-    <date>2019</date>
-    <category lang="sl">Vanzemaljci</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/09/27/e181f638-958c-4611-ad0d-c1f9f5ccde48_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222191500 +0000" stop="20261222200000 +0000" channel="History 2 Channel">
-    <title lang="sl">Drevni vanzemaljci</title>
-    <desc lang="sl">U Rusiji postoji "kosmizam", verovanje da je naša civilizacija nastala u svemiru i da je predodređeno da se u svemir i vrati. Ali mnogi veruju da je u komunizmu podignut zid koji skriva kontakte sa vanzemaljcima u Rusiji.</desc>
-    <date>2016</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
-    <rating system="SI">
-      <value>12+</value>
-    </rating>
-  </programme>
-  <programme start="20261222200000 +0000" stop="20261222204500 +0000" channel="History 2 Channel">
-    <title lang="sl">Izgubljena istorija Breda Melcera</title>
-    <desc lang="sl">Tim se pridružuje potrazi za izgubljenim snimcima tajne misije u Normandiji. Mogu li da pronađu i najpoznatiju gitaru Džordža Harisona, jednog od Bitlsa.</desc>
-    <date>2014</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/12/8b06885d_81dc_4628_a121_962630e4ee81_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222204500 +0000" stop="20261222213000 +0000" channel="History 2 Channel">
-    <title lang="sl">Gradovi podzemnog sveta</title>
-    <desc lang="sl">Savremeni gradovi širom sveta leže na starim gradovima nepoznate istorije. Ova serija istražuje cisterne, grobnice i tajna skrovišta drevnih gradova, pa i brodske olupine koje su vekovima bile izgubljene pod zemljom.</desc>
-    <date>2008</date>
-    <category lang="sl">Grad</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/4c0e47ca-21e0-4b5a-9c78-5d06ae603916_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222213000 +0000" stop="20261222221500 +0000" channel="History 2 Channel">
-    <title lang="sl">Izgubljena istorija Breda Melcera</title>
-    <desc lang="sl">U specijalnoj epizodi finala serije, Bred Melcer pruža najnovije vesti kako saveti gledalaca pomažu u pretrazi za izgubljenim i ukradenim istorijskim predmetima.</desc>
-    <date>2014</date>
-    <category lang="sl">Istorija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/12/8b06885d_81dc_4628_a121_962630e4ee81_stb_xl.jpg" />
-  </programme>
-  <programme start="20261222221500 +0000" stop="20261222230000 +0000" channel="History 2 Channel">
-    <title lang="sl">Svemir</title>
-    <desc lang="sl">Planete sa prstenovima oduzimaju dah, pogubne su i ne prestaju da iznenađuju. Fantastični prstenovi Saturna vekovima opčinjavaju naučnike.</desc>
-    <date>2009</date>
-    <category lang="sl">Astronomija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
-  </programme>
-  <programme start="20261222230000 +0000" stop="20261222234500 +0000" channel="History 2 Channel">
-    <title lang="sl">Inženjering koji je izgradio svet</title>
-    <desc lang="sl">Dvojica majstora izgradnje puteva su proveli decenije trudeći se da stvore sistem autoputeva koji će povezati svaki grad i velegrad u Americi. To će biti najveći javni radni projekat u istoriji.</desc>
-    <date>2021</date>
-    <category lang="sl">Tehnologija</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
-    <rating system="SI">
-      <value>6+</value>
-    </rating>
-  </programme>
-  <programme start="20261222234500 +0000" stop="20261223003000 +0000" channel="History 2 Channel">
-    <title lang="sl">Arhiva NLO</title>
-    <desc lang="sl">Udubite se u posledice incidenta u Rozvelu 1947. godine, kada mnogi veruju da se svemirski brod vanzemaljaca srušio u Novom Meksiku.</desc>
-    <date>2005</date>
-    <category lang="sl">Naučna fantastika</category>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/8c100e7c-913c-4f6a-b9a8-f722db69a7d3_stb_xl.jpg" />
-  </programme>
   <programme start="20261223003000 +0000" stop="20261223011500 +0000" channel="History 2 Channel">
     <title lang="sl">Neidentifikovani: Tajne američke istrage NLO-a</title>
     <desc lang="sl">Susret u srcu Amerike ukazuje na uznemirujući preokret u NLO fenomenu. Tim prati trag eksplozivnih dokaza koji povezuju NLO sa najrazornijim oružjem u istoriji čovečanstva.</desc>
@@ -123155,6 +122841,275 @@
   <programme start="20261225131500 +0000" stop="20261225140000 +0000" channel="History 2 Channel">
     <title lang="sl">Drevni vanzemaljci</title>
     <desc lang="sl">Hiljade ljudi iz celog sveta prijavljuju da su ih oteli vanzemaljci. Da li je fenomen otmice od strane vanzemaljaca istina? Ako jeste, zašto ljude odvode? I, što je još važnije, zašto ih vraćaju.</desc>
+    <date>2016</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225144500 +0000" channel="History 2 Channel">
+    <title lang="sl">Gradovi podzemnog sveta</title>
+    <desc lang="sl">Priča o tajnim savezničkim tunelima u Belgiji u Drugom svetskom ratu.</desc>
+    <date>2008</date>
+    <category lang="sl">Grad</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/4c0e47ca-21e0-4b5a-9c78-5d06ae603916_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225144500 +0000" stop="20261225153000 +0000" channel="History 2 Channel">
+    <title lang="sl">Kopanje za istinom</title>
+    <desc lang="sl">Kakve tajne krije 5000 godina staro telo ledenog čoveka sa Alpa.</desc>
+    <date>2005</date>
+    <category lang="sl">Arheologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/06/03/239c0030-d148-487f-a059-66ac0615c506_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225153000 +0000" stop="20261225161500 +0000" channel="History 2 Channel">
+    <title lang="sl">Dešifrovano</title>
+    <desc lang="sl">Pokušavamo da saznamo zašto američka vlada ne dozvoljava da telo istraživača bude sahranjeno u skladu sa željama njegove porodice.</desc>
+    <date>2010</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/28/0569d0b9-c877-4083-89fb-2ed71aa7601c_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225161500 +0000" stop="20261225170000 +0000" channel="History 2 Channel">
+    <title lang="sl">Svemir</title>
+    <desc lang="sl">Pulsari su majušni, njihov prečnik iznosi tek nekoliko kilometara, ali rotiraju brzo kao kuhinjski blender i jure nebom uz mlazove zračenja zbog čega se čini da se pale i gase. Kvazari su na drugom kraju spektra.</desc>
+    <date>2009</date>
+    <category lang="sl">Astronomija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225174500 +0000" channel="History 2 Channel">
+    <title lang="sl">Inženjering koji je izgradio svet</title>
+    <desc lang="sl">Dve moćne nacije, Francuska i Amerika, takmiče se da naprave vodeni put kojim će spojiti Atlantik i Pacifik.</desc>
+    <date>2021</date>
+    <category lang="sl">Tehnologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261225174500 +0000" stop="20261225183000 +0000" channel="History 2 Channel">
+    <title lang="sl">Lovci na NLO</title>
+    <desc lang="sl">Istraga ogromne pulsirajuće svetlosti viđene na nebu blizu Ohaja 1994. godine. Radista opisuje šta je video i objašnjava da "nikad nije video nešto što se tako brzo kreće".</desc>
+    <date>2008</date>
+    <category lang="sl">Paranormalni</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/55fe2d1e-f89a-469a-9ac4-9eb62db74ce5_xl.jpg" />
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225191500 +0000" channel="History 2 Channel">
+    <title lang="sl">Neidentifikovani: Tajne američkih istraga o NLO-ima</title>
+    <desc lang="sl">Na izuzetno aktivnoj inernacionalnoj lokaciji uočavanja NLO-a, Lu Elizondo otkriva ekskluzivni snimak sjajne kugle koju je nedavno snimio civilni pilot na 10.000 metara i istražuje moguću povezanost sa tajnim tehnologijama Sovjetskog Saveza.</desc>
+    <date>2020</date>
+    <category lang="sl">Vanzemaljci</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/09/08/524a1b29-0927-4bca-995a-49dba331135b_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261225191500 +0000" stop="20261225200000 +0000" channel="History 2 Channel">
+    <title lang="sl">Drevni vanzemaljci</title>
+    <desc lang="sl">Od svih hinduističkih bogova, najvažnija je Šiva uništiteljka. Teoretičari kažu da je ovo biće koje poseduje neverovatna oružja možda bio vanzemaljac koji je doneo na Zemlju naprednu tehnologiju.</desc>
+    <date>2016</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261225200000 +0000" stop="20261225204500 +0000" channel="History 2 Channel">
+    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
+    <desc lang="sl">Ljudsku civilizaciju napada katastrofalna ali nevidljiva pretnja iz svemira. Dok se ogromna crna rupa približava našoj planeti, njena gravitacija izaziva zemljotrese, erupcije vulkana i cunamije nezapamćene snage.</desc>
+    <date>2016</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261225204500 +0000" stop="20261225213000 +0000" channel="History 2 Channel">
+    <title lang="sl">Građevinske katastrofe</title>
+    <desc lang="sl">Istražujemo klizište koje je progutalo čitavo susedstvo i potpuno zbunilo naučnike. Dalje, da li su konstruktori krivi za smrt više od 200.000 ljudi na Haitiju.</desc>
+    <date>2015</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/724d9b02-f90e-424e-bd5e-8b6bf3dbb96d_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261225221500 +0000" channel="History 2 Channel">
+    <title lang="sl">Planeta Zemlja serijski ubica</title>
+    <desc lang="sl">U ovoj epizodi plameni tornado muči grupu vatrogasaca; havajski vulkan briše ostrvski raj sa karte; lavina stenja i krša zbrisala je selo u Hondurasu.</desc>
+    <date>2012</date>
+    <category lang="sl">Prirodna katastrofa</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/01/08/5d055cb5_4efb_48af_9178_969c469aa4bb_stb_xl.jpg" />
+  </programme>
+  <programme start="20261225221500 +0000" stop="20261225230000 +0000" channel="History 2 Channel">
+    <title lang="sl">Svemir</title>
+    <desc lang="sl">Pulsari su majušni, njihov prečnik iznosi tek nekoliko kilometara, ali rotiraju brzo kao kuhinjski blender i jure nebom uz mlazove zračenja zbog čega se čini da se pale i gase. Kvazari su na drugom kraju spektra.</desc>
+    <date>2009</date>
+    <category lang="sl">Astronomija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261225234500 +0000" channel="History 2 Channel">
+    <title lang="sl">Inženjering koji je izgradio svet</title>
+    <desc lang="sl">Dve moćne nacije, Francuska i Amerika, takmiče se da naprave vodeni put kojim će spojiti Atlantik i Pacifik.</desc>
+    <date>2021</date>
+    <category lang="sl">Tehnologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261225234500 +0000" stop="20261226003000 +0000" channel="History 2 Channel">
+    <title lang="sl">Lovci na NLO</title>
+    <desc lang="sl">Istraga ogromne pulsirajuće svetlosti viđene na nebu blizu Ohaja 1994. godine. Radista opisuje šta je video i objašnjava da "nikad nije video nešto što se tako brzo kreće".</desc>
+    <date>2008</date>
+    <category lang="sl">Paranormalni</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/55fe2d1e-f89a-469a-9ac4-9eb62db74ce5_xl.jpg" />
+  </programme>
+  <programme start="20261226003000 +0000" stop="20261226011500 +0000" channel="History 2 Channel">
+    <title lang="sl">Neidentifikovani: Tajne američkih istraga o NLO-ima</title>
+    <desc lang="sl">Na izuzetno aktivnoj inernacionalnoj lokaciji uočavanja NLO-a, Lu Elizondo otkriva ekskluzivni snimak sjajne kugle koju je nedavno snimio civilni pilot na 10.000 metara i istražuje moguću povezanost sa tajnim tehnologijama Sovjetskog Saveza.</desc>
+    <date>2020</date>
+    <category lang="sl">Vanzemaljci</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/09/08/524a1b29-0927-4bca-995a-49dba331135b_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261226011500 +0000" stop="20261226020000 +0000" channel="History 2 Channel">
+    <title lang="sl">Drevni vanzemaljci</title>
+    <desc lang="sl">Od svih hinduističkih bogova, najvažnija je Šiva uništiteljka. Teoretičari kažu da je ovo biće koje poseduje neverovatna oružja možda bio vanzemaljac koji je doneo na Zemlju naprednu tehnologiju.</desc>
+    <date>2016</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226024500 +0000" channel="History 2 Channel">
+    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
+    <desc lang="sl">Ljudsku civilizaciju napada katastrofalna ali nevidljiva pretnja iz svemira. Dok se ogromna crna rupa približava našoj planeti, njena gravitacija izaziva zemljotrese, erupcije vulkana i cunamije nezapamćene snage.</desc>
+    <date>2016</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261226024500 +0000" stop="20261226033000 +0000" channel="History 2 Channel">
+    <title lang="sl">Građevinske katastrofe</title>
+    <desc lang="sl">Istražujemo klizište koje je progutalo čitavo susedstvo i potpuno zbunilo naučnike. Dalje, da li su konstruktori krivi za smrt više od 200.000 ljudi na Haitiju.</desc>
+    <date>2015</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/724d9b02-f90e-424e-bd5e-8b6bf3dbb96d_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226041500 +0000" channel="History 2 Channel">
+    <title lang="sl">Planeta Zemlja serijski ubica</title>
+    <desc lang="sl">U ovoj epizodi plameni tornado muči grupu vatrogasaca; havajski vulkan briše ostrvski raj sa karte; lavina stenja i krša zbrisala je selo u Hondurasu.</desc>
+    <date>2012</date>
+    <category lang="sl">Prirodna katastrofa</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/01/08/5d055cb5_4efb_48af_9178_969c469aa4bb_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226041500 +0000" stop="20261226050000 +0000" channel="History 2 Channel">
+    <title lang="sl">Svemir</title>
+    <desc lang="sl">Pulsari su majušni, njihov prečnik iznosi tek nekoliko kilometara, ali rotiraju brzo kao kuhinjski blender i jure nebom uz mlazove zračenja zbog čega se čini da se pale i gase. Kvazari su na drugom kraju spektra.</desc>
+    <date>2009</date>
+    <category lang="sl">Astronomija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226054500 +0000" channel="History 2 Channel">
+    <title lang="sl">Inženjering koji je izgradio svet</title>
+    <desc lang="sl">Dve moćne nacije, Francuska i Amerika, takmiče se da naprave vodeni put kojim će spojiti Atlantik i Pacifik.</desc>
+    <date>2021</date>
+    <category lang="sl">Tehnologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261226054500 +0000" stop="20261226063000 +0000" channel="History 2 Channel">
+    <title lang="sl">Lovci na NLO</title>
+    <desc lang="sl">Istraga ogromne pulsirajuće svetlosti viđene na nebu blizu Ohaja 1994. godine. Radista opisuje šta je video i objašnjava da "nikad nije video nešto što se tako brzo kreće".</desc>
+    <date>2008</date>
+    <category lang="sl">Paranormalni</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/55fe2d1e-f89a-469a-9ac4-9eb62db74ce5_xl.jpg" />
+  </programme>
+  <programme start="20261226063000 +0000" stop="20261226071500 +0000" channel="History 2 Channel">
+    <title lang="sl">Neidentifikovani: Tajne američkih istraga o NLO-ima</title>
+    <desc lang="sl">Na izuzetno aktivnoj inernacionalnoj lokaciji uočavanja NLO-a, Lu Elizondo otkriva ekskluzivni snimak sjajne kugle koju je nedavno snimio civilni pilot na 10.000 metara i istražuje moguću povezanost sa tajnim tehnologijama Sovjetskog Saveza.</desc>
+    <date>2020</date>
+    <category lang="sl">Vanzemaljci</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/09/08/524a1b29-0927-4bca-995a-49dba331135b_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261226071500 +0000" stop="20261226080000 +0000" channel="History 2 Channel">
+    <title lang="sl">Drevni vanzemaljci</title>
+    <desc lang="sl">Od svih hinduističkih bogova, najvažnija je Šiva uništiteljka. Teoretičari kažu da je ovo biće koje poseduje neverovatna oružja možda bio vanzemaljac koji je doneo na Zemlju naprednu tehnologiju.</desc>
+    <date>2016</date>
+    <category lang="sl">Istorija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
+    <rating system="SI">
+      <value>12+</value>
+    </rating>
+  </programme>
+  <programme start="20261226080000 +0000" stop="20261226084500 +0000" channel="History 2 Channel">
+    <title lang="sl">Sudnji dan: 10 načina za smak sveta</title>
+    <desc lang="sl">Ljudsku civilizaciju napada katastrofalna ali nevidljiva pretnja iz svemira. Dok se ogromna crna rupa približava našoj planeti, njena gravitacija izaziva zemljotrese, erupcije vulkana i cunamije nezapamćene snage.</desc>
+    <date>2016</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/29/2112b67e_e8c1_4afc_9b06_f77f0e765774_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261226084500 +0000" stop="20261226093000 +0000" channel="History 2 Channel">
+    <title lang="sl">Građevinske katastrofe</title>
+    <desc lang="sl">Istražujemo klizište koje je progutalo čitavo susedstvo i potpuno zbunilo naučnike. Dalje, da li su konstruktori krivi za smrt više od 200.000 ljudi na Haitiju.</desc>
+    <date>2015</date>
+    <category lang="sl">Nauka</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/724d9b02-f90e-424e-bd5e-8b6bf3dbb96d_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226093000 +0000" stop="20261226101500 +0000" channel="History 2 Channel">
+    <title lang="sl">Planeta Zemlja serijski ubica</title>
+    <desc lang="sl">U ovoj epizodi plameni tornado muči grupu vatrogasaca; havajski vulkan briše ostrvski raj sa karte; lavina stenja i krša zbrisala je selo u Hondurasu.</desc>
+    <date>2012</date>
+    <category lang="sl">Prirodna katastrofa</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/01/08/5d055cb5_4efb_48af_9178_969c469aa4bb_stb_xl.jpg" />
+  </programme>
+  <programme start="20261226101500 +0000" stop="20261226110000 +0000" channel="History 2 Channel">
+    <title lang="sl">Svemir</title>
+    <desc lang="sl">Pulsari su majušni, njihov prečnik iznosi tek nekoliko kilometara, ali rotiraju brzo kao kuhinjski blender i jure nebom uz mlazove zračenja zbog čega se čini da se pale i gase. Kvazari su na drugom kraju spektra.</desc>
+    <date>2009</date>
+    <category lang="sl">Astronomija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/f362ff6b-7a90-4444-b2b2-186c6ffe53c1_xl.jpg" />
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226114500 +0000" channel="History 2 Channel">
+    <title lang="sl">Inženjering koji je izgradio svet</title>
+    <desc lang="sl">Dve moćne nacije, Francuska i Amerika, takmiče se da naprave vodeni put kojim će spojiti Atlantik i Pacifik.</desc>
+    <date>2021</date>
+    <category lang="sl">Tehnologija</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/07/08/da4064c2-6ff0-42a9-ba38-e0715e618aba_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261226114500 +0000" stop="20261226123000 +0000" channel="History 2 Channel">
+    <title lang="sl">Lovci na NLO</title>
+    <desc lang="sl">Istraga ogromne pulsirajuće svetlosti viđene na nebu blizu Ohaja 1994. godine. Radista opisuje šta je video i objašnjava da "nikad nije video nešto što se tako brzo kreće".</desc>
+    <date>2008</date>
+    <category lang="sl">Paranormalni</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/19/55fe2d1e-f89a-469a-9ac4-9eb62db74ce5_xl.jpg" />
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226131500 +0000" channel="History 2 Channel">
+    <title lang="sl">Neidentifikovani: Tajne američkih istraga o NLO-ima</title>
+    <desc lang="sl">Na izuzetno aktivnoj inernacionalnoj lokaciji uočavanja NLO-a, Lu Elizondo otkriva ekskluzivni snimak sjajne kugle koju je nedavno snimio civilni pilot na 10.000 metara i istražuje moguću povezanost sa tajnim tehnologijama Sovjetskog Saveza.</desc>
+    <date>2020</date>
+    <category lang="sl">Vanzemaljci</category>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/09/08/524a1b29-0927-4bca-995a-49dba331135b_stb_xl.jpg" />
+    <rating system="SI">
+      <value>6+</value>
+    </rating>
+  </programme>
+  <programme start="20261226131500 +0000" stop="20261226140000 +0000" channel="History 2 Channel">
+    <title lang="sl">Drevni vanzemaljci</title>
+    <desc lang="sl">Od svih hinduističkih bogova, najvažnija je Šiva uništiteljka. Teoretičari kažu da je ovo biće koje poseduje neverovatna oružja možda bio vanzemaljac koji je doneo na Zemlju naprednu tehnologiju.</desc>
     <date>2016</date>
     <category lang="sl">Istorija</category>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/06/22/83d117d1_a554_4864_81d0_8eeeb2aa88a8_stb_xl.jpg" />
