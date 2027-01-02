@@ -276,14 +276,14 @@
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2021/02/05/b2c5afae-6509-40dd-9c94-f9b82fd4e591_stb_xl.jpg" />
     <country lang="hr">Srbija</country>
   </programme>
-  <programme start="20270102070121 +0000" stop="20270102145900 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270102070121 +0000" stop="20270102085950 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">ALFA NG narodno veselje</title>
     <desc lang="hr">Novogodišnje narodno veselje uz poznate pjesme i dobro raspoloženje na programu ALFA televizije. Novogodišnje narodno veselje uz poznate pjesme i dobro raspoloženje na programu ALFA televizije.</desc>
     <date>2026</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/31/4490fc18_20ed_4672_a4fc_caba7e6c9823_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270102145900 +0000" stop="20270102165300 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270102085950 +0000" stop="20270102105331 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Kuduz</title>
     <desc lang="hr">U sumornom ambijentu gradske periferije počinje priča o lokalnoj zavodnici koja se udaje za doskorašnjeg robijaša Kuduza, čoveka kojeg razapinju strasti. U sumornom ambijentu gradske periferije počinje priča o lokalnoj zavodnici koja se udaje za doskorašnjeg robijaša Kuduza, čoveka kojeg razapinju strasti. Početni nesporazumi i praštanja izmedu supružnika, a zatim potere i svađe, mirenja i molbe, neminovno vode ovu vezu dvoje ljudi elementarnog naboja tragičnom završetku. On će izvršiti zločin. Za sve vreme ove burne veze odvija se plemenita, nežna i kristalno čista ljubav između poočima Kuduza i njegove petogodišnje pastorke.</desc>
     <date>1989</date>
@@ -292,20 +292,20 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102165300 +0000" stop="20270102173800 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270102105331 +0000" stop="20270102113843 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Radio Mileva</title>
     <desc lang="hr">Glavna junakinja Mileva je glava kuće, sve zna, sve ume i u sve se razume. Penzionerka koja je radni vek provela kao sekretarica predsednika Opštine. Glavna junakinja Mileva je glava kuće, sve zna, sve ume i u sve se razume. Penzionerka koja je radni vek provela kao sekretarica predsednika Opštine. Samouverena, energična, snalažljiva i oštroumna žena koja ima sve informacije i širi ih tradicionalnim načinima. Njena svakodnevica protiče u stanu sa ćerkom Natalijom i unukom Sonjom, koja je Milevina naslednica u modernoj verziji jer svoja saznanja, savete i tračeve deli na društvenim mrežama. Mileva nije autoritet samo u okvirima svoje porodice već i u čitavoj zgradi koja je pravi kosmos u malom sa čitavom lepezom živopisnih karaktera iz čijih suprotnosti proističu duhoviti zapleti i iznenadni obrti. Za mnoge od njih postojanje bez Mileve je nezamislivo, a neki znaju da bi bez Mileve jednostavno sve bilo dosadno. U sklopu zgrade, koja je pravi amalgam različitih karaktera, nalazi se i kafić Tavolino u vlasništvu starog beogradskog frajera Dače i frizerski salon koji drži borbena i neposredna Jeca iz Kaluđerice. Radio Mileva je živa, laka, jednostavna i dinamična komedija koja se bavi temama kao što su nesklad među generacijama, sukob različitih naravi i preplitanjem situacione i verbalne komike, pisana, pre svega, da se onaj ko je gleda oseti dobro.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/10/11/4bcc9cae-ce1c-4d56-bbae-6d4ea774b192_stb_xl.jpg" />
     <country lang="hr">Srbija</country>
   </programme>
-  <programme start="20270102173800 +0000" stop="20270102190100 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270102113843 +0000" stop="20270102125921 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">ALFA NG show</title>
     <desc lang="hr">Uz ALFA NG show ispratite staru i dočekajte Novu godinu u dobrom raspoloženju. Praznični program donosi priliku za zabavu i ugodne trenutke u novogodišnjoj noći. Uz ALFA NG show ispratite staru i dočekajte Novu godinu u dobrom raspoloženju. Praznični program donosi priliku za zabavu i ugodne trenutke u novogodišnjoj noći.</desc>
     <date>2025</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/19/7cdceed0_7110_41d1_abbf_b7f505d7d2e7_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270102190100 +0000" stop="20270102210100 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270102125921 +0000" stop="20270102205900 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Bolji život</title>
     <desc lang="hr">Priča o porodici Popadić koju čine otac, majka i troje odrasle dece. Dogodovštine iz njihovog svakodnevnog života punog nesporazuma i komičnih obrta. Priča o porodici Popadić koju čine otac, majka i troje odrasle dece. Dogodovštine iz njihovog svakodnevnog života punog nesporazuma i komičnih obrta. Nastavak i zaokruženje storije o sudbini ove porodice iz popularne istoimene televizijske serije.</desc>
     <date>1989</date>
@@ -314,84 +314,84 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102210100 +0000" stop="20270102225900 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270102205900 +0000" stop="20270102225700 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Slatkiš i ubica</title>
     <desc lang="hr">Trenutak u kom Džen shvati da je muž laže već tri godine na žalost nikako nije trenutak pogodan za odlazak na bračnu terapiju. Trenutak u kom Džen shvati da je muž laže već tri godine na žalost nikako nije trenutak pogodan za odlazak na bračnu terapiju. "Džen i Spenser imaju divnu vezu i dobro se osećaju kada su zajedno", kaže Ketrin Hajgl. "Ali sve se menja u trenutku kada ona sazna da je čovek u kog je zaljubljena ubio tuce ljudi. To je uznemiravajuće saznanje". Ešton Kučer, koji igra glavnu mušku ulogu ali je takođe i producent ovoga filma, kaže kako veruje da će svako moći da se poveže sa pričom: "Radi se o dvoje ljudi koji su zaljubljeni, ali jedno od njih ima tajnu. Dakle, radi se o njihovoj sposobnosti da se razumeju, i sa tim svako može da se poveže. Ne postoji par koji nema tajni, i podela kao što su - ovo je moj svet, a ovo je tvoj svet."Reditelj Robert Luketic kaže kako je odavno želeo da snimi film u kome će biti elemenata i romanse, i komedije i akcije, i ispostavilo se da svega toga ima u "Ubicama". Takođe kaže kako veliku zaslugu za komičnost film duguje upravo problemu sa kojim se par suočava. "U filmu postoji odlična komična situacija kada Džen kaže: Moraćeš mnogo toga da objasniš, dok njih dvoje beže kako bi spasili živu glavu. I dok oni prolaze kroz avanturu, publika se pita - hoće li ta veza trajati? Može li veza da preživi laž?".</desc>
     <date>2010</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/01/05/51d305a5-7781-4a2f-aca3-3e82d3fd97c6_stb_xl.jpg" />
     <country lang="hr">SAD</country>
   </programme>
-  <programme start="20270102225900 +0000" stop="20270103004900 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270102225700 +0000" stop="20270103004700 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Bez kajanja</title>
     <desc lang="hr">Radnja filma je o Džonu Keliju, američkom marincu koji namerava da se osveti pošto je ruski ubica ubio njegovu trudnu suprugu i pripadnike jedinice. Radnja filma je o Džonu Keliju, američkom marincu koji namerava da se osveti pošto je ruski ubica ubio njegovu trudnu suprugu i pripadnike jedinice.</desc>
     <date>2021</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/04/23/6bcf5c4a_8285_4ce9_8497_b2731e80e527_stb_xl.jpg" />
     <country lang="hr">SAD</country>
   </programme>
-  <programme start="20270103004900 +0000" stop="20270103024100 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103004700 +0000" stop="20270103023900 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Telohranitelj mafijaševe žene</title>
     <desc lang="hr">Najsmrtonosniji čudni par na svetu - telohranitelj Majkl Brajs (Rajan Renolds) i ubica Darijus Kinkejd (Semjuel L. Džekson) - ponovo su zajedno, u još jednoj misiji opasnoj po život. Najsmrtonosniji čudni par na svetu - telohranitelj Majkl Brajs (Rajan Renolds) i ubica Darijus Kinkejd (Semjuel L. Džekson) - ponovo su zajedno, u još jednoj misiji opasnoj po život. Još uvek bez dozvole i pod lupom, Brajsa na akciju prisiljava još nestabilnija Darijusova supruga, ozloglažena međunarodna prevarantkinja Sonja Kinkejd (Salma Haiek). Dok Brajsa do nervnog sloma dovode njegova dva najopasnija štićenika, trio se do guše upliće u globalnu zaveru i uskoro otkriva da su samo oni ti koji stoje između Evrope i totalnog haosa.</desc>
     <date>2021</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/02/28/8ce044c0-acbd-49b8-9fba-831e6eb6f702_stb_xl.jpg" />
     <country lang="hr">Švedska</country>
   </programme>
-  <programme start="20270103024100 +0000" stop="20270103042900 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103023900 +0000" stop="20270103042800 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Slatkiš i ubica</title>
     <desc lang="hr">Trenutak u kom Džen shvati da je muž laže već tri godine na žalost nikako nije trenutak pogodan za odlazak na bračnu terapiju. Trenutak u kom Džen shvati da je muž laže već tri godine na žalost nikako nije trenutak pogodan za odlazak na bračnu terapiju. "Džen i Spenser imaju divnu vezu i dobro se osećaju kada su zajedno", kaže Ketrin Hajgl. "Ali sve se menja u trenutku kada ona sazna da je čovek u kog je zaljubljena ubio tuce ljudi. To je uznemiravajuće saznanje". Ešton Kučer, koji igra glavnu mušku ulogu ali je takođe i producent ovoga filma, kaže kako veruje da će svako moći da se poveže sa pričom: "Radi se o dvoje ljudi koji su zaljubljeni, ali jedno od njih ima tajnu. Dakle, radi se o njihovoj sposobnosti da se razumeju, i sa tim svako može da se poveže. Ne postoji par koji nema tajni, i podela kao što su - ovo je moj svet, a ovo je tvoj svet."Reditelj Robert Luketic kaže kako je odavno želeo da snimi film u kome će biti elemenata i romanse, i komedije i akcije, i ispostavilo se da svega toga ima u "Ubicama". Takođe kaže kako veliku zaslugu za komičnost film duguje upravo problemu sa kojim se par suočava. "U filmu postoji odlična komična situacija kada Džen kaže: Moraćeš mnogo toga da objasniš, dok njih dvoje beže kako bi spasili živu glavu. I dok oni prolaze kroz avanturu, publika se pita - hoće li ta veza trajati? Može li veza da preživi laž?".</desc>
     <date>2010</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/01/05/51d305a5-7781-4a2f-aca3-3e82d3fd97c6_stb_xl.jpg" />
     <country lang="hr">SAD</country>
   </programme>
-  <programme start="20270103042900 +0000" stop="20270103060800 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103042800 +0000" stop="20270103060600 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Došlo doba da se ljubav proba</title>
     <desc lang="hr">Završavajući srednju školu, mladić i devojka nastavljaju ljubav rođenu mnogo ranije u tim istim školskim klupama. Završavajući srednju školu, mladić i devojka nastavljaju ljubav rođenu mnogo ranije u tim istim školskim klupama. Međutim, dolazi do sukoba njihovih porodica: jedni su za svadbeni završetak romantične veze njihove dece, dok su drugi za to da tu vezu prekinu... Priča o sukobu generacija, ali i o životnom dobu u kojem mladalačke ljubavi neminovno prolaze kroz mnoga iskušenja.</desc>
     <date>1980</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/05/23/8e66b6c6-5aa5-48fe-b23e-e3e9ee2e830a_stb_xl.jpg" />
   </programme>
-  <programme start="20270103060800 +0000" stop="20270103074900 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103060600 +0000" stop="20270103074700 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Kakav deda takav unuk</title>
     <desc lang="hr">Boba i Marija su zaposleni, imaju stan i sina i naizgled je sve u redu. Ali, dok su oni zauzeti svakodnevnim brigama, njihovog sina čuvaju dede i tu nastaju problemi. Boba i Marija su zaposleni, imaju stan i sina i naizgled je sve u redu. Ali, dok su oni zauzeti svakodnevnim brigama, njihovog sina čuvaju dede i tu nastaju problemi. Njegov otac želi da unuka oblikuje po svojoj meri, a njen otac želi da mu obezbedi klasično obrazovanje: muziku, jezike, itd. Zbog toga dolazi do niza sukoba i komičnih situacija...</desc>
     <date>1983</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/12/18/f86cf130_9d18_462a_ae70_693e374ae1a1_stb_xl.jpg" />
   </programme>
-  <programme start="20270103074900 +0000" stop="20270103085200 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103074700 +0000" stop="20270103085000 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">ALFA NG show</title>
     <desc lang="hr">Uz ALFA NG show ispratite staru i dočekajte Novu godinu u dobrom raspoloženju. Praznični program donosi priliku za zabavu i ugodne trenutke u novogodišnjoj noći. Uz ALFA NG show ispratite staru i dočekajte Novu godinu u dobrom raspoloženju. Praznični program donosi priliku za zabavu i ugodne trenutke u novogodišnjoj noći.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/19/7cdceed0_7110_41d1_abbf_b7f505d7d2e7_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103085200 +0000" stop="20270103101500 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103085000 +0000" stop="20270103101100 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">ALFA NG show Aleksandra Prijović</title>
     <desc lang="hr">Novogodišnji show Aleksandre Prijović donosi priliku da uživate u pjesmama koje su obilježile njen muzički put i osvojile publiku širom regije. Uz prepoznatljiv glas, ispratite staru i dočekajte Novu... Novogodišnji show Aleksandre Prijović donosi priliku da uživate u pjesmama koje su obilježile njen muzički put i osvojile publiku širom regije. Uz prepoznatljiv glas, ispratite staru i dočekajte Novu godinu uz muziku i pjesme koje se rado pjevaju.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/30/888e1e83_e90d_49c1_93e6_d4c65e0f77c8_stb_xl.jpg" />
   </programme>
-  <programme start="20270103101500 +0000" stop="20270103110000 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103101100 +0000" stop="20270103105600 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Nek' ide život</title>
     <desc lang="hr">Serija će svakako slediti i tradiciju najboljih domaćih serija koje obiluju humorom, koji proističe iz naravi i karaktera protagonista. Serija će svakako slediti i tradiciju najboljih domaćih serija koje obiluju humorom, koji proističe iz naravi i karaktera protagonista. U centru pažnje sitkoma "Nek ide život" su članovi porodice Savković. Majka Grozda, ponosna vlasnica cvećare, njena deca i snaja. Grozdin mlađi sin Ljubiša je nastavnik matematike permanentno nesrećan u ljubavi. Njena ćerka Silvana je neshvaćana umetnica , čiji doživljaj života zapravo shvataju jedino oženjeni muškarci. Stariji sin Siniša, po zanimanju obućar, navučen je na pivo, slab na žene, a pomalo i one na njega. Ipak, glavna prepreka za Sinišine ljubavne avanture jeste činjenica da je oženjen temperamentnom osobom od čijeg prgavog karaktera svi pomalo zaziru. Katarina je, završila menadžment u menadžmentu na fakultetu za menadžment i uzaludno traži posao u struci. Njena majka Radmila je uporno nagovara da se razvede od obućara i uda za pilota "Lufthanze". Ipak, Katarina ne može bez Siniše, a tajna njihovog braka će biti otkrivena u jednoj od epizoda. Najveći prijatelj porodice Savković je Brana, vlasnik kafane u koju svi Savkovići rado svraćaju. Brana voli da usluži svoje goste, ali više od toga voli da ih prevesla. To je često jače od njega. Istini za volju, zna i da pomogne kada prigusti.</desc>
     <date>2019</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2021/02/05/b2c5afae-6509-40dd-9c94-f9b82fd4e591_stb_xl.jpg" />
     <country lang="hr">Srbija</country>
   </programme>
-  <programme start="20270103110000 +0000" stop="20270103120200 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103105600 +0000" stop="20270103115800 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Radio Mileva</title>
     <desc lang="hr">Glavna junakinja Mileva je glava kuće, sve zna, sve ume i u sve se razume. Penzionerka koja je radni vek provela kao sekretarica predsednika Opštine. Glavna junakinja Mileva je glava kuće, sve zna, sve ume i u sve se razume. Penzionerka koja je radni vek provela kao sekretarica predsednika Opštine. Samouverena, energična, snalažljiva i oštroumna žena koja ima sve informacije i širi ih tradicionalnim načinima. Njena svakodnevica protiče u stanu sa ćerkom Natalijom i unukom Sonjom, koja je Milevina naslednica u modernoj verziji jer svoja saznanja, savete i tračeve deli na društvenim mrežama. Mileva nije autoritet samo u okvirima svoje porodice već i u čitavoj zgradi koja je pravi kosmos u malom sa čitavom lepezom živopisnih karaktera iz čijih suprotnosti proističu duhoviti zapleti i iznenadni obrti. Za mnoge od njih postojanje bez Mileve je nezamislivo, a neki znaju da bi bez Mileve jednostavno sve bilo dosadno. U sklopu zgrade, koja je pravi amalgam različitih karaktera, nalazi se i kafić Tavolino u vlasništvu starog beogradskog frajera Dače i frizerski salon koji drži borbena i neposredna Jeca iz Kaluđerice. Radio Mileva je živa, laka, jednostavna i dinamična komedija koja se bavi temama kao što su nesklad među generacijama, sukob različitih naravi i preplitanjem situacione i verbalne komike, pisana, pre svega, da se onaj ko je gleda oseti dobro.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/10/11/4bcc9cae-ce1c-4d56-bbae-6d4ea774b192_stb_xl.jpg" />
     <country lang="hr">Srbija</country>
   </programme>
-  <programme start="20270103120200 +0000" stop="20270103131300 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103115800 +0000" stop="20270103130900 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">ALFA Muzički vremeplov NG</title>
     <desc lang="hr">Emisija vodi gledaoce kroz bogatu muzičku prošlost, podsjećajući na izvođače, pjesme i hitove koji su obilježili različita razdoblja. Emisija vodi gledaoce kroz bogatu muzičku prošlost, podsjećajući na izvođače, pjesme i hitove koji su obilježili različita razdoblja.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/10/20/29fdb413_8379_42b4_ae0f_16665aea4c20_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103131300 +0000" stop="20270103152000 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103130900 +0000" stop="20270103151600 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Razvod na određeno vreme</title>
     <desc lang="hr">Problemi savremenog življenja jedne porodice iskazani na komičan način kroz bračne zgode i nezgode, ljubavne nesporazume, razvod zbog stana, avanture na letovanju. Problemi savremenog življenja jedne porodice iskazani na komičan način kroz bračne zgode i nezgode, ljubavne nesporazume, razvod zbog stana, avanture na letovanju.</desc>
     <date>1986</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/09/05/eee66a56-4dc1-4864-a70a-c7cfb355d9d1_stb_xl.jpg" />
   </programme>
-  <programme start="20270103152000 +0000" stop="20270103170000 +0000" channel="Alfa.(Sarajevo).ba">
+  <programme start="20270103151600 +0000" stop="20270103170000 +0000" channel="Alfa.(Sarajevo).ba">
     <title lang="hr">Moj tata na određeno vreme</title>
     <desc lang="hr">Samohrana majka Svetlana, njen dvanaestogodišnji sin i večito privremeno zaposleni Siniša zapadaju i dalje u razne neprilike. Samohrana majka Svetlana, njen dvanaestogodišnji sin i večito privremeno zaposleni Siniša zapadaju i dalje u razne neprilike. Siniša se najzad odluči da zaprosi Svetlanu, ali se upravo tada vraća njen bivši muž. Dok Siniša, u potrazi za stalnim poslom, preteruje u revnosti kod zavodljive članice komisije, muž nagovara Svetlanu da obnove zajednički život, nudeći joj bogatstvo i putovanja. Odnosi se zapliću sve do srećnog završetka koji ipak nije lišen novih zabuna.</desc>
     <date>1982</date>
@@ -6281,7 +6281,7 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102080003 +0000" stop="20270102142900 +0000" channel="Hayat.HD.ba">
+  <programme start="20270102080003 +0000" stop="20270102081803 +0000" channel="Hayat.HD.ba">
     <title lang="hr">Izbor iz novogodišnjeg programa</title>
     <desc lang="hr">Najveće muzičke zvijezde domaće scene pjevat će velike hitove na ispraćaju stare godine. U ambijentu kojem ne može odoljeti ni najistančaniji ukus gledatelja, nizat će se popularne pjesme još... Najveće muzičke zvijezde domaće scene pjevat će velike hitove na ispraćaju stare godine. U ambijentu kojem ne može odoljeti ni najistančaniji ukus gledatelja, nizat će se popularne pjesme još popularnijih pjevača, te ćemo na taj način dočekati još jednu godinu, uz muziku i veselje. Uz uobičajeni repertoar klasičnih djela velikih majstora, njegujući pop-kulturu, ali i narodne numere, naš program je prikaz kultura, tradicija u svim oblicima zabavljanja naroda BiH. Posvećeni smo izboru pjesama i repertoarskom sadržaju kako u svakom programu tako i u novogodišnjem.</desc>
     <date>2026</date>
@@ -6291,7 +6291,7 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102142900 +0000" stop="20270102144500 +0000" channel="Hayat.HD.ba">
+  <programme start="20270102081803 +0000" stop="20270102083315 +0000" channel="Hayat.HD.ba">
     <title lang="hr">TV izlog</title>
     <desc lang="hr">Uštedite svoje vrijeme tako što ćete se odlučiti za kupovinu bez stresa, gužve i žurbe, za kupovinu iz fotelje! Uštedite svoje vrijeme tako što ćete se odlučiti za kupovinu bez stresa, gužve i žurbe, za kupovinu iz fotelje!</desc>
     <date>2027</date>
@@ -6301,7 +6301,7 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102144500 +0000" stop="20270102150000 +0000" channel="Hayat.HD.ba">
+  <programme start="20270102083315 +0000" stop="20270102090344 +0000" channel="Hayat.HD.ba">
     <title lang="hr">Izbor iz novogodišnjeg programa</title>
     <desc lang="hr">Najveće muzičke zvijezde domaće scene pjevat će velike hitove na ispraćaju stare godine. U ambijentu kojem ne može odoljeti ni najistančaniji ukus gledatelja, nizat će se popularne pjesme još... Najveće muzičke zvijezde domaće scene pjevat će velike hitove na ispraćaju stare godine. U ambijentu kojem ne može odoljeti ni najistančaniji ukus gledatelja, nizat će se popularne pjesme još popularnijih pjevača, te ćemo na taj način dočekati još jednu godinu, uz muziku i veselje. Uz uobičajeni repertoar klasičnih djela velikih majstora, njegujući pop-kulturu, ali i narodne numere, naš program je prikaz kultura, tradicija u svim oblicima zabavljanja naroda BiH. Posvećeni smo izboru pjesama i repertoarskom sadržaju kako u svakom programu tako i u novogodišnjem.</desc>
     <date>2026</date>
@@ -6311,7 +6311,7 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102150000 +0000" stop="20270102161700 +0000" channel="Hayat.HD.ba">
+  <programme start="20270102090344 +0000" stop="20270102101729 +0000" channel="Hayat.HD.ba">
     <title lang="hr">Hayat podcast</title>
     <desc lang="hr">Hayat Podcast je novi format na digitalnim platformama Hayata. U svakoj epizodi razgovaramo sa zanimljivim gostima - od privrednika i političara do muzičara, novinara, glumaca i sportista. Hayat Podcast je novi format na digitalnim platformama Hayata. U svakoj epizodi razgovaramo sa zanimljivim gostima - od privrednika i političara do muzičara, novinara, glumaca i sportista. Otvaramo teme koje čine svakodnevni život: karijera, porodica, lične prekretnice i društvena pitanja koja se tiču svih nas.</desc>
     <date>2026</date>
@@ -6321,7 +6321,7 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102161700 +0000" stop="20270102174900 +0000" channel="Hayat.HD.ba">
+  <programme start="20270102101729 +0000" stop="20270102115008 +0000" channel="Hayat.HD.ba">
     <title lang="hr">Praznik za zaljubljene</title>
     <desc lang="hr">Morgan i njen bivši dečko slučajno se prijavljuju za isto praznično utočište za samce, pokušavajući preboljeti jedno drugo. Morgan i njen bivši dečko slučajno se prijavljuju za isto praznično utočište za samce, pokušavajući preboljeti jedno drugo. Ali tokom povlačenja shvaćaju da je ono što je najvažnije u vezi praznika je biti zajedno.</desc>
     <date>2022</date>
@@ -6331,7 +6331,7 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102174900 +0000" stop="20270102181300 +0000" channel="Hayat.HD.ba">
+  <programme start="20270102115008 +0000" stop="20270102122027 +0000" channel="Hayat.HD.ba">
     <title lang="hr">Vijesti u 7</title>
     <desc lang="hr">U Vijestima u 7, Hayat TV-a našoj centralnoj informativnoj emisiji, informišemo javnost o najznačajnijim događajima iz zemlje, regije i svijeta. U Vijestima u 7, Hayat TV-a našoj centralnoj informativnoj emisiji, informišemo javnost o najznačajnijim događajima iz zemlje, regije i svijeta. Svakodnevno pravimo naše priče po kojima smo postali prepoznatljiv brend i prvi izbor gledalaca dugi niz godina. Naš izbor je istina, neka vaš budu Vijesti u 7.</desc>
     <date>2027</date>
@@ -6341,7 +6341,7 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102181300 +0000" stop="20270102190000 +0000" channel="Hayat.HD.ba">
+  <programme start="20270102122027 +0000" stop="20270102130301 +0000" channel="Hayat.HD.ba">
     <title lang="hr">7plus</title>
     <desc lang="hr">Emisija "7plus" je dijaloška emisija Hayata TV. U polusatnom formatu, sa relevantnim gostima iz zemlje, regije i svijeta, analizirimo najaktuelnije teme i događaje. Emisija "7plus" je dijaloška emisija Hayata TV. U polusatnom formatu, sa relevantnim gostima iz zemlje, regije i svijeta, analizirimo najaktuelnije teme i događaje. "7plus" vam svaki dan donosi više od informacija - daje vam širi kontekst vijesti, ukazuje na uzroke problema i traga za rješenjima. Zašto imati dio informacija kada možete imati informacije plus? Svaki dan od 19:15, uživo, gledajte "7plus".</desc>
     <date>2027</date>
@@ -6351,7 +6351,7 @@
       <value>12+</value>
     </rating>
   </programme>
-  <programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="Hayat.HD.ba">
+  <programme start="20270102130301 +0000" stop="20270102210000 +0000" channel="Hayat.HD.ba">
     <title lang="hr">Kome dobro pjevaš</title>
     <desc lang="hr">Muzička emisija "Kome dobro pjevaš" je originalni i potpuno novi format Hayat televizije, koja za cilj ima pružiti prostor svima onima koji uživaju u muzici i žele da svoj glas podijele s publikom. Muzička emisija "Kome dobro pjevaš" je originalni i potpuno novi format Hayat televizije, koja za cilj ima pružiti prostor svima onima koji uživaju u muzici i žele da svoj glas podijele s publikom. Za razliku od klasičnih takmičenja, ovdje fokus nije na strogoj konkurenciji, već na zajedničkom uživanju u muzici i na prilici da se svako predstavi na svoj način. Za sve koji pjevaju kod kuće, u društvu, uz gitaru s prijateljima ili jednostavno vole da zapjevaju kad god osjete ritam, naš studio je pravi prostor, a gledatelji imaju priliku uživati u iskrenim interpretacijama, spontanosti i druženju kroz pjesmu.</desc>
     <date>2025</date>
@@ -13062,6 +13062,13 @@
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/03/20/a84b3dba-960e-4c10-87e0-94bbaccbe38c_stb_xl.jpg" />
     <country lang="hr">Srbija</country>
   </programme>
+  <programme start="20270102095404 +0000" stop="20270102104926 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Dinastija ljubavi</title>
+    <desc lang="hr">Život Zülfikara Karslija i njegove porodice mijenja se kada se na njihovom putu pojavi Timur, čovjek čiji će dolazak pokrenuti borbu za nasljedstvo, moć i istinu. Porodica Karsli nalazi se u središtu borbe za moć, nasljedstvo i porodični uticaj. Kada Zülfikar Karsli odluči pronaći osobu koja će ga naslijediti, u njegov život ulazi Timur, mladić čija će sudbina postati neraskidivo povezana s ovom uglednom porodicom. Dok se suočava s novim identitetom, složenim porodičnim odnosima i brojnim očekivanjima, Timur postaje dio svijeta ispunjenog tajnama, sukobima i skrivenim dogovorima. U središtu priče nalaze se porodične veze, borba za prevlast i ljubav koja nastaje uprkos okolnostima zasnovanim na lažima i obmanama.</desc>
+    <date>2025</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/11/02/8bcaf646_9631_434a_9c8d_d4370bdc8244_stb_xl.jpg" />
+    <country lang="hr">Turska</country>
+  </programme>
   <programme start="20270102102000 +0000" stop="20270103051759 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Dinastija ljubavi</title>
     <desc lang="hr">Zafer priznaje Lešini da se zaljubio u Rejhan i da želi ostati Zafer Karsli jer mu je novi život donio ljubav, poštovanje i osjećaj pripadnosti. Kudret otkriva Beyazitu da su Derja i Jahja nekada bili... Zafer priznaje Lešini da se zaljubio u Rejhan i da želi ostati Zafer Karsli jer mu je novi život donio ljubav, poštovanje i osjećaj pripadnosti. Kudret otkriva Beyazitu da su Derja i Jahja nekada bili u ljubavnoj vezi i da Jahja još uvijek gaji osjećaje prema njoj. Timur odlazi na svoj grob kako bi se oprostio od starog identiteta. Razgovor s nepoznatim čovjekom podsjeća ga na posebnu ljubav između majke i djeteta, pa odlučuje posjetiti majku i otkriti joj istinu.</desc>
@@ -13069,526 +13076,545 @@
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/11/02/8bcaf646_9631_434a_9c8d_d4370bdc8244_stb_xl.jpg" />
     <country lang="hr">Turska</country>
   </programme>
-  <programme start="20270102145000 +0000" stop="20270102154500 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Iz bakine kuhinje</title>
-    <desc lang="hr">Možete li zamisliti obiteljsko okupljanje bez tradicionalnih jela ili slastica koje su vam se od djetinjstva duboko urezale u pamćenje? Prhki kolačići, pite, pihtije, uštipci, savijače, džemovi,... Možete li zamisliti obiteljsko okupljanje bez tradicionalnih jela ili slastica koje su vam se od djetinjstva duboko urezale u pamćenje? Prhki kolačići, pite, pihtije, uštipci, savijače, džemovi, kompoti... Baka/nana Azra pokazat će vam riznicu slatkih i slanih delicija iz cijele BiH koje će mnoge odvesti u djetinjstvo. Bez obzira na to jesu li vaše nane ili bake na vas prenijele svoja znanja ili nisu, ova će vas emisija uvesti u tajne spravljanja gotovo svih domaćih jela po tradicionalnim recepturama. Uživajte u pripremi i nezaboravnim okusima u kojima će uživati i vaša djeca i unuci, i po kojima će vas se uvijek sjećati! Baka/nana Azra uvijek surađuje sa prirodom i iz okoliša i sa svog imanja uzima sezonske plodove koje koristi u emisiji. Recepti su tradicionalni, jednostavni i uvijek idu uz neku lijepu priču iz naroda. Kuhinja je starinska i prilagođena tematici i jelima, što daje posebnu atmosferu samoj emisiji. savršeno će se u nju uklopiti i svi proizvodi koje svakodnevno koristimo u kuhinji, a posebno oni koji se koriste za zdrav način života.</desc>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/12/13/db1996d1-e54b-4776-9ef5-4a2563ce6e37_stb_xl.jpg" />
-    <country lang="hr">BiH</country>
-  </programme>
-  <programme start="20270102154500 +0000" stop="20270102163000 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Dinastija ljubavi</title>
-    <desc lang="hr">Život Zülfikara Karslija i njegove porodice mijenja se kada se na njihovom putu pojavi Timur, čovjek čiji će dolazak pokrenuti borbu za nasljedstvo, moć i istinu. Porodica Karsli nalazi se u središtu borbe za moć, nasljedstvo i porodični uticaj. Kada Zülfikar Karsli odluči pronaći osobu koja će ga naslijediti, u njegov život ulazi Timur, mladić čija će sudbina postati neraskidivo povezana s ovom uglednom porodicom. Dok se suočava s novim identitetom, složenim porodičnim odnosima i brojnim očekivanjima, Timur postaje dio svijeta ispunjenog tajnama, sukobima i skrivenim dogovorima. U središtu priče nalaze se porodične veze, borba za prevlast i ljubav koja nastaje uprkos okolnostima zasnovanim na lažima i obmanama.</desc>
-    <date>2025</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/11/02/8bcaf646_9631_434a_9c8d_d4370bdc8244_stb_xl.jpg" />
-    <country lang="hr">Turska</country>
-  </programme>
-  <programme start="20270102163000 +0000" stop="20270102174500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102104926 +0000" stop="20270102115340 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Da, draga</title>
     <desc lang="hr">Uz kulinarske vještine, ključni sastojci svakog izazova su strpljenje i međusobno razumijevanje. Emisija nije samo zabava – ona motivira gledaoce da se uključe u vlastite kulinarske avanture,... Uz kulinarske vještine, ključni sastojci svakog izazova su strpljenje i međusobno razumijevanje. Emisija nije samo zabava – ona motivira gledaoce da se uključe u vlastite kulinarske avanture, isprobaju nove recepte i nauče korisne trikove za pripremu jela. Da, draga! pruža priliku da se kuhanje doživi kao zajednički izazov, ali i zabava, dok svaki par prolazi kroz jedinstveno iskustvo koje dodatno učvršćuje njihov odnos.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/29/af41b99f-26fd-4f17-aa34-077147989258_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270102174500 +0000" stop="20270102175000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102115340 +0000" stop="20270102115624 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270102175000 +0000" stop="20270102181500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102115624 +0000" stop="20270102121414 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">OBN Info</title>
     <desc lang="hr">"OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta.... "OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta. Popodnevni i večernji termin rezerviran je za pregled političkih, gospodarskih, kulturnih i društvenih događanja! Cijeneći želje svojih gledatelja, OBN TV odlučila se napraviti ovaj format, umjesto uobičajene i pomalo prevaziđene forme polusatnih informativnih emisija. Pružamo vam mogućnost da u kratkom vremenu s mnoštvom dobro sročenih i pomno odabranih informacija obiđete Bosnu i Hercegovinu i svijet. Držimo vas informiranim, ali vas pri tom ne zamaramo iscrpnim, često nepotrebnim informacijama.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/12499ea0-e275-4b92-8df5-ea0cada6e12b_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270102181500 +0000" stop="20270102190000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102121414 +0000" stop="20270102130014 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Unuka</title>
     <desc lang="hr">Munever razmišlja o tome da bude iskrena s Jasemin o prošlosti, ali Halila uvjerava da će i dalje čuvati njegovu tajnu. U Halilovoj kući, Burak pokušava razgovarati s Jasemin putem telefona, ali ga... Munever razmišlja o tome da bude iskrena s Jasemin o prošlosti, ali Halila uvjerava da će i dalje čuvati njegovu tajnu. U Halilovoj kući, Burak pokušava razgovarati s Jasemin putem telefona, ali ga Ajfer prekida. Izazivajući Buraka, Ajfer izražava svoje razočarenje zbog jutarnje svađe i pokušava mu objasniti da radi samo za njegovo dobro, ali Burak zahtijeva da Ajfer prestane donositi odluke umjesto njega, da poštuje njegov izbor prijatelja i prekine komentare o Meltem. Halil, vraćajući se iz konaka, prenosi Pinar Muneverinu molbu da dođe i provede vrijeme s Mine.</desc>
     <date>2024</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/14/e273c72b-16bd-47b5-801c-cb1a97abe4f1_stb_xl.jpg" />
     <country lang="hr">Turska</country>
   </programme>
-  <programme start="20270102190000 +0000" stop="20270102205000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102130014 +0000" stop="20270102210200 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Ako progovorim</title>
     <desc lang="hr">"Ako progovorim" je iskren talk-show u kojem gosti dijele svoje najdublje ispovijesti, otkrivaju životne borbe i progovaraju o temama koje rijetko dospiju u javnost. "Ako progovorim" je emisija koja ruši tabue, otvara važne teme i donosi razgovore koji ostaju urezani dugo nakon gledanja. U svakoj epizodi čućete neispričane priče i trenutke iz života poznatih ličnosti i stručnjaka koji su se rijetko gdje usudili podijeliti. Gocin stil – direktan, iskren, ali pun razumijevanja – stvara atmosferu u kojoj gosti progovaraju o onome što su godinama držali u sebi. Goca Tržan, poznata po svom direktnom, hrabrom i autentičnom pristupu, sa gostima razgovara o temama koje se tiču svakog od nas: · porodica, brak i odnosi · razlazi, novi počeci i suočavanje sa životnim lomovima · roditeljstvo i svakodnevni izazovi · pritisci javnosti, karijera i očekivanja · lične borbe, strahovi i mentalno zdravlje.</desc>
     <date>2026</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/92cd7ac9-8368-41f6-ba4e-1afac6478253_stb_xl.jpg" />
     <country lang="hr">Srbija</country>
   </programme>
-  <programme start="20270102205000 +0000" stop="20270102223000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102145000 +0000" stop="20270103095404 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Iz bakine kuhinje</title>
+    <desc lang="hr">Možete li zamisliti obiteljsko okupljanje bez tradicionalnih jela ili slastica koje su vam se od djetinjstva duboko urezale u pamćenje? Prhki kolačići, pite, pihtije, uštipci, savijače, džemovi,... Možete li zamisliti obiteljsko okupljanje bez tradicionalnih jela ili slastica koje su vam se od djetinjstva duboko urezale u pamćenje? Prhki kolačići, pite, pihtije, uštipci, savijače, džemovi, kompoti... Baka/nana Azra pokazat će vam riznicu slatkih i slanih delicija iz cijele BiH koje će mnoge odvesti u djetinjstvo. Bez obzira na to jesu li vaše nane ili bake na vas prenijele svoja znanja ili nisu, ova će vas emisija uvesti u tajne spravljanja gotovo svih domaćih jela po tradicionalnim recepturama. Uživajte u pripremi i nezaboravnim okusima u kojima će uživati i vaša djeca i unuci, i po kojima će vas se uvijek sjećati! Baka/nana Azra uvijek surađuje sa prirodom i iz okoliša i sa svog imanja uzima sezonske plodove koje koristi u emisiji. Recepti su tradicionalni, jednostavni i uvijek idu uz neku lijepu priču iz naroda. Kuhinja je starinska i prilagođena tematici i jelima, što daje posebnu atmosferu samoj emisiji. savršeno će se u nju uklopiti i svi proizvodi koje svakodnevno koristimo u kuhinji, a posebno oni koji se koriste za zdrav način života.</desc>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/12/13/db1996d1-e54b-4776-9ef5-4a2563ce6e37_stb_xl.jpg" />
+    <country lang="hr">BiH</country>
+  </programme>
+  <programme start="20270102210200 +0000" stop="20270102213700 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Bos ili Hadžija</title>
     <desc lang="hr">Faket i Murga dijele radni prostor i prijateljstvo, ali se gotovo ni u čemu ne slažu. Njihova svakodnevica pretvara obične situacije u niz komičnih zapleta. Faket i Murga su prijatelji različitih naravi i pogleda na život, koje svakodnevne okolnosti neprestano stavljaju pred nove izazove. Od poslovnih nesuglasica i komšijskih rasprava do ljubavnih neuspjeha i običnih obaveza, svaki dan donosi novu priliku za nesporazume i humor.</desc>
     <date>2026</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/01/276db5df_93a7_4331_950a_87d6fa96ccc8_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270102223000 +0000" stop="20270102224800 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102213700 +0000" stop="20270102231100 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Hype zvezde</title>
     <desc lang="hr">Najzabavnija muzička emisija donosi vam nove talente, sjajne nastupe i mnogo dobre energije! Najzabavnija muzička emisija donosi vam nove talente, sjajne nastupe i mnogo dobre energije!</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/09/22/d4f6b0fc_ee01_49c9_a8c6_54690b9c51e1_stb_xl.jpg" />
     <country lang="hr">Srbija</country>
   </programme>
-  <programme start="20270102224800 +0000" stop="20270102230000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102231100 +0000" stop="20270102231300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270102230000 +0000" stop="20270102232000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102231300 +0000" stop="20270102233600 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">OBN Info</title>
     <desc lang="hr">"OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta.... "OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta. Popodnevni i večernji termin rezerviran je za pregled političkih, gospodarskih, kulturnih i društvenih događanja! Cijeneći želje svojih gledatelja, OBN TV odlučila se napraviti ovaj format, umjesto uobičajene i pomalo prevaziđene forme polusatnih informativnih emisija. Pružamo vam mogućnost da u kratkom vremenu s mnoštvom dobro sročenih i pomno odabranih informacija obiđete Bosnu i Hercegovinu i svijet. Držimo vas informiranim, ali vas pri tom ne zamaramo iscrpnim, često nepotrebnim informacijama.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/12499ea0-e275-4b92-8df5-ea0cada6e12b_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270102232000 +0000" stop="20270103005000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270102233600 +0000" stop="20270103002600 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Čuvari planete</title>
     <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
     <date>2001</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
     <country lang="hr">Španija</country>
   </programme>
-  <programme start="20270103005000 +0000" stop="20270103010000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103002600 +0000" stop="20270103010000 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Čuvari planete</title>
     <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
     <date>2001</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
     <country lang="hr">Španija</country>
   </programme>
-  <programme start="20270103010000 +0000" stop="20270103015000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103010000 +0000" stop="20270103011600 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Čuvari planete</title>
     <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
     <date>2001</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
     <country lang="hr">Španija</country>
   </programme>
-  <programme start="20270103015000 +0000" stop="20270103024000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103011600 +0000" stop="20270103014900 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Svijet prirode</title>
     <desc lang="hr">"Svijet prirode" predstavlja niz dokumentarnih serija i najduže je prikazivana britanska, dokumentarna serija u svom žanru, sa 500 snimljenih epizoda. Serija je dobitnik brojnih, prestižnih nagrada. "Svijet prirode" je niz samostalnih dokumentarnih filmova o čudesnom biljnom i životinjskom svijetu naše planete, obuhvaćenih u jedan serijal. Ova serija može da se pohvali sa skoro 500 epizoda, te nosi titulu najduže prikazivane britanske, dokumentarne serije. 2008. godine obilježila je 25 godina emitovanja. "Prirodni svijet" je dobitnik raznih prestižnih nagrada, kao i mnogih priznanja na festivalima dokumentarnih filmova.</desc>
     <date>1983</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/02/13/65aa223d_c7f4_41d9_9c5e_ee34d4cebee2_stb_xl.jpg" />
     <country lang="hr">Ujedinjeno Kraljevstvo</country>
   </programme>
-  <programme start="20270103024000 +0000" stop="20270103033000 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Čuvari planete</title>
-    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
-    <date>2001</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
-    <country lang="hr">Španija</country>
-  </programme>
-  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103014900 +0000" stop="20270103023800 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Svijet prirode</title>
     <desc lang="hr">"Svijet prirode" predstavlja niz dokumentarnih serija i najduže je prikazivana britanska, dokumentarna serija u svom žanru, sa 500 snimljenih epizoda. Serija je dobitnik brojnih, prestižnih nagrada. "Svijet prirode" je niz samostalnih dokumentarnih filmova o čudesnom biljnom i životinjskom svijetu naše planete, obuhvaćenih u jedan serijal. Ova serija može da se pohvali sa skoro 500 epizoda, te nosi titulu najduže prikazivane britanske, dokumentarne serije. 2008. godine obilježila je 25 godina emitovanja. "Prirodni svijet" je dobitnik raznih prestižnih nagrada, kao i mnogih priznanja na festivalima dokumentarnih filmova.</desc>
     <date>1983</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/02/13/65aa223d_c7f4_41d9_9c5e_ee34d4cebee2_stb_xl.jpg" />
     <country lang="hr">Ujedinjeno Kraljevstvo</country>
   </programme>
-  <programme start="20270103040000 +0000" stop="20270103042000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103023800 +0000" stop="20270103032700 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Čuvari planete</title>
+    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
+    <date>2001</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
+    <country lang="hr">Španija</country>
+  </programme>
+  <programme start="20270103032700 +0000" stop="20270103034200 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Čuvari planete</title>
+    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
+    <date>2001</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
+    <country lang="hr">Španija</country>
+  </programme>
+  <programme start="20270103034200 +0000" stop="20270103043600 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Čuvari planete</title>
+    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
+    <date>2001</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
+    <country lang="hr">Španija</country>
+  </programme>
+  <programme start="20270103043600 +0000" stop="20270103052700 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Čuvari planete</title>
+    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
+    <date>2001</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
+    <country lang="hr">Španija</country>
+  </programme>
+  <programme start="20270103052700 +0000" stop="20270103061900 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Čuvari planete</title>
+    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
+    <date>2001</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
+    <country lang="hr">Španija</country>
+  </programme>
+  <programme start="20270103061900 +0000" stop="20270103070800 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Svijet prirode</title>
     <desc lang="hr">"Svijet prirode" predstavlja niz dokumentarnih serija i najduže je prikazivana britanska, dokumentarna serija u svom žanru, sa 500 snimljenih epizoda. Serija je dobitnik brojnih, prestižnih nagrada. "Svijet prirode" je niz samostalnih dokumentarnih filmova o čudesnom biljnom i životinjskom svijetu naše planete, obuhvaćenih u jedan serijal. Ova serija može da se pohvali sa skoro 500 epizoda, te nosi titulu najduže prikazivane britanske, dokumentarne serije. 2008. godine obilježila je 25 godina emitovanja. "Prirodni svijet" je dobitnik raznih prestižnih nagrada, kao i mnogih priznanja na festivalima dokumentarnih filmova.</desc>
     <date>1983</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/02/13/65aa223d_c7f4_41d9_9c5e_ee34d4cebee2_stb_xl.jpg" />
     <country lang="hr">Ujedinjeno Kraljevstvo</country>
   </programme>
-  <programme start="20270103042000 +0000" stop="20270103050000 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Čuvari planete</title>
-    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
-    <date>2001</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
-    <country lang="hr">Španija</country>
-  </programme>
-  <programme start="20270103050000 +0000" stop="20270103062200 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Čuvari planete</title>
-    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
-    <date>2001</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
-    <country lang="hr">Španija</country>
-  </programme>
-  <programme start="20270103062200 +0000" stop="20270103064500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103070800 +0000" stop="20270103073000 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Atomic Betty</title>
     <desc lang="hr">Beti je djevojčica koja čuva veliku tajnu. Ona ima tajni identitet i zadatak da odbrani galaksiju. Beti je djevojčica koja čuva veliku tajnu. Ona ima tajni identitet i zadatak da odbrani galaksiju. Za svoju porodicu i prijatelje, ona je sasvim obična, slatka, mala pametnica, ali kada njena pomoć postane neophodna, pretvara se u Atomsku Beti, čuvara galaksije i branitelja svemira.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/08/04/5dc7d05a-1825-4093-802b-37d782c462b4_stb_xl.jpg" />
     <country lang="hr">Kanada</country>
   </programme>
-  <programme start="20270103064500 +0000" stop="20270103070500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103073000 +0000" stop="20270103075100 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Chaotic</title>
     <desc lang="hr">Kada grupa prijatelja nađe prolaz u novu dimenziju zvanu Perim, otkriju kako je popularna kartaška igra Chaotic tamo stvarna. Kada grupa prijatelja nađe prolaz u novu dimenziju zvanu Perim, otkriju kako je popularna kartaška igra Chaotic tamo stvarna.</desc>
     <date>2007</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/05/14/155a8124-a55c-4685-8e3f-a4787128ae1d_stb_xl.jpg" />
     <country lang="hr">SAD</country>
   </programme>
-  <programme start="20270103070500 +0000" stop="20270103071000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103075100 +0000" stop="20270103075300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103071000 +0000" stop="20270103080000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103075300 +0000" stop="20270103081000 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">PRIMED</title>
     <desc lang="hr">Upoznajte se s ponudom Primeda - proizvodima na prirodnoj bazi za tretiranje različitih zdravstvenih tegoba i stanja. Upoznajte se s ponudom Primeda - proizvodima na prirodnoj bazi za tretiranje različitih zdravstvenih tegoba i stanja.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/45567667-db1b-414f-8f9a-016bcebd3cac_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103080000 +0000" stop="20270103091500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103081000 +0000" stop="20270103101300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Ako progovorim</title>
     <desc lang="hr">"Ako progovorim" je iskren talk-show u kojem gosti dijele svoje najdublje ispovijesti, otkrivaju životne borbe i progovaraju o temama koje rijetko dospiju u javnost. "Ako progovorim" je emisija koja ruši tabue, otvara važne teme i donosi razgovore koji ostaju urezani dugo nakon gledanja. U svakoj epizodi čućete neispričane priče i trenutke iz života poznatih ličnosti i stručnjaka koji su se rijetko gdje usudili podijeliti. Gocin stil – direktan, iskren, ali pun razumijevanja – stvara atmosferu u kojoj gosti progovaraju o onome što su godinama držali u sebi. Goca Tržan, poznata po svom direktnom, hrabrom i autentičnom pristupu, sa gostima razgovara o temama koje se tiču svakog od nas: · porodica, brak i odnosi · razlazi, novi počeci i suočavanje sa životnim lomovima · roditeljstvo i svakodnevni izazovi · pritisci javnosti, karijera i očekivanja · lične borbe, strahovi i mentalno zdravlje.</desc>
     <date>2026</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/92cd7ac9-8368-41f6-ba4e-1afac6478253_stb_xl.jpg" />
     <country lang="hr">Srbija</country>
   </programme>
-  <programme start="20270103091500 +0000" stop="20270103094000 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Vremenska prognoza</title>
-    <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
-    <date>2027</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
-    <country lang="hr">BiH</country>
-  </programme>
-  <programme start="20270103094000 +0000" stop="20270103110100 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103101300 +0000" stop="20270103112600 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Hot Date</title>
     <desc lang="hr">Donosimo zabavnu i interesantnu emisiju "Hot Date" u kojoj razgovaramo sa poznatim osobama iz regije i pokrivamo raznolike aktualne teme koje će vas oduševiti. Zaboravite na standardne podcaste i šablonske intervjue. Hot Date sa Enom Avdić donosi nešto sasvim drugačije – iskrene, dinamične i nefiltrirane razgovore s najzanimljivijim licima sa regionalne javne scene. U prvoj sezoni gledatelji će imati priliku upoznati brojne poznate ličnosti i influensere iz različitih oblasti – od mode, muzike i glume, do sporta i društvenih mreža. Hot Date nije emisija sa skriptom. Nema sigurnih zona. Sve je dopušteno, osim dosade. Gledaoci će čuti priče koje inače ne bi čuli, osjetiti emocije koje se rijetko viđaju na malim ekranima, i možda, baš kao i Ena, ponešto novo otkriti o svojim omiljenim javnim ličnostima.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/08/ac16ba26_1461_46c9_b346_3db193fc60c3_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103110100 +0000" stop="20270103113000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103112600 +0000" stop="20270103112900 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">TV Doktor</title>
+  <programme start="20270103112900 +0000" stop="20270103121700 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Tv Doktor</title>
     <desc lang="hr">Emisija "TV Doktor" donosi savjete za zdraviji i kvalitetniji život. Voditeljica Njegica, kroz zanimljive razgovore s doktorima, stručnjacima i specijalistima, približava gledateljima najvažnije teme... Emisija "TV Doktor" donosi savjete za zdraviji i kvalitetniji život. Voditeljica Njegica, kroz zanimljive razgovore s doktorima, stručnjacima i specijalistima, približava gledateljima najvažnije teme iz svijeta medicine i zdravlja.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/03/04/f36eb1a2-2e95-49f5-b617-f980d3cd7a20_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103120000 +0000" stop="20270103124000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103121700 +0000" stop="20270103123300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">TV prodaja - Natura Therapy</title>
     <desc lang="hr">"Natura Therapy" istražuje prirodne pristupe očuvanju zdravlja i dobrobiti, oslanjajući se na naučna saznanja i savremene tehnologije. "Natura Therapy" istražuje prirodne pristupe očuvanju zdravlja i dobrobiti, oslanjajući se na naučna saznanja i savremene tehnologije.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/02/ec36f7e7_9ec2_48d1_8b53_ab4e12a5a319_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103124000 +0000" stop="20270103124800 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Iz bakine kuhinje</title>
-    <desc lang="hr">Možete li zamisliti obiteljsko okupljanje bez tradicionalnih jela ili slastica koje su vam se od djetinjstva duboko urezale u pamćenje? Prhki kolačići, pite, pihtije, uštipci, savijače, džemovi,... Možete li zamisliti obiteljsko okupljanje bez tradicionalnih jela ili slastica koje su vam se od djetinjstva duboko urezale u pamćenje? Prhki kolačići, pite, pihtije, uštipci, savijače, džemovi, kompoti... Baka/nana Azra pokazat će vam riznicu slatkih i slanih delicija iz cijele BiH koje će mnoge odvesti u djetinjstvo. Bez obzira na to jesu li vaše nane ili bake na vas prenijele svoja znanja ili nisu, ova će vas emisija uvesti u tajne spravljanja gotovo svih domaćih jela po tradicionalnim recepturama. Uživajte u pripremi i nezaboravnim okusima u kojima će uživati i vaša djeca i unuci, i po kojima će vas se uvijek sjećati! Baka/nana Azra uvijek surađuje sa prirodom i iz okoliša i sa svog imanja uzima sezonske plodove koje koristi u emisiji. Recepti su tradicionalni, jednostavni i uvijek idu uz neku lijepu priču iz naroda. Kuhinja je starinska i prilagođena tematici i jelima, što daje posebnu atmosferu samoj emisiji. savršeno će se u nju uklopiti i svi proizvodi koje svakodnevno koristimo u kuhinji, a posebno oni koji se koriste za zdrav način života.</desc>
-    <date>2021</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/02/24/59881ba0-e3b7-4e5b-880c-64e56c1a4f53_stb_xl.jpg" />
-    <country lang="hr">BiH</country>
-  </programme>
-  <programme start="20270103124800 +0000" stop="20270103133500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103123300 +0000" stop="20270103123500 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103133500 +0000" stop="20270103140000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103123500 +0000" stop="20270103134000 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Iz bakine kuhinje</title>
+    <desc lang="hr">Možete li zamisliti obiteljsko okupljanje bez tradicionalnih jela ili slastica koje su vam se od djetinjstva duboko urezale u pamćenje? Prhki kolačići, pite, pihtije, uštipci, savijače, džemovi,... Možete li zamisliti obiteljsko okupljanje bez tradicionalnih jela ili slastica koje su vam se od djetinjstva duboko urezale u pamćenje? Prhki kolačići, pite, pihtije, uštipci, savijače, džemovi, kompoti... Baka/nana Azra pokazat će vam riznicu slatkih i slanih delicija iz cijele BiH koje će mnoge odvesti u djetinjstvo. Bez obzira na to jesu li vaše nane ili bake na vas prenijele svoja znanja ili nisu, ova će vas emisija uvesti u tajne spravljanja gotovo svih domaćih jela po tradicionalnim recepturama. Uživajte u pripremi i nezaboravnim okusima u kojima će uživati i vaša djeca i unuci, i po kojima će vas se uvijek sjećati! Baka/nana Azra uvijek surađuje sa prirodom i iz okoliša i sa svog imanja uzima sezonske plodove koje koristi u emisiji. Recepti su tradicionalni, jednostavni i uvijek idu uz neku lijepu priču iz naroda. Kuhinja je starinska i prilagođena tematici i jelima, što daje posebnu atmosferu samoj emisiji. savršeno će se u nju uklopiti i svi proizvodi koje svakodnevno koristimo u kuhinji, a posebno oni koji se koriste za zdrav način života.</desc>
+    <date>2022</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/cbb600b5-ad90-4531-81de-56068b0c4af6_stb_xl.jpg" />
+    <country lang="hr">BiH</country>
+  </programme>
+  <programme start="20270103134000 +0000" stop="20270103134200 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Vremenska prognoza</title>
+    <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
+    <date>2027</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
+    <country lang="hr">BiH</country>
+  </programme>
+  <programme start="20270103134200 +0000" stop="20270103135900 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Global Natures Pharma - TV prodaja</title>
     <desc lang="hr">U našoj TV trgovini otkrijte bogatu ponudu proizvoda Global Natures Pharme. U našoj TV trgovini otkrijte bogatu ponudu proizvoda Global Natures Pharme.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/07/29/c3c9ee69-f053-4977-ba38-f494d26a86fc_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103140000 +0000" stop="20270103145000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103135900 +0000" stop="20270103145700 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Stol za 4</title>
     <desc lang="hr">Ko je najbolji domaćin ili domaćica? Saznajte u emisiji Stol za 4 koja spaja četiri potpuna stranca. Oni nam otvaraju vrata svoga doma od ponedjeljka od četvrka u 17:50 na OBN Televiziji. Priprema... Ko je najbolji domaćin ili domaćica? Saznajte u emisiji Stol za 4 koja spaja četiri potpuna stranca. Oni nam otvaraju vrata svoga doma od ponedjeljka od četvrka u 17:50 na OBN Televiziji. Priprema večere i osvajanje simpatija gostiju njihove su glavne brige, jer u ovoj emisiji nije dovoljno samo napraviti ukusno jelo. Boduje se atmosfera, kreativnost detalji i šarm. Stol za 4 publici nudi široku paletu okusa i iskustava, pripremite se za mnoštvo savjeta, ideja i inspiracije kako večeru pretvoriti u nezaboravni događaj.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/11/01/c6365ecb-bf1d-4e6c-be80-31bc5d125470_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103145000 +0000" stop="20270103155000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103145700 +0000" stop="20270103155300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Stol za 4</title>
     <desc lang="hr">Ko je najbolji domaćin ili domaćica? Saznajte u emisiji Stol za 4 koja spaja četiri potpuna stranca. Oni nam otvaraju vrata svoga doma od ponedjeljka od četvrka u 17:50 na OBN Televiziji. Priprema... Ko je najbolji domaćin ili domaćica? Saznajte u emisiji Stol za 4 koja spaja četiri potpuna stranca. Oni nam otvaraju vrata svoga doma od ponedjeljka od četvrka u 17:50 na OBN Televiziji. Priprema večere i osvajanje simpatija gostiju njihove su glavne brige, jer u ovoj emisiji nije dovoljno samo napraviti ukusno jelo. Boduje se atmosfera, kreativnost detalji i šarm. Stol za 4 publici nudi široku paletu okusa i iskustava, pripremite se za mnoštvo savjeta, ideja i inspiracije kako večeru pretvoriti u nezaboravni događaj.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/11/01/c6365ecb-bf1d-4e6c-be80-31bc5d125470_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103155000 +0000" stop="20270103165000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103155300 +0000" stop="20270103164800 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Stol za 4</title>
     <desc lang="hr">Ko je najbolji domaćin ili domaćica? Saznajte u emisiji Stol za 4 koja spaja četiri potpuna stranca. Oni nam otvaraju vrata svoga doma od ponedjeljka od četvrka u 17:50 na OBN Televiziji. Priprema... Ko je najbolji domaćin ili domaćica? Saznajte u emisiji Stol za 4 koja spaja četiri potpuna stranca. Oni nam otvaraju vrata svoga doma od ponedjeljka od četvrka u 17:50 na OBN Televiziji. Priprema večere i osvajanje simpatija gostiju njihove su glavne brige, jer u ovoj emisiji nije dovoljno samo napraviti ukusno jelo. Boduje se atmosfera, kreativnost detalji i šarm. Stol za 4 publici nudi široku paletu okusa i iskustava, pripremite se za mnoštvo savjeta, ideja i inspiracije kako večeru pretvoriti u nezaboravni događaj.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/11/01/c6365ecb-bf1d-4e6c-be80-31bc5d125470_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103165000 +0000" stop="20270103174500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103164800 +0000" stop="20270103174400 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Stol za 4</title>
     <desc lang="hr">Ko je najbolji domaćin ili domaćica? Saznajte u emisiji Stol za 4 koja spaja četiri potpuna stranca. Oni nam otvaraju vrata svoga doma od ponedjeljka od četvrka u 17:50 na OBN Televiziji. Priprema... Ko je najbolji domaćin ili domaćica? Saznajte u emisiji Stol za 4 koja spaja četiri potpuna stranca. Oni nam otvaraju vrata svoga doma od ponedjeljka od četvrka u 17:50 na OBN Televiziji. Priprema večere i osvajanje simpatija gostiju njihove su glavne brige, jer u ovoj emisiji nije dovoljno samo napraviti ukusno jelo. Boduje se atmosfera, kreativnost detalji i šarm. Stol za 4 publici nudi široku paletu okusa i iskustava, pripremite se za mnoštvo savjeta, ideja i inspiracije kako večeru pretvoriti u nezaboravni događaj.</desc>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/11/01/c6365ecb-bf1d-4e6c-be80-31bc5d125470_stb_xl.jpg" />
+    <date>2025</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/03/11/c2fede33-f925-45c9-82a9-146bf4ddae3d_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103174500 +0000" stop="20270103175000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103174400 +0000" stop="20270103174700 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103175000 +0000" stop="20270103181500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103174700 +0000" stop="20270103180800 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">OBN Info</title>
     <desc lang="hr">"OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta.... "OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta. Popodnevni i večernji termin rezerviran je za pregled političkih, gospodarskih, kulturnih i društvenih događanja! Cijeneći želje svojih gledatelja, OBN TV odlučila se napraviti ovaj format, umjesto uobičajene i pomalo prevaziđene forme polusatnih informativnih emisija. Pružamo vam mogućnost da u kratkom vremenu s mnoštvom dobro sročenih i pomno odabranih informacija obiđete Bosnu i Hercegovinu i svijet. Držimo vas informiranim, ali vas pri tom ne zamaramo iscrpnim, često nepotrebnim informacijama.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/12499ea0-e275-4b92-8df5-ea0cada6e12b_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103181500 +0000" stop="20270103190000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103180800 +0000" stop="20270103190000 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Unuka</title>
     <desc lang="hr">Jasemin sluti da joj Burak nešto prešućuje, što se ispostavlja kao briga zbog zategnutih odnosa između njegove bake i sestre Pinar. Jasemin sluti da joj Burak nešto prešućuje, što se ispostavlja kao briga zbog zategnutih odnosa između njegove bake i sestre Pinar. Istovremeno, u konaku Munever tuguje zbog Četinovog hladnog prihvatanja vijesti o Mine, iako on to pokušava prikriti zauzetošću poslom. Na poslu Burak ne može sakriti ljubomoru zbog Jasemininog razgovora s Keremom, dok Ajfer pokušava stići isporuku veš-mašine i angažuje sluškinju Elmas da je zamijeni.</desc>
     <date>2024</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/14/e273c72b-16bd-47b5-801c-cb1a97abe4f1_stb_xl.jpg" />
     <country lang="hr">Turska</country>
   </programme>
-  <programme start="20270103190000 +0000" stop="20270103200000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103190000 +0000" stop="20270103195100 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Tragovi prošlosti</title>
     <desc lang="hr">Banu, nakon što Suhan pronađe njezin stan, upozorava Džesura na opasnost koja vreba od Suhan. Džahide, nakon što doktor odbije lagati o njezinoj trudnoći, pribjegava prijetnjama. Banu, nakon što Suhan pronađe njezin stan, upozorava Džesura na opasnost koja vreba od Suhan. Džahide, nakon što doktor odbije lagati o njezinoj trudnoći, pribjegava prijetnjama. Doktor je primoran reći Tahsinu da je "beba" dobro. Suhan i Džesur izlaze na večeru. Korhan pronalazi Džahidin drugi mobitel preko kojeg komunicira s Hulijom. Džesur otkriva da Suhan ne zna pravu istinu o svojoj prošlosti. Želi joj sve reći, ali ipak se suzdržava.</desc>
     <date>2016</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/06/09/506ebb93-436b-417c-973b-ef1d9380216b_stb_xl.jpg" />
     <country lang="hr">Turska</country>
   </programme>
-  <programme start="20270103200000 +0000" stop="20270103220000 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Alfa i Omega</title>
-    <desc lang="hr">Kata (Iva Šulentić) je alpha vučica: krase je osjećaj za dužnost, disciplina i elegancija. Luka (Luka Nižetić) je omega vuk i samo mu je zabava na pameti. Kata (Iva Šulentić) je alpha vučica: krase je osjećaj za dužnost, disciplina i elegancija. Luka (Luka Nižetić) je omega vuk i samo mu je zabava na pameti. Jednog ih dana čuvari parka uhvate i odvedu daleko od kuće. Sad moraju zajedno prijeći dug put po nepoznatim terenima kako bi se vratili svojim čoporima. Na tom će putovanju doživjeti brojne pustolovine i pronaći ljubav.</desc>
-    <date>2010</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/04/18/e2425916-927e-4fac-ab5c-c7ac5236be70_stb_xl.jpg" />
+  <programme start="20270103195100 +0000" stop="20270103213400 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Propuštena veza</title>
+    <date>2024</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/03/15/7207bdad_941b_451b_99f2_5cdfac489280_stb_xl.jpg" />
     <country lang="hr">SAD</country>
   </programme>
-  <programme start="20270103220000 +0000" stop="20270103224800 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103213400 +0000" stop="20270103223300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Sasvim svoj(a)</title>
     <desc lang="hr">Sasvim svoj(a) je inspirativna talk emisija koja donosi iskrene i lične priče ljudi iz različitih oblasti - sporta, biznisa, kulture, umjetnosti i društvenog života. Sasvim svoj(a) je inspirativna talk emisija koja donosi iskrene i lične priče ljudi iz različitih oblasti - sporta, biznisa, kulture, umjetnosti i društvenog života. Kroz autentične razgovore, gosti otkrivaju ko su oni iza profesionalne uloge, kako se nose s izazovima, šta ih pokreće i na koji način njeguju svoj unutrašnji svijet. Emisija slavi autentičnost, ličnu snagu i hrabrost da se bude - sasvim svoj ili sasvim svoja.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/26/2e5d5273-27fb-4a1a-9015-1d912b9005ec_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103224800 +0000" stop="20270103230000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103223300 +0000" stop="20270103223500 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103230000 +0000" stop="20270103232000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103223500 +0000" stop="20270103230400 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">OBN Info</title>
     <desc lang="hr">"OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta.... "OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta. Popodnevni i večernji termin rezerviran je za pregled političkih, gospodarskih, kulturnih i društvenih događanja! Cijeneći želje svojih gledatelja, OBN TV odlučila se napraviti ovaj format, umjesto uobičajene i pomalo prevaziđene forme polusatnih informativnih emisija. Pružamo vam mogućnost da u kratkom vremenu s mnoštvom dobro sročenih i pomno odabranih informacija obiđete Bosnu i Hercegovinu i svijet. Držimo vas informiranim, ali vas pri tom ne zamaramo iscrpnim, često nepotrebnim informacijama.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/12499ea0-e275-4b92-8df5-ea0cada6e12b_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270103232000 +0000" stop="20270104005000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103230400 +0000" stop="20270103235400 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Čuvari planete</title>
     <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
     <date>2001</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
     <country lang="hr">Španija</country>
   </programme>
-  <programme start="20270104005000 +0000" stop="20270104010000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270103235400 +0000" stop="20270104004600 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Čuvari planete</title>
     <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
     <date>2001</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
     <country lang="hr">Španija</country>
   </programme>
-  <programme start="20270104010000 +0000" stop="20270104015000 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Čuvari planete</title>
-    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
-    <date>2001</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
-    <country lang="hr">Španija</country>
-  </programme>
-  <programme start="20270104015000 +0000" stop="20270104024000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104004600 +0000" stop="20270104010000 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Svijet prirode</title>
     <desc lang="hr">"Svijet prirode" predstavlja niz dokumentarnih serija i najduže je prikazivana britanska, dokumentarna serija u svom žanru, sa 500 snimljenih epizoda. Serija je dobitnik brojnih, prestižnih nagrada. "Svijet prirode" je niz samostalnih dokumentarnih filmova o čudesnom biljnom i životinjskom svijetu naše planete, obuhvaćenih u jedan serijal. Ova serija može da se pohvali sa skoro 500 epizoda, te nosi titulu najduže prikazivane britanske, dokumentarne serije. 2008. godine obilježila je 25 godina emitovanja. "Prirodni svijet" je dobitnik raznih prestižnih nagrada, kao i mnogih priznanja na festivalima dokumentarnih filmova.</desc>
     <date>1983</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/02/13/65aa223d_c7f4_41d9_9c5e_ee34d4cebee2_stb_xl.jpg" />
     <country lang="hr">Ujedinjeno Kraljevstvo</country>
   </programme>
-  <programme start="20270104024000 +0000" stop="20270104033000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104010000 +0000" stop="20270104015400 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Čuvari planete</title>
     <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
     <date>2001</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
     <country lang="hr">Španija</country>
   </programme>
-  <programme start="20270104033000 +0000" stop="20270104040000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104015400 +0000" stop="20270104024300 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Svijet prirode</title>
+    <desc lang="hr">"Svijet prirode" predstavlja niz dokumentarnih serija i najduže je prikazivana britanska, dokumentarna serija u svom žanru, sa 500 snimljenih epizoda. Serija je dobitnik brojnih, prestižnih nagrada. "Svijet prirode" je niz samostalnih dokumentarnih filmova o čudesnom biljnom i životinjskom svijetu naše planete, obuhvaćenih u jedan serijal. Ova serija može da se pohvali sa skoro 500 epizoda, te nosi titulu najduže prikazivane britanske, dokumentarne serije. 2008. godine obilježila je 25 godina emitovanja. "Prirodni svijet" je dobitnik raznih prestižnih nagrada, kao i mnogih priznanja na festivalima dokumentarnih filmova.</desc>
+    <date>1983</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/02/13/65aa223d_c7f4_41d9_9c5e_ee34d4cebee2_stb_xl.jpg" />
+    <country lang="hr">Ujedinjeno Kraljevstvo</country>
+  </programme>
+  <programme start="20270104024300 +0000" stop="20270104033500 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Čuvari planete</title>
+    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
+    <date>2001</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
+    <country lang="hr">Španija</country>
+  </programme>
+  <programme start="20270104033500 +0000" stop="20270104042300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Svijet prirode</title>
     <desc lang="hr">"Svijet prirode" predstavlja niz dokumentarnih serija i najduže je prikazivana britanska, dokumentarna serija u svom žanru, sa 500 snimljenih epizoda. Serija je dobitnik brojnih, prestižnih nagrada. "Svijet prirode" je niz samostalnih dokumentarnih filmova o čudesnom biljnom i životinjskom svijetu naše planete, obuhvaćenih u jedan serijal. Ova serija može da se pohvali sa skoro 500 epizoda, te nosi titulu najduže prikazivane britanske, dokumentarne serije. 2008. godine obilježila je 25 godina emitovanja. "Prirodni svijet" je dobitnik raznih prestižnih nagrada, kao i mnogih priznanja na festivalima dokumentarnih filmova.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2019/07/10/1aff59b6-1d0d-401a-9603-838ace7087b1_stb_xl.jpg" />
     <country lang="hr">Ujedinjeno Kraljevstvo</country>
   </programme>
-  <programme start="20270104040000 +0000" stop="20270104042000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104042300 +0000" stop="20270104051400 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Čuvari planete</title>
+    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
+    <date>2001</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
+    <country lang="hr">Španija</country>
+  </programme>
+  <programme start="20270104051400 +0000" stop="20270104060300 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Čuvari planete</title>
+    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
+    <date>2001</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
+    <country lang="hr">Španija</country>
+  </programme>
+  <programme start="20270104060300 +0000" stop="20270104065200 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Svijet prirode</title>
     <desc lang="hr">"Svijet prirode" predstavlja niz dokumentarnih serija i najduže je prikazivana britanska, dokumentarna serija u svom žanru, sa 500 snimljenih epizoda. Serija je dobitnik brojnih, prestižnih nagrada. "Svijet prirode" je niz samostalnih dokumentarnih filmova o čudesnom biljnom i životinjskom svijetu naše planete, obuhvaćenih u jedan serijal. Ova serija može da se pohvali sa skoro 500 epizoda, te nosi titulu najduže prikazivane britanske, dokumentarne serije. 2008. godine obilježila je 25 godina emitovanja. "Prirodni svijet" je dobitnik raznih prestižnih nagrada, kao i mnogih priznanja na festivalima dokumentarnih filmova.</desc>
     <date>1983</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/02/13/65aa223d_c7f4_41d9_9c5e_ee34d4cebee2_stb_xl.jpg" />
     <country lang="hr">Ujedinjeno Kraljevstvo</country>
   </programme>
-  <programme start="20270104042000 +0000" stop="20270104050000 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Čuvari planete</title>
-    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
-    <date>2001</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
-    <country lang="hr">Španija</country>
-  </programme>
-  <programme start="20270104050000 +0000" stop="20270104062200 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Čuvari planete</title>
-    <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
-    <date>2001</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/4b74d702-72ed-4e35-a772-f0ee5f0addbf_stb_xl.jpg" />
-    <country lang="hr">Španija</country>
-  </programme>
-  <programme start="20270104062200 +0000" stop="20270104064500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104065200 +0000" stop="20270104071400 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Atomic Betty</title>
     <desc lang="hr">Beti je djevojčica koja čuva veliku tajnu. Ona ima tajni identitet i zadatak da odbrani galaksiju. Beti je djevojčica koja čuva veliku tajnu. Ona ima tajni identitet i zadatak da odbrani galaksiju. Za svoju porodicu i prijatelje, ona je sasvim obična, slatka, mala pametnica, ali kada njena pomoć postane neophodna, pretvara se u Atomsku Beti, čuvara galaksije i branitelja svemira.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/08/04/5dc7d05a-1825-4093-802b-37d782c462b4_stb_xl.jpg" />
     <country lang="hr">Kanada</country>
   </programme>
-  <programme start="20270104064500 +0000" stop="20270104070500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104071400 +0000" stop="20270104073500 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Chaotic</title>
     <desc lang="hr">Kada grupa prijatelja nađe prolaz u novu dimenziju zvanu Perim, otkriju kako je popularna kartaška igra Chaotic tamo stvarna. Kada grupa prijatelja nađe prolaz u novu dimenziju zvanu Perim, otkriju kako je popularna kartaška igra Chaotic tamo stvarna.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2020/09/18/c66ed81f-01ce-4be9-9274-8c559a4a01ed_stb_xl.jpg" />
     <country lang="hr">SAD</country>
   </programme>
-  <programme start="20270104070500 +0000" stop="20270104071000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104073500 +0000" stop="20270104073700 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104071000 +0000" stop="20270104080000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104073700 +0000" stop="20270104082800 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Ja to mogu</title>
     <desc lang="hr">Ova jedinstvena emisija spaja zabavu i učenje, dok mali kuhari pripremaju ukusne recepte uz stručno vođenje i podršku. Voditeljica Selma Krifica kroz svaku epizodu pomaže mladim kuharima da razviju... Ova jedinstvena emisija spaja zabavu i učenje, dok mali kuhari pripremaju ukusne recepte uz stručno vođenje i podršku. Voditeljica Selma Krifica kroz svaku epizodu pomaže mladim kuharima da razviju svoje talente, potiče ih na istraživanje okusa i tehnika, a sve to u opuštenoj i veseloj atmosferi. Gledatelji mogu očekivati mnoštvo inspirativnih recepata, korisnih savjeta i neprocjenjive trenutke smijeha i zabave.</desc>
     <date>2024</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/04/04/5b535c8b-46cf-4978-b7c8-c251abb0a002_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104080000 +0000" stop="20270104083000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104082800 +0000" stop="20270104084500 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">PRIMED</title>
     <desc lang="hr">Upoznajte se s ponudom Primeda - proizvodima na prirodnoj bazi za tretiranje različitih zdravstvenih tegoba i stanja. Upoznajte se s ponudom Primeda - proizvodima na prirodnoj bazi za tretiranje različitih zdravstvenih tegoba i stanja.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/01/20/45567667-db1b-414f-8f9a-016bcebd3cac_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104083000 +0000" stop="20270104091500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104084500 +0000" stop="20270104093800 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Tv Doktor</title>
     <desc lang="hr">Emisija "TV Doktor" donosi savjete za zdraviji i kvalitetniji život. Voditeljica Njegica, kroz zanimljive razgovore s doktorima, stručnjacima i specijalistima, približava gledateljima najvažnije teme... Emisija "TV Doktor" donosi savjete za zdraviji i kvalitetniji život. Voditeljica Njegica, kroz zanimljive razgovore s doktorima, stručnjacima i specijalistima, približava gledateljima najvažnije teme iz svijeta medicine i zdravlja.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/03/04/f36eb1a2-2e95-49f5-b617-f980d3cd7a20_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104091500 +0000" stop="20270104093000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104093800 +0000" stop="20270104094100 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104093000 +0000" stop="20270104105000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104094100 +0000" stop="20270104103100 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Reflex</title>
     <desc lang="hr">Pratite Reflex i saznajte više o temama koje su od presudnog značaja za budućnost našeg društva. Reflex je više od informativne emisije – to je prostor u kojem aktuelne društvene, političke i ekonomske teme dobijaju svoje pravo lice. Svake sedmice voditeljica Vedrana Božinović vodi gledaoce kroz najvažnije i najosjetljivije priče koje oblikuju svakodnevni život u Bosni i Hercegovini i regiji. Bilo da se radi o pitanjima koja potresaju javnost, problemima s kojima se građani svakodnevno suočavaju ili pričama koje mijenjaju perspektivu, Reflex otvara prostor za dijalog i kritičko razmišljanje. Kroz analize, intervjue s ključnim akterima emisija pruža uvid u pozadinu dešavanja i nudi gledateljima priliku da sagledaju događaje iz više uglova. Bez kompromisa, uz otvoren razgovor i temeljit pristup, Reflex donosi dublji uvid u aktuelne teme i pruža prostor za argumentovanu raspravu.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2024/12/13/6211b011-6d0a-4e52-a0d4-e8d51f71dcda_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104105000 +0000" stop="20270104121500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104103100 +0000" stop="20270104114700 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Hot Date</title>
-    <desc lang="hr">Hot Date s Enom Avdić Emisija koja donosi iskrene, dinamične i nefiltrirane razgovore s najzanimljivijim licima regionalne javne scene. Hot Date s Enom Avdić Emisija koja donosi iskrene, dinamične i nefiltrirane razgovore s najzanimljivijim licima regionalne javne scene. Ena Avdić otkriva lice iza profila kroz spontana pitanja, neočekivane teme i trenutke koje gledaoci rijetko imaju priliku vidjeti. Poznate ličnosti, influenseri i umjetnici otvaraju se bez skripte i bez filtera, dijeleći priče, emocije i iskustva koja ostavljaju snažan utisak.</desc>
-    <date>2025</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/08/2c3a38d3-f5b9-4a8d-851f-356b727670ee_stb_xl.jpg" />
+    <desc lang="hr">Donosimo zabavnu i interesantnu emisiju "Hot Date" u kojoj razgovaramo sa poznatim osobama iz regije i pokrivamo raznolike aktualne teme koje će vas oduševiti. Zaboravite na standardne podcaste i šablonske intervjue. Hot Date sa Enom Avdić donosi nešto sasvim drugačije – iskrene, dinamične i nefiltrirane razgovore s najzanimljivijim licima sa regionalne javne scene. U prvoj sezoni gledatelji će imati priliku upoznati brojne poznate ličnosti i influensere iz različitih oblasti – od mode, muzike i glume, do sporta i društvenih mreža. Hot Date nije emisija sa skriptom. Nema sigurnih zona. Sve je dopušteno, osim dosade. Gledaoci će čuti priče koje inače ne bi čuli, osjetiti emocije koje se rijetko viđaju na malim ekranima, i možda, baš kao i Ena, ponešto novo otkriti o svojim omiljenim javnim ličnostima.</desc>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/08/ac16ba26_1461_46c9_b346_3db193fc60c3_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104121500 +0000" stop="20270104121600 +0000" channel="OBN.(BIH).ba">
-    <title lang="hr">Vremenska prognoza</title>
-    <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
-    <date>2027</date>
-    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
-    <country lang="hr">BiH</country>
-  </programme>
-  <programme start="20270104121600 +0000" stop="20270104125000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104114700 +0000" stop="20270104120300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">TV prodaja - Natura Therapy</title>
     <desc lang="hr">"Natura Therapy" istražuje prirodne pristupe očuvanju zdravlja i dobrobiti, oslanjajući se na naučna saznanja i savremene tehnologije. "Natura Therapy" istražuje prirodne pristupe očuvanju zdravlja i dobrobiti, oslanjajući se na naučna saznanja i savremene tehnologije.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/02/ec36f7e7_9ec2_48d1_8b53_ab4e12a5a319_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104125000 +0000" stop="20270104135500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104120300 +0000" stop="20270104130300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Grand Chef</title>
     <desc lang="hr">Grand Chef je novi kulinarski takmičarski format OBN televizije u kojem se 12 kandidata nadmeće za glavnu nagradu od 50.000 KM! Osim znanja, kreativnosti i vještine, takmičari moraju izdržati pritisak... Grand Chef je novi kulinarski takmičarski format OBN televizije u kojem se 12 kandidata nadmeće za glavnu nagradu od 50.000 KM! Osim znanja, kreativnosti i vještine, takmičari moraju izdržati pritisak i odgovoriti na kulinarske izazove, dok ih ocjenjuje stalni član žirija chef Melkior Bašić, poznat po visokim standardima i britkim komentarima. "Naravno, ja ću biti tu da pazim na vašu malenkost i da sve bude pravedno", poručuje Melkior Bašić uoči novog takmičenja. Emisija se emituje od ponedjeljka do četvrtka u 20:00 sati na OBN televiziji.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/18/996d386e_4b98_4955_ba6e_329b7eb22862_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104135500 +0000" stop="20270104141100 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104130300 +0000" stop="20270104130500 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Vremenska prognoza</title>
+    <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
+    <date>2027</date>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
+    <country lang="hr">BiH</country>
+  </programme>
+  <programme start="20270104130500 +0000" stop="20270104140600 +0000" channel="OBN.(BIH).ba">
+    <title lang="hr">Grand Chef</title>
+    <desc lang="hr">Grand Chef je novi kulinarski takmičarski format OBN televizije u kojem se 12 kandidata nadmeće za glavnu nagradu od 50.000 KM! Osim znanja, kreativnosti i vještine, takmičari moraju izdržati pritisak... Grand Chef je novi kulinarski takmičarski format OBN televizije u kojem se 12 kandidata nadmeće za glavnu nagradu od 50.000 KM! Osim znanja, kreativnosti i vještine, takmičari moraju izdržati pritisak i odgovoriti na kulinarske izazove, dok ih ocjenjuje stalni član žirija chef Melkior Bašić, poznat po visokim standardima i britkim komentarima. "Naravno, ja ću biti tu da pazim na vašu malenkost i da sve bude pravedno", poručuje Melkior Bašić uoči novog takmičenja. Emisija se emituje od ponedjeljka do četvrtka u 20:00 sati na OBN televiziji.</desc>
+    <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/18/996d386e_4b98_4955_ba6e_329b7eb22862_stb_xl.jpg" />
+    <country lang="hr">BiH</country>
+  </programme>
+  <programme start="20270104140600 +0000" stop="20270104142300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Global Natures Pharma - TV prodaja</title>
     <desc lang="hr">U našoj TV trgovini otkrijte bogatu ponudu proizvoda Global Natures Pharme. U našoj TV trgovini otkrijte bogatu ponudu proizvoda Global Natures Pharme.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/07/29/c3c9ee69-f053-4977-ba38-f494d26a86fc_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104141100 +0000" stop="20270104141300 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104142300 +0000" stop="20270104142500 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104141300 +0000" stop="20270104152000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104142500 +0000" stop="20270104153200 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Grand Chef</title>
     <desc lang="hr">Grand Chef je novi kulinarski takmičarski format OBN televizije u kojem se 12 kandidata nadmeće za glavnu nagradu od 50.000 KM! Osim znanja, kreativnosti i vještine, takmičari moraju izdržati pritisak... Grand Chef je novi kulinarski takmičarski format OBN televizije u kojem se 12 kandidata nadmeće za glavnu nagradu od 50.000 KM! Osim znanja, kreativnosti i vještine, takmičari moraju izdržati pritisak i odgovoriti na kulinarske izazove, dok ih ocjenjuje stalni član žirija chef Melkior Bašić, poznat po visokim standardima i britkim komentarima. "Naravno, ja ću biti tu da pazim na vašu malenkost i da sve bude pravedno", poručuje Melkior Bašić uoči novog takmičenja. Emisija se emituje od ponedjeljka do četvrtka u 20:00 sati na OBN televiziji.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/18/996d386e_4b98_4955_ba6e_329b7eb22862_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104152000 +0000" stop="20270104163000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104153200 +0000" stop="20270104163900 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Grand Chef</title>
     <desc lang="hr">Grand Chef je novi kulinarski takmičarski format OBN televizije u kojem se 12 kandidata nadmeće za glavnu nagradu od 50.000 KM! Osim znanja, kreativnosti i vještine, takmičari moraju izdržati pritisak... Grand Chef je novi kulinarski takmičarski format OBN televizije u kojem se 12 kandidata nadmeće za glavnu nagradu od 50.000 KM! Osim znanja, kreativnosti i vještine, takmičari moraju izdržati pritisak i odgovoriti na kulinarske izazove, dok ih ocjenjuje stalni član žirija chef Melkior Bašić, poznat po visokim standardima i britkim komentarima. "Naravno, ja ću biti tu da pazim na vašu malenkost i da sve bude pravedno", poručuje Melkior Bašić uoči novog takmičenja. Emisija se emituje od ponedjeljka do četvrtka u 20:00 sati na OBN televiziji.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/18/996d386e_4b98_4955_ba6e_329b7eb22862_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104163000 +0000" stop="20270104174500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104163900 +0000" stop="20270104174300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Da, draga</title>
     <desc lang="hr">Uz kulinarske vještine, ključni sastojci svakog izazova su strpljenje i međusobno razumijevanje. Emisija nije samo zabava – ona motivira gledaoce da se uključe u vlastite kulinarske avanture,... Uz kulinarske vještine, ključni sastojci svakog izazova su strpljenje i međusobno razumijevanje. Emisija nije samo zabava – ona motivira gledaoce da se uključe u vlastite kulinarske avanture, isprobaju nove recepte i nauče korisne trikove za pripremu jela. Da, draga! pruža priliku da se kuhanje doživi kao zajednički izazov, ali i zabava, dok svaki par prolazi kroz jedinstveno iskustvo koje dodatno učvršćuje njihov odnos.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2023/06/29/af41b99f-26fd-4f17-aa34-077147989258_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104174500 +0000" stop="20270104175000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104174300 +0000" stop="20270104174600 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104175000 +0000" stop="20270104181500 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104174600 +0000" stop="20270104180700 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">OBN Info</title>
     <desc lang="hr">"OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta.... "OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta. Popodnevni i večernji termin rezerviran je za pregled političkih, gospodarskih, kulturnih i društvenih događanja! Cijeneći želje svojih gledatelja, OBN TV odlučila se napraviti ovaj format, umjesto uobičajene i pomalo prevaziđene forme polusatnih informativnih emisija. Pružamo vam mogućnost da u kratkom vremenu s mnoštvom dobro sročenih i pomno odabranih informacija obiđete Bosnu i Hercegovinu i svijet. Držimo vas informiranim, ali vas pri tom ne zamaramo iscrpnim, često nepotrebnim informacijama.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/12499ea0-e275-4b92-8df5-ea0cada6e12b_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104181500 +0000" stop="20270104190000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104180700 +0000" stop="20270104185900 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Unuka</title>
     <desc lang="hr">Tahsin hvata Remzija i pod prijetnjom oružjem ga prisiljava da otkrije istinu o svojoj ženi i kćerki. Tahsin hvata Remzija i pod prijetnjom oružjem ga prisiljava da otkrije istinu o svojoj ženi i kćerki. Remzi tada priznaje da je Pakize živa i u komi, što šokira Tahsina i usmjerava ga da pronađe Jasemin i Mine. U međuvremenu, Halilova tajna izlazi na vidjelo kada ga Ajfer prati i saznaje da ga Remzi ucjenjuje. Pinar, slušajući Deniza o važnosti izvinjenja, skuplja hrabrost da priđe Munever.</desc>
     <date>2024</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/14/e273c72b-16bd-47b5-801c-cb1a97abe4f1_stb_xl.jpg" />
     <country lang="hr">Turska</country>
   </programme>
-  <programme start="20270104190000 +0000" stop="20270104212000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104185900 +0000" stop="20270104212000 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Ako progovorim</title>
     <desc lang="hr">"Ako progovorim" je iskren talk-show u kojem gosti dijele svoje najdublje ispovijesti, otkrivaju životne borbe i progovaraju o temama koje rijetko dospiju u javnost. "Ako progovorim" je emisija koja ruši tabue, otvara važne teme i donosi razgovore koji ostaju urezani dugo nakon gledanja. U svakoj epizodi čućete neispričane priče i trenutke iz života poznatih ličnosti i stručnjaka koji su se rijetko gdje usudili podijeliti. Gocin stil – direktan, iskren, ali pun razumijevanja – stvara atmosferu u kojoj gosti progovaraju o onome što su godinama držali u sebi. Goca Tržan, poznata po svom direktnom, hrabrom i autentičnom pristupu, sa gostima razgovara o temama koje se tiču svakog od nas: · porodica, brak i odnosi · razlazi, novi počeci i suočavanje sa životnim lomovima · roditeljstvo i svakodnevni izazovi · pritisci javnosti, karijera i očekivanja · lične borbe, strahovi i mentalno zdravlje.</desc>
     <date>2026</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/08/20/92cd7ac9-8368-41f6-ba4e-1afac6478253_stb_xl.jpg" />
     <country lang="hr">Srbija</country>
   </programme>
-  <programme start="20270104212000 +0000" stop="20270104224800 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104212000 +0000" stop="20270104225100 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Hot Date</title>
     <desc lang="hr">Donosimo zabavnu i interesantnu emisiju "Hot Date" u kojoj razgovaramo sa poznatim osobama iz regije i pokrivamo raznolike aktualne teme koje će vas oduševiti. Zaboravite na standardne podcaste i šablonske intervjue. Hot Date sa Enom Avdić donosi nešto sasvim drugačije – iskrene, dinamične i nefiltrirane razgovore s najzanimljivijim licima sa regionalne javne scene. U prvoj sezoni gledatelji će imati priliku upoznati brojne poznate ličnosti i influensere iz različitih oblasti – od mode, muzike i glume, do sporta i društvenih mreža. Hot Date nije emisija sa skriptom. Nema sigurnih zona. Sve je dopušteno, osim dosade. Gledaoci će čuti priče koje inače ne bi čuli, osjetiti emocije koje se rijetko viđaju na malim ekranima, i možda, baš kao i Ena, ponešto novo otkriti o svojim omiljenim javnim ličnostima.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/05/08/ac16ba26_1461_46c9_b346_3db193fc60c3_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104224800 +0000" stop="20270104230000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104225100 +0000" stop="20270104225300 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Vremenska prognoza</title>
     <desc lang="hr">U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana. U detaljnoj vremenskoj prognozi otkrijte kakvo vrijeme vas očekuje za narednih nekoliko dana.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/64f494fa-a030-4c38-ae97-a23020bf3530_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104230000 +0000" stop="20270104232000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104225300 +0000" stop="20270104231600 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">OBN Info</title>
     <desc lang="hr">"OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta.... "OBN INFO" je središnja informativna emisija OBN TV koja je za relativno kratko vrijeme emitiranja postigla visoku gledanost. U OBN INFO-u izvještavamo o najaktualnijim vijestima iz zemlje i svijeta. Popodnevni i večernji termin rezerviran je za pregled političkih, gospodarskih, kulturnih i društvenih događanja! Cijeneći želje svojih gledatelja, OBN TV odlučila se napraviti ovaj format, umjesto uobičajene i pomalo prevaziđene forme polusatnih informativnih emisija. Pružamo vam mogućnost da u kratkom vremenu s mnoštvom dobro sročenih i pomno odabranih informacija obiđete Bosnu i Hercegovinu i svijet. Držimo vas informiranim, ali vas pri tom ne zamaramo iscrpnim, često nepotrebnim informacijama.</desc>
     <date>2027</date>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/09/23/12499ea0-e275-4b92-8df5-ea0cada6e12b_stb_xl.jpg" />
     <country lang="hr">BiH</country>
   </programme>
-  <programme start="20270104232000 +0000" stop="20270105005000 +0000" channel="OBN.(BIH).ba">
+  <programme start="20270104231600 +0000" stop="20270105000800 +0000" channel="OBN.(BIH).ba">
     <title lang="hr">Čuvari planete</title>
     <desc lang="hr">Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do... Dokumentarna serija koja istražuje svijet prirode, fokusirajući se na ugrožene životinjske vrste i njihove ekosustave. Svaka epizoda istražuje specifične ekološke izazove, od rijetkih životinja do nepoznatih prirodnih ljepota, dok istovremeno podiže svijest o nužnosti zaštite planeta.</desc>
     <date>2001</date>
@@ -13660,7 +13686,7 @@
       <value>18+</value>
     </rating>
   </programme>
-  <programme start="20270102074116 +0000" stop="20270102144700 +0000" channel="Pink.BH.ba">
+  <programme start="20270102074116 +0000" stop="20270102084745 +0000" channel="Pink.BH.ba">
     <title lang="hr">Aleksandra Prijović - novogodišnji show</title>
     <desc lang="hr">Novogodišnji show Aleksandre Prijović donosi priliku da uživate u pjesmama koje su obilježile njen muzički put i osvojile publiku širom regije. Uz prepoznatljiv glas, ispratite staru i dočekajte Novu... Novogodišnji show Aleksandre Prijović donosi priliku da uživate u pjesmama koje su obilježile njen muzički put i osvojile publiku širom regije. Uz prepoznatljiv glas, ispratite staru i dočekajte Novu godinu uz muziku i pjesme koje se rado pjevaju.</desc>
     <date>2027</date>
@@ -13669,7 +13695,7 @@
       <value>18+</value>
     </rating>
   </programme>
-  <programme start="20270102144700 +0000" stop="20270102174100 +0000" channel="Pink.BH.ba">
+  <programme start="20270102084745 +0000" stop="20270102114238 +0000" channel="Pink.BH.ba">
     <title lang="hr">Elita</title>
     <desc lang="hr">Najintrigantniji reality program na ovim prostorima obara rekorde na društvenim mrežama, dok je po gledanosti apsolutno bez konkurencije. A nova, jubilarna sezona, koja nosi naziv "Elita 10", prijeti... Najintrigantniji reality program na ovim prostorima obara rekorde na društvenim mrežama, dok je po gledanosti apsolutno bez konkurencije. A nova, jubilarna sezona, koja nosi naziv "Elita 10", prijeti da nadmaši sva očekivanja i postavi nove standarde među reality formatima. Iza jednog od najvećih projekata TV Pink stoji produkcija koja je pomjerala granice - kada je riječ o kastingu, zadacima i tehničkim inovacijama. Velika iznenađenja najavljena su za "Elitu 10", a region već s nestrpljenjem očekuje da sazna ko su učesnici čije će živote pratiti uživo pred kamerama narednih 10 mjeseci.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2026/12/30/b1eb380c_7148_4338_88b1_1ad7a10c44f2_xl.jpg" />
@@ -13677,7 +13703,7 @@
       <value>18+</value>
     </rating>
   </programme>
-  <programme start="20270102174100 +0000" stop="20270102190000 +0000" channel="Pink.BH.ba">
+  <programme start="20270102114238 +0000" stop="20270102130140 +0000" channel="Pink.BH.ba">
     <title lang="hr">Pinkovo Novogodišnje Veselje</title>
     <desc lang="hr">Od "kralja bakšiša" do dobro poznatih muzičkih imena – očekuje vas noć prepuna hitova, vrhunske energije i najbolje zabave uz koju ćemo zajedno zakoračiti u Novu godinu. Kada se spoje popularne folk... Od "kralja bakšiša" do dobro poznatih muzičkih imena – očekuje vas noć prepuna hitova, vrhunske energije i najbolje zabave uz koju ćemo zajedno zakoračiti u Novu godinu. Kada se spoje popularne folk zvijezde, bezvremenski hitovi i atmosfera koja nikoga ne ostavlja ravnodušnim, dobija se novogodišnje veselje za pamćenje. TV PINK i ove godine donosi posebno izdanje svog tradicionalnog novogodišnjeg programa, koji će posljednje sate stare i prve trenutke Nove godine pretvoriti u pravi muzički spektakl, uz izvođače čije pjesme publika obožava. Đovani Bajramović, u javnosti poznat i kao "kralj bakšiša", posebno će se istaknuti svojim nastupom, donoseći prepoznatljivu energiju, temperament i atmosferu po kojoj je poznat širom regije i u inostranstvu. Njegovi nastupi na slavljima i romskim svadbama odavno su sinonim za vrhunsku zabavu, a nema sumnje da će i ovog puta prirediti pravi muzički spektakl. Pored Đovanija Bajramovića, za vrhunsku atmosferu i nezaboravne muzičke trenutke u ovoj novogodišnjoj noći na TV PINK-u pobrinut će se i: Dejan Aličić, Snežana Jovanović Šikica, Slaviša Vujić, Goran Vukošić, Sexy Sandra, Nadežda Biljić, Marija Ramadanovski, Mina Kostić, Ajnur Serbezovski, Olivera Marković i drugi. Gledaoci će imati priliku uživati u bogatom repertoaru koji povezuje različite generacije, muzičke stilove i hitove koji se pjevaju već decenijama, ali i pjesme koje danas osvajaju publiku. Od tradicionalnog narodnog zvuka i dobro poznatih kafanskih i romskih pjesama do energičnih nastupa koji atmosferu dovode do usijanja – svako će pronaći razlog da zapjeva, zaigra i praznike dočeka uz omiljene izvođače, ali i nezaobilazni trubački orkestar. Novogodišnje veselje na TV PINK-u još jednom potvrđuje da su dobra muzika, iskrene emocije i vrhunska zabava najbolji recept za ulazak u Novu godinu. Zato okupite porodicu i prijatelje, pojačajte televizor i budite uz TV PINK 31. decembra jer vas očekuje noć ispunjena dobrom pjesmom i atmosferom koja se ne propušta.</desc>
     <date>2026</date>
@@ -13687,7 +13713,7 @@
       <value>18+</value>
     </rating>
   </programme>
-  <programme start="20270102190000 +0000" stop="20270102195100 +0000" channel="Pink.BH.ba">
+  <programme start="20270102130140 +0000" stop="20270102195100 +0000" channel="Pink.BH.ba">
     <title lang="hr">Radio Mileva</title>
     <desc lang="hr">Pratit ćemo svakodnevni život Mileve, Natalije i Sonje, tri generacije porodice Majstorović koje žive pod istim krovom. Glavna junakinja Mileva je glava kuće, sve zna, sve ume i u sve se razume. Penzionerka koja je radni vek provela kao sekretarica predsednika Opštine. Samouverena, energična, snalažljiva i oštroumna žena koja ima sve informacije i širi ih tradicionalnim načinima. Njena svakodnevica protiče u stanu sa ćerkom Natalijom i unukom Sonjom, koja je Milevina naslednica u modernoj verziji jer svoja saznanja, savete i tračeve deli na društvenim mrežama. Mileva nije autoritet samo u okvirima svoje porodice već i u čitavoj zgradi koja je pravi kosmos u malom sa čitavom lepezom živopisnih karaktera iz čijih suprotnosti proističu duhoviti zapleti i iznenadni obrti. Za mnoge od njih postojanje bez Mileve je nezamislivo, a neki znaju da bi bez Mileve jednostavno sve bilo dosadno. U sklopu zgrade, koja je pravi amalgam različitih karaktera, nalazi se i kafić Tavolino u vlasništvu starog beogradskog frajera Dače i frizerski salon koji drži borbena i neposredna Jeca iz Kaluđerice. Radio Mileva je živa, laka, jednostavna i dinamična komedija koja se bavi temama kao što su nesklad među generacijama, sukob različitih naravi i preplitanjem situacione i verbalne komike, pisana, pre svega, da se onaj ko je gleda oseti dobro.</desc>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2022/10/11/4bcc9cae-ce1c-4d56-bbae-6d4ea774b192_stb_xl.jpg" />
